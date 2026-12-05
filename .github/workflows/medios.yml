@@ -78,6 +78,23 @@ jobs:
                       import re
                       autor = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
                       cred.append({"archivo": n, "fuente": "Wikimedia Commons", "autor": autor, "url": ii["descriptionurl"], "licencia": lic, "titulo": pg["title"], "busqueda": b["q"]})
+              for b in d.get("commons_videos", []):
+                  q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                                              "gsrsearch": b["q"] + " filetype:video", "gsrlimit": b.get("n", 4),
+                                              "prop": "imageinfo", "iiprop": "url|extmetadata|size"})
+                  r = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{q}"))
+                  for pg in (r.get("query", {}).get("pages", {}) or {}).values():
+                      ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
+                      lic = md.get("LicenseShortName", {}).get("value", "")
+                      if not any(x in lic for x in ("CC BY", "CC0", "Public domain", "PD")): continue
+                      n = f"{b['tag']}_wcv_{pg['pageid']}"
+                      try:
+                          bajar(ii["url"], f"{out}/{n}_raw")
+                          recortar(f"{out}/{n}_raw", f"{out}/{n}.mp4", b.get("seg", 15))
+                      except Exception as e: print("fallo", n, e); continue
+                      import re
+                      autor = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
+                      cred.append({"archivo": f"{n}.mp4", "fuente": "Wikimedia Commons", "autor": autor, "url": ii["descriptionurl"], "licencia": lic, "titulo": pg["title"], "busqueda": b["q"]})
               for b in d.get("commons_titulos", []):
                   q = urllib.parse.urlencode({"action": "query", "format": "json", "titles": b["titulo"], "prop": "imageinfo",
                                               "iiprop": "url|extmetadata|size", "iiurlwidth": b.get("ancho", 3600)})
