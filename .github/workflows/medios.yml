@@ -33,9 +33,9 @@ jobs:
           for p in sorted(glob.glob("pedidos/*.json")):
               pid = os.path.splitext(os.path.basename(p))[0]
               out = f"medios/{pid}"
-              if os.path.isdir(out):
+              if os.path.isfile(f"{out}/creditos.json") and json.load(open(f"{out}/creditos.json")):
                   continue
-              os.makedirs(out)
+              os.makedirs(out, exist_ok=True)
               d = json.load(open(p, encoding="utf-8"))
               cred = []
               key = os.environ.get("PEXELS_API_KEY", "")
