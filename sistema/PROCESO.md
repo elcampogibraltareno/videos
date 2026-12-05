@@ -102,9 +102,18 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
 2. `getBrandSettings`: la marca tiene que ser **El Campogibraltareño, blogId 8603470**, timezone Europe/Madrid.
    Si no coincide, no publiques nada.
 3. `createScheduledPost` (autoPublish true, draft false):
-   - Post, 13:30: Instagram POST con `post_3x4.jpg`; Facebook POST con `post_4x5.jpg` (publicación aparte);
+   - **Horas** (buscando el máximo alcance):
+     a) Llama a `getBestTimeToPostByNetwork` (instagram y tiktok) para hoy. Si devuelve valores mayores que 0,
+        pon el reel en la mejor hora entre las 18:00 y las 22:00 y el post en la mejor hora que quede al menos
+        2 horas separada del reel (preferible también de tarde-noche).
+     b) Si todo sale a 0 (cuenta nueva, Metricool tarda unos 7 días en tener datos), usa estas horas por defecto,
+        basadas en los estudios de 2026 (Metricool: pico de Instagram de 19 a 21 h y de TikTok a las 18 h;
+        Iconosquare: tarde-noche y noches de fin de semana):
+        lunes a viernes, reel 19:00 y post 21:30; sábado y domingo, reel 20:00 y post 22:00.
+     Apunta en el registro las horas usadas y de dónde salieron.
+   - Post: Instagram POST con `post_3x4.jpg`; Facebook POST con `post_4x5.jpg` (publicación aparte);
      TikTok con `post_3x4.jpg` como foto (publicación aparte, `tiktokData.title` = gancho corto).
-   - Reel, 20:30: Instagram REEL + Facebook REEL con `videoThumbnailUrl` = `portada.jpg`, `firstCommentText` = créditos;
+   - Reel: Instagram REEL + Facebook REEL con `videoThumbnailUrl` = `portada.jpg`, `firstCommentText` = créditos;
      TikTok (descripción + créditos al final); YouTube `short`, `madeForKids` false, título y descripción.
    - Si alguna hora ya ha pasado, programa 15 minutos después de ahora.
    - Marca IA (`isAiGenerated`, `isAigc`, `isAiGeneratedContent`) en false: las imágenes son reales y la locución
