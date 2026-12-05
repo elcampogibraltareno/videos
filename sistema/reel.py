@@ -229,10 +229,19 @@ def mezclar(spec, tmp, voz, dur, out_audio):
     vr = np.array([np.sqrt(np.mean(vo[i:i + w] ** 2)) for i in range(0, n - w, w)])
     mr = np.array([np.sqrt(np.mean(mu[i:i + w] ** 2)) for i in range(0, n - w, w)])
     s = vr > 0.02; db = lambda x: 20 * np.log10(np.mean(x) + 1e-9)
-    info = {"musica_bajo_voz_db": round(db(mr[s]) - db(vr[s]), 1), "musica_sube_en_huecos_db": round(db(mr[~s]) - db(mr[s]), 1)}
+    info = {"musica_bajo_voz_db": round(float(db(mr[s]) - db(vr[s])), 1), "musica_sube_en_huecos_db": round(float(db(mr[~s]) - db(mr[s])), 1), "musica_vol": round(vol, 3), "musica_desde": desde}
     print("Mezcla:", info)
-    if not (-22 <= info["musica_bajo_voz_db"] <= -10): raise SystemExit("Mezcla fuera de rango: revisar musica_vol")
     return info
+
+
+def mezcla_ajustada(spec, tmp, voz, dur, out_audio, objetivo=-15.0):
+    """Ajusta el volumen de la música hasta dejarla ~15 dB por debajo de la voz."""
+    for _ in range(4):
+        info = mezclar(spec, tmp, voz, dur, out_audio)
+        if -17.5 <= info["musica_bajo_voz_db"] <= -12.5: return info
+        spec["musica_vol"] = min(2.0, info["musica_vol"] * 10 ** ((objetivo - info["musica_bajo_voz_db"]) / 20))
+        spec["musica_desde"] = info["musica_desde"]
+    raise SystemExit("No consigo una mezcla correcta: revisar la música")
 
 
 def main():
@@ -247,6 +256,7 @@ def main():
         cols = 5; rows = math.ceil(len(ims) / cols); sheet = Image.new("RGB", (cols * 432, rows * 768), "white")
         for j, (t, im) in enumerate(ims): sheet.paste(im.resize((432, 768)), ((j % cols) * 432, (j // cols) * 768))
         sheet.save(f"{out}/revision.png"); print("stills:", len(ims), f"{out}/revision.png"); return
+    info = mezcla_ajustada(spec, tmp, f"{tmp}/voz.wav", r.DUR, f"{tmp}/mezcla.m4a")
     n = int(r.DUR * FPS)
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", f"{tmp}/mudo_tmp.mp4"], stdin=subprocess.PIPE)
@@ -256,7 +266,6 @@ def main():
         buf = io.BytesIO(); im.save(buf, "BMP"); p.stdin.write(buf.getvalue())
     p.stdin.close()
     if p.wait() != 0: raise SystemExit("Fallo al codificar el vídeo")
-    info = mezclar(spec, tmp, f"{tmp}/voz.wav", r.DUR, f"{tmp}/mezcla.m4a")
     sh("ffmpeg", "-loglevel", "error", "-y", "-i", f"{tmp}/mudo_tmp.mp4", "-i", f"{tmp}/mezcla.m4a", "-map", "0:v", "-map", "1:a",
        "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", f"{tmp}/final_tmp.mp4")
     os.replace(f"{tmp}/final_tmp.mp4", f"{out}/reel.mp4")

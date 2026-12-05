@@ -1,12 +1,95 @@
-{"id":"2026-12-05-planes-puente","audio":"audio/2026-12-05-puente-campo",
- "pausas":[0.15,0.35,0.3,0.3,0.3,0.3,0.4,0.25,0.9],
- "musica":"medios/2026-12-05-musica-puente/Nonstop.mp3","musica_desde":30,"musica_vol":0.7,
- "escenas":[
-  {"tipo":"gancho","foto":"medios/2026-12-05-fotos-puente-hd/hook_bolonia.jpg","foco":0.55,"desde_frase":0,"cajas":["ESTO NO ES","EL CARIBE"],"pastilla":"ESTÁ EN EL CAMPO DE GIBRALTAR","pastilla_frase":1},
-  {"tipo":"lugar","foto":"medios/2026-12-05-fotos-puente-hd2/duna3.jpg","foco":0.42,"desde_frase":2,"num":"1","titulo":"Duna de Bolonia","sub":"Más de 30 metros de arena · Tarifa"},
-  {"tipo":"lugar","foto":"medios/2026-12-05-fotos-puente-hd/baelo.jpg","foco":0.35,"desde_frase":3,"num":"2","titulo":"Baelo Claudia","sub":"Ciudad romana junto al mar · Tarifa"},
-  {"tipo":"lugar","foto":"medios/2026-12-05-fotos-puente-hd2/castellar_norte.jpg","foco":0.3,"desde_frase":4,"num":"3","titulo":"Castellar Viejo","sub":"Un pueblo dentro de un castillo"},
-  {"tipo":"lugar","foto":"medios/2026-12-05-fotos-puente-hd/alcornocales.jpg","foco":0.5,"desde_frase":5,"num":"4","titulo":"Los Alcornocales","sub":"El mayor alcornocal de la Península"},
-  {"tipo":"lugar","foto":"medios/2026-12-05-fotos-puente-hd/estrecho.jpg","foco":0.55,"desde_frase":6,"num":"5","titulo":"Tarifa","sub":"Con África a la vista"},
-  {"tipo":"cierre","fotos":["medios/2026-12-05-fotos-puente-hd2/duna3.jpg","medios/2026-12-05-fotos-puente-hd/baelo.jpg","medios/2026-12-05-fotos-puente-hd2/castellar_norte.jpg","medios/2026-12-05-fotos-puente-hd/alcornocales.jpg","medios/2026-12-05-fotos-puente-hd/estrecho.jpg"],"desde_frase":7,"titulo":"5 PLANES","sub":["para el puente","sin salir del Campo"],"pastilla":"GUÁRDALO","pastilla_frase":8}
- ]}
+{
+ "id": "2026-12-05-planes-puente",
+ "audio": "audio/2026-12-05-puente-campo",
+ "pausas": [
+  0.15,
+  0.35,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.25,
+  0.9
+ ],
+ "musica": "medios/musica/On_My_Way.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-05-fotos-puente-hd/hook_bolonia.jpg",
+   "foco": 0.55,
+   "desde_frase": 0,
+   "cajas": [
+    "ESTO NO ES",
+    "EL CARIBE"
+   ],
+   "pastilla": "ESTÁ EN EL CAMPO DE GIBRALTAR",
+   "pastilla_frase": 1
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-05-fotos-puente-hd2/duna3.jpg",
+   "foco": 0.42,
+   "desde_frase": 2,
+   "num": "1",
+   "titulo": "Duna de Bolonia",
+   "sub": "Más de 30 metros de arena · Tarifa"
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-05-fotos-puente-hd/baelo.jpg",
+   "foco": 0.35,
+   "desde_frase": 3,
+   "num": "2",
+   "titulo": "Baelo Claudia",
+   "sub": "Ciudad romana junto al mar · Tarifa"
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-05-fotos-puente-hd2/castellar_norte.jpg",
+   "foco": 0.3,
+   "desde_frase": 4,
+   "num": "3",
+   "titulo": "Castellar Viejo",
+   "sub": "Un pueblo dentro de un castillo"
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-05-fotos-puente-hd/alcornocales.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "num": "4",
+   "titulo": "Los Alcornocales",
+   "sub": "El mayor alcornocal de la Península"
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-05-fotos-puente-hd/estrecho.jpg",
+   "foco": 0.55,
+   "desde_frase": 6,
+   "num": "5",
+   "titulo": "Tarifa",
+   "sub": "Con África a la vista"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-05-fotos-puente-hd2/duna3.jpg",
+    "medios/2026-12-05-fotos-puente-hd/baelo.jpg",
+    "medios/2026-12-05-fotos-puente-hd2/castellar_norte.jpg",
+    "medios/2026-12-05-fotos-puente-hd/alcornocales.jpg",
+    "medios/2026-12-05-fotos-puente-hd/estrecho.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "5 PLANES",
+   "sub": [
+    "para el puente",
+    "sin salir del Campo"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 8
+  }
+ ]
+}
