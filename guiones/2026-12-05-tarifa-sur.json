@@ -1,0 +1,13 @@
+{
+  "voces": [
+    {"nombre": "alvaro", "voz": "es-ES-AlvaroNeural", "rate": "-4%", "pitch": "-3Hz"}
+  ],
+  "frases": [
+    "Este es el punto más al sur de toda la Europa continental.",
+    "Y no está en una gran capital. Está aquí, en Tarifa.",
+    "Se llama Punta de Tarifa, en la Isla de las Palomas, unida a tierra desde mil ochocientos ocho.",
+    "Justo ahí se marca la frontera entre el Atlántico y el Mediterráneo.",
+    "Y enfrente, a unos catorce kilómetros, África.",
+    "Esto, solo lo entiende un campogibraltareño."
+  ]
+}
