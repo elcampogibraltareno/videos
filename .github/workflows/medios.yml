@@ -78,6 +78,18 @@ jobs:
                       import re
                       autor = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
                       cred.append({"archivo": n, "fuente": "Wikimedia Commons", "autor": autor, "url": ii["descriptionurl"], "licencia": lic, "titulo": pg["title"], "busqueda": b["q"]})
+              for b in d.get("commons_titulos", []):
+                  q = urllib.parse.urlencode({"action": "query", "format": "json", "titles": b["titulo"], "prop": "imageinfo",
+                                              "iiprop": "url|extmetadata|size", "iiurlwidth": b.get("ancho", 3600)})
+                  r = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{q}"))
+                  for pg in r["query"]["pages"].values():
+                      ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
+                      n = b["nombre"]
+                      try: bajar(ii.get("thumburl") or ii["url"], f"{out}/{n}")
+                      except Exception as e: print("fallo", n, e); continue
+                      import re
+                      autor = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
+                      cred.append({"archivo": n, "fuente": "Wikimedia Commons", "autor": autor, "url": ii["descriptionurl"], "licencia": md.get("LicenseShortName", {}).get("value", ""), "titulo": pg["title"]})
               for u in d.get("urls", []):
                   try: bajar(u["url"], f"{out}/{u['nombre']}")
                   except Exception as e: print("fallo", u["nombre"], e); continue
