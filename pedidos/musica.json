@@ -1,0 +1,76 @@
+{
+ "urls": [
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening.mp3",
+   "nombre": "Evening.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Glitter%20Blast.mp3",
+   "nombre": "Glitter_Blast.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crinoline%20Dreams.mp3",
+   "nombre": "Crinoline_Dreams.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Backbay%20Lounge.mp3",
+   "nombre": "Backbay_Lounge.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cheery%20Monday.mp3",
+   "nombre": "Cheery_Monday.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rainbows.mp3",
+   "nombre": "Rainbows.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20My%20Way.mp3",
+   "nombre": "On_My_Way.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nonstop.mp3",
+   "nombre": "Nonstop.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carpe%20Diem.mp3",
+   "nombre": "Carpe_Diem.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3",
+   "nombre": "Inspired.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fretless.mp3",
+   "nombre": "Fretless.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funky%20Chunk.mp3",
+   "nombre": "Funky_Chunk.mp3",
+   "autor": "Kevin MacLeod",
+   "licencia": "CC BY 4.0"
+  }
+ ]
+}

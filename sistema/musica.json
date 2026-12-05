@@ -1,0 +1,86 @@
+[
+ {
+  "archivo": "medios/musica/Evening.mp3",
+  "titulo": "Evening",
+  "sensacion": "Bright, Calming, Relaxed",
+  "bpm": "101",
+  "instrumentos": "Guitar, Cello, Oboe"
+ },
+ {
+  "archivo": "medios/musica/Glitter_Blast.mp3",
+  "titulo": "Glitter Blast",
+  "sensacion": "Bouncy, Bright, Grooving",
+  "bpm": "100",
+  "instrumentos": "Glockenspiel, Percussion, Bass, Flutes, Ukulele"
+ },
+ {
+  "archivo": "medios/musica/Crinoline_Dreams.mp3",
+  "titulo": "Crinoline Dreams",
+  "sensacion": "Bright, Calming, Relaxed",
+  "bpm": "120",
+  "instrumentos": "Piano, Violin, Viola, Bass, Cello, Double Bass"
+ },
+ {
+  "archivo": "medios/musica/Backbay_Lounge.mp3",
+  "titulo": "Backbay Lounge",
+  "sensacion": "Bright, Grooving, Relaxed",
+  "bpm": "120",
+  "instrumentos": "Piano, Guitar, Drums, Bass"
+ },
+ {
+  "archivo": "medios/musica/Cheery_Monday.mp3",
+  "titulo": "Cheery Monday",
+  "sensacion": "Bouncy, Bright, Relaxed",
+  "bpm": "102",
+  "instrumentos": "Bass, Piano, Percussion, Glockenspiel"
+ },
+ {
+  "archivo": "medios/musica/Rainbows.mp3",
+  "titulo": "Rainbows",
+  "sensacion": "Bright, Calming, Grooving",
+  "bpm": "110",
+  "instrumentos": "Marimba, Ukulele, Cello, Drums, Percussion"
+ },
+ {
+  "archivo": "medios/musica/On_My_Way.mp3",
+  "titulo": "On My Way",
+  "sensacion": "Bright, Calming, Grooving",
+  "bpm": "126",
+  "instrumentos": "Bass, Guitar, Flutes, Clarinets, Vibraphone, Drums"
+ },
+ {
+  "archivo": "medios/musica/Nonstop.mp3",
+  "titulo": "Nonstop",
+  "sensacion": "Driving, Grooving, Uplifting",
+  "bpm": "128",
+  "instrumentos": "Guitar, Percussion, Synths"
+ },
+ {
+  "archivo": "medios/musica/Carpe_Diem.mp3",
+  "titulo": "Carpe Diem",
+  "sensacion": "Bouncy, Bright, Uplifting",
+  "bpm": "96",
+  "instrumentos": "Clarinet, Ukulele, Flute, Guitar, Xylophone, Percussion, Bass"
+ },
+ {
+  "archivo": "medios/musica/Inspired.mp3",
+  "titulo": "Inspired",
+  "sensacion": "Bright, Relaxed, Calming, Uplifting",
+  "bpm": "120",
+  "instrumentos": "Guitar, Synths, Percussion"
+ },
+ {
+  "archivo": "medios/musica/Fretless.mp3",
+  "titulo": "Fretless",
+  "sensacion": "Bright, Relaxed, Uplifting",
+  "bpm": "100",
+  "instrumentos": "Guitar, Ukulele, Drums, Bass, Glockenspiel, Music Box"
+ },
+ {
+  "archivo": "medios/musica/Funky_Chunk.mp3",
+  "titulo": "Funky Chunk",
+  "sensacion": "Bright, Grooving, Uplifting",
+  "bpm": "115",
+  "instrumentos": "Bass, Electric Piano, Drums, Guitar, Synth, Horns"
+ }
+]
