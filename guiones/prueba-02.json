@@ -1,0 +1,12 @@
+{
+  "voces": [
+    {"nombre": "alvaro", "voz": "es-ES-AlvaroNeural", "rate": "-6%", "pitch": "-3Hz"},
+    {"nombre": "ximena", "voz": "es-ES-XimenaNeural", "rate": "-4%", "pitch": "-2Hz"}
+  ],
+  "frases": [
+    "En el Campo de Gibraltar se juntan dos mares.",
+    "A un lado, el Atlántico. Al otro, el Mediterráneo.",
+    "Y desde Tarifa, en un día claro, se ven las montañas de África a unos catorce kilómetros.",
+    "Esto, solo lo entiende un campogibraltareño."
+  ]
+}

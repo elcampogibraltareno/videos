@@ -1,0 +1,42 @@
+name: Generar voz
+on:
+  push:
+    paths:
+      - "guiones/**.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar audio por frases
+        run: |
+          pip install edge-tts
+          python - <<'PY'
+          import json, glob, os, subprocess
+          for g in sorted(glob.glob("guiones/*.json")):
+              gid = os.path.splitext(os.path.basename(g))[0]
+              out = f"audio/{gid}"
+              if os.path.isdir(out):
+                  continue
+              os.makedirs(out)
+              d = json.load(open(g, encoding="utf-8"))
+              for vi, v in enumerate(d["voces"]):
+                  for i, s in enumerate(d["frases"]):
+                      f = f"{out}/{v['nombre']}_{i:02d}.mp3"
+                      subprocess.run(["edge-tts", "--voice", v["voz"], f"--rate={v.get('rate','+0%')}",
+                                      f"--pitch={v.get('pitch','+0Hz')}", "--text", s, "--write-media", f], check=True)
+          PY
+          ls -R audio | head -50
+      - name: Guardar
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add audio
+          git commit -m "Audio generado" || echo "Sin cambios"
+          git push
