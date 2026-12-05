@@ -71,7 +71,7 @@ jobs:
                   for pg in (r.get("query", {}).get("pages", {}) or {}).values():
                       ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
                       lic = md.get("LicenseShortName", {}).get("value", "")
-                      if not any(x in lic for x in ("CC BY", "CC0", "Public domain", "PD")): continue
+                      if not any(x in lic.lower() for x in ("cc0", "public domain", "pd", "dominio público")): continue  # solo sin obligación de crédito
                       n = f"{b['tag']}_wc_{pg['pageid']}.jpg"
                       try: bajar(ii.get("thumburl") or ii["url"], f"{out}/{n}")
                       except Exception as e: print("fallo", n, e); continue
