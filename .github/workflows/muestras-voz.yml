@@ -1,0 +1,32 @@
+name: Muestras de voz
+on:
+  push:
+    paths:
+      - ".github/workflows/muestras-voz.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  muestras:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar muestras
+        run: |
+          pip install edge-tts
+          mkdir -p muestras
+          T="¿Sabías que en el Campo de Gibraltar se juntan el Atlántico y el Mediterráneo? Desde Tarifa, en un día claro, se ven las montañas de África a unos catorce kilómetros. Esto solo lo entiende un campogibraltareño."
+          for v in es-ES-AlvaroNeural es-ES-ElviraNeural es-ES-XimenaNeural es-ES-TristanMultilingualNeural es-ES-ArabellaMultilingualNeural; do
+            edge-tts --voice "$v" --text "$T" --write-media "muestras/$v.mp3" || echo "fallo $v"
+          done
+          ls -lh muestras
+      - name: Guardar
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add muestras
+          git commit -m "Muestras de voz" || echo "Sin cambios"
+          git push
