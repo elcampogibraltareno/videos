@@ -1,0 +1,33 @@
+name: Descargar voces
+on:
+  push:
+    paths:
+      - ".github/workflows/descargar-voces.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar modelos de voz
+        run: |
+          mkdir -p voces
+          cd voces
+          HF=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES
+          curl -fL -o es_ES-davefx-medium.onnx      $HF/davefx/medium/es_ES-davefx-medium.onnx
+          curl -fL -o es_ES-davefx-medium.onnx.json $HF/davefx/medium/es_ES-davefx-medium.onnx.json
+          curl -fL -o es_ES-sharvard-medium.onnx      $HF/sharvard/medium/es_ES-sharvard-medium.onnx
+          curl -fL -o es_ES-sharvard-medium.onnx.json $HF/sharvard/medium/es_ES-sharvard-medium.onnx.json
+          K=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fL -o kokoro-v1.0.int8.onnx $K/kokoro-v1.0.int8.onnx
+          curl -fL -o voices-v1.0.bin       $K/voices-v1.0.bin
+          ls -lh
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add voces
+          git commit -m "Añade modelos de voz" || echo "Sin cambios"
+          git push
