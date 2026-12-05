@@ -1,0 +1,24 @@
+[
+    {
+        "fecha": "2026-12-05",
+        "reel": {
+            "tema": "Cinco planes para el puente sin salir del Campo (prueba, no publicado)",
+            "lugares": [
+                "Bolonia",
+                "Baelo Claudia",
+                "Castellar Viejo",
+                "Los Alcornocales",
+                "Tarifa"
+            ],
+            "musica": "Nonstop",
+            "estado": "prueba"
+        },
+        "post": {
+            "tema": "Baelo Claudia (prueba, no publicado)",
+            "tipo": "ficha",
+            "fondo": "arena",
+            "estado": "prueba"
+        },
+        "incidencias": ""
+    }
+]

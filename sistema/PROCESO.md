@@ -1,0 +1,123 @@
+# Proceso diario de El Campogibraltareño
+
+Cuenta de redes independiente sobre el Campo de Gibraltar (Algeciras, La Línea, San Roque, Los Barrios,
+Tarifa, Castellar, Jimena, San Martín del Tesorillo y Gibraltar). No es un medio de noticias y no tiene
+nada que ver con Campo Gibraltar 24 Horas. Funciona sola: nadie revisa lo que sale, así que cada pieza
+tiene que salir bien a la primera o no salir.
+
+Cada día: **1 reel y 1 post**, de temas distintos (pueden darse la mano en fechas señaladas).
+
+## 0. Preparación
+
+- Repo en `/home/claude/videos` (si no está: `add_repo elcampogibraltareno/videos` con acceso push y clonar).
+  `git pull`. Dependencias: `pip install --break-system-packages cairosvg fonttools uharfbuzz pillow numpy`, y ffmpeg.
+- Lee `registro/publicados.json` para no repetir temas, lugares ni enfoques de las últimas semanas.
+- Fecha y hora en Europe/Madrid.
+
+## 1. Elegir los dos temas
+
+Orden de preferencia:
+1. Fecha señalada de hoy o de los próximos días (festivos, Día de Andalucía, Navidad, Semana Santa, ferias
+   y fiestas patronales de los municipios del Campo, romerías, Carnaval, Todos los Santos, efemérides locales).
+2. Agenda de ocio del fin de semana o del puente, si se puede verificar en fuentes oficiales.
+3. Temporada: qué toca ver, comer o hacer en el Campo en esta época.
+4. Curiosidades, rincones, historia, gente, habla y tradiciones de siempre.
+El quiz, solo como comodín si no hay nada mejor.
+
+Prohibido: política, sucesos, tribunales, polémicas, noticias. Nada que critique o ridiculice a nadie.
+Para toda la familia. Sin fotos de personas reconocibles como protagonistas, ni menores.
+
+Busca con WebSearch. **Cada dato que salga en pantalla o en el copy necesita al menos una fuente fiable**
+(Junta de Andalucía, ayuntamientos, Diputación, BOE, museos, Wikipedia contrastada con otra fuente).
+Si un dato no se confirma, fuera. Fechas y horarios de eventos solo desde webs oficiales.
+
+Gancho de reel: tiene que funcionar en el primer fotograma y en el primer segundo. Una frase que sorprenda o
+reconozca al de aquí, sin mentir (ejemplos: «Esto no es el Caribe», «Este pueblo vive dentro de un castillo»,
+«Si eres de aquí, has dicho esto mil veces»).
+
+## 2. Guion y voz (GitHub Actions: voz.yml)
+
+`guiones/<AAAA-MM-DD>-<slug>.json`:
+```json
+{"voces":[{"nombre":"alvaro","voz":"es-ES-AlvaroNeural","rate":"+4%","pitch":"-2Hz"}],
+ "frases":["Frase corta uno.", "Frase dos.", "..."]}
+```
+- 6–10 frases cortas, 20–35 s en total. Una idea por frase. Cifras y siglas en letras
+  («treinta metros», «mil ochocientos ocho»). Nada de paréntesis ni abreviaturas.
+- Cierre que invite a guardar, comentar o seguir («Guárdalo, que luego se te olvida», «¿Cuál te falta?»).
+- `git add guiones && git commit && git pull --rebase && git push`. En unos 60 s aparecen los mp3 en
+  `audio/<id>/` (haz `git pull` hasta que estén).
+
+## 3. Fotos, vídeos y música (GitHub Actions: medios.yml)
+
+La red del entorno no llega a Wikimedia: los medios se piden con un JSON en `pedidos/` y Actions los baja a `medios/<pedido>/`.
+1. Búsqueda: `pedidos/<fecha>-<slug>.json` con
+   `{"commons":[{"tag":"castellar","q":"Castellar de la Frontera castillo","n":8}], "commons_videos":[...]}`.
+   Tras el push, `git pull` y `python3 sistema/hoja.py medios/<pedido>` → mira la hoja con Read.
+2. Elige solo fotos que **muestren de verdad el lugar del que se habla** (comprueba el título del archivo).
+   Nada de fotos de otro sitio presentadas como de aquí. Nada de mapas, carteles o fotos con personas en primer plano.
+   Los vídeos de Commons casi nunca sirven (la búsqueda trae cosas de otros países): úsalos solo si el título
+   confirma el lugar.
+3. Alta resolución de las elegidas: `{"commons_titulos":[{"nombre":"x.jpg","titulo":"File:..."}]}` (bajan a 3600 px).
+4. Música: elige de `sistema/musica.json` (ya descargada en `medios/musica/`; si falta, `pedidos/musica.json`).
+   No repitas el tema de los últimos 3 reels (mira el registro). Alegre para planes y rincones; tranquila para
+   historia y efemérides.
+
+## 4. Montaje
+
+Reel: `piezas/<fecha>/reel.json` (formato en la cabecera de `sistema/reel.py`). Escenas: `gancho`, `lugar`,
+`dato`, `texto`, `cierre`. Una escena por frase o por par de frases.
+1. `python3 sistema/reel.py piezas/<fecha>/reel.json --stills` → abre `salida/<id>/revision.png` con Read y,
+   si hay dudas, los `still_*.png` a tamaño real.
+   Comprueba: texto legible y dentro de pantalla, nada tapado por la cabecera, la foto corresponde a lo que se
+   dice, sin solapes, sin glifos raros, gancho potente en el fotograma 0.
+2. Corrige y repite hasta que esté bien. Luego `python3 sistema/reel.py piezas/<fecha>/reel.json`.
+   El script se para si la mezcla queda fuera de rango; ajusta `musica_vol` (0.5–0.9).
+3. Revisa `salida/<id>/reel_info.json`: duración 15–60 s, LUFS cerca de −14.
+
+Post: `piezas/<fecha>/post.json` (formato en `sistema/post.py`): `ficha`, `dato`, `efemeride` o `foto`.
+`python3 sistema/post.py piezas/<fecha>/post.json` y revisa `post_3x4.jpg` y `post_4x5.jpg` con Read.
+Alterna fondos para que la cuadrícula de Instagram respire (mira qué fondo llevó el último post).
+
+## 5. Textos
+
+Estilo (heredado de la guía de copies): gancho propio en la primera línea, lo importante antes del «ver más»,
+frases directas, cero exageración, 1–2 emojis como mucho y nunca detrás de un punto. Sin hashtags, sin URL,
+sin @. Cierre que invite a algo: guardar, comentar, compartir con quien corresponda o seguir
+(«Síguenos para más del Campo»). Varía arranques y cierres de un día a otro.
+
+- Copy de Instagram/Facebook: 2–4 líneas.
+- TikTok: la misma idea, más corta.
+- YouTube Shorts: título de hasta 60 caracteres, descripción de 1–2 líneas.
+- **Créditos**: solo en el primer comentario y muy breves, con este formato:
+  `📷 Wikimedia Commons: Autor1, Autor2 (CC BY-SA) · 🎵 «Tema», Kevin MacLeod (CC BY 4.0)`.
+  Los autores salen de `medios/<pedido>/creditos.json`. En TikTok no hay primer comentario: añade esa línea al
+  final de la descripción. Si una pieza no usa material ajeno (post tipográfico), no lleva créditos.
+
+## 6. Publicar (Metricool)
+
+1. Copia los finales a `publicar/<fecha>/` (`reel.mp4`, `portada.jpg`, `post_3x4.jpg`, `post_4x5.jpg`),
+   commit y push. URL pública: `https://raw.githubusercontent.com/elcampogibraltareno/videos/main/publicar/<fecha>/<archivo>`.
+   Comprueba con `curl -sI` que responde 200 antes de seguir.
+2. `getBrandSettings`: la marca tiene que ser **El Campogibraltareño, blogId 8603470**, timezone Europe/Madrid.
+   Si no coincide, no publiques nada.
+3. `createScheduledPost` (autoPublish true, draft false):
+   - Post, 13:30: Instagram POST con `post_3x4.jpg`; Facebook POST con `post_4x5.jpg` (publicación aparte);
+     TikTok con `post_3x4.jpg` como foto (publicación aparte, `tiktokData.title` = gancho corto).
+   - Reel, 20:30: Instagram REEL + Facebook REEL con `videoThumbnailUrl` = `portada.jpg`, `firstCommentText` = créditos;
+     TikTok (descripción + créditos al final); YouTube `short`, `madeForKids` false, título y descripción.
+   - Si alguna hora ya ha pasado, programa 15 minutos después de ahora.
+   - Marca IA (`isAiGenerated`, `isAigc`, `isAiGeneratedContent`) en false: las imágenes son reales y la locución
+     sintética es solo narración. Si algún día se usa imagen generada por IA, en true.
+
+## 7. Frenos
+
+No programes nada (y deja el día sin publicar) si: algún dato no se ha podido verificar, la revisión visual
+muestra fallos que no sabes arreglar, falla la voz, la mezcla o el render, la URL no responde o la marca de
+Metricool no coincide. Puede salir solo una de las dos piezas si la otra falla.
+Apunta siempre el resultado en `registro/publicados.json`:
+```json
+{"fecha":"2026-12-06","reel":{"tema":"...","lugares":["..."],"musica":"...","estado":"programado 20:30"},
+ "post":{"tema":"...","tipo":"ficha","fondo":"arena","estado":"programado 13:30"},"incidencias":""}
+```
+Commit y push del registro al final.

@@ -207,7 +207,15 @@ class Reel:
 
 
 def mezclar(spec, tmp, voz, dur, out_audio):
-    m = R(spec["musica"]); desde = spec.get("musica_desde", 0); vol = spec.get("musica_vol", 0.7)
+    m = R(spec["musica"]); desde = spec.get("musica_desde", "auto"); vol = spec.get("musica_vol", 0.7)
+    if desde == "auto":
+        a = np.frombuffer(subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", m, "-t", "120", "-ac", "1", "-ar", "8000",
+                                                   "-f", "f32le", "-"]), dtype=np.float32)
+        rms = np.array([np.sqrt(np.mean(a[i:i + 8000] ** 2)) + 1e-9 for i in range(0, len(a) - 8000, 8000)])
+        alto = np.percentile(rms, 70); desde = 0
+        for i in range(8, len(rms) - 3):
+            if all(rms[i:i + 3] >= alto * 0.7): desde = i; break
+        print("Música desde", desde, "s")
     sh("ffmpeg", "-loglevel", "error", "-y", "-ss", str(desde), "-t", f"{dur:.2f}", "-i", m, "-i", voz, "-filter_complex",
        f"[0:a]aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:d=0.15,afade=t=out:st={dur-1.6:.2f}:d=1.6,volume={vol}[m];"
        f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,asplit=2[v1][v2];"
