@@ -1,0 +1,95 @@
+name: Descargar medios libres
+on:
+  push:
+    paths:
+      - "pedidos/**.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  medios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Descargar
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, glob, os, subprocess, urllib.request, urllib.parse
+          UA = {"User-Agent": "ElCampogibraltareno/1.0 (elcampogibraltareno@gmail.com)"}
+          def get(url, headers=None):
+              h = dict(UA); h.update(headers or {})
+              return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60).read()
+          def bajar(url, dest, headers=None):
+              open(dest, "wb").write(get(url, headers))
+          def recortar(src, dst, seg):
+              subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-t", str(seg), "-an",
+                              "-vf", "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'",
+                              "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", "-pix_fmt", "yuv420p", dst], check=True)
+              os.remove(src)
+          for p in sorted(glob.glob("pedidos/*.json")):
+              pid = os.path.splitext(os.path.basename(p))[0]
+              out = f"medios/{pid}"
+              if os.path.isdir(out):
+                  continue
+              os.makedirs(out)
+              d = json.load(open(p, encoding="utf-8"))
+              cred = []
+              key = os.environ.get("PEXELS_API_KEY", "")
+              for b in d.get("pexels_videos", []):
+                  if not key: print("Sin PEXELS_API_KEY"); break
+                  q = urllib.parse.urlencode({"query": b["q"], "per_page": b.get("n", 4), "orientation": b.get("o", "portrait")})
+                  r = json.loads(get(f"https://api.pexels.com/videos/search?{q}", {"Authorization": key}))
+                  for v in r.get("videos", []):
+                      fs = [f for f in v["video_files"] if f.get("width") and f["file_type"] == "video/mp4"]
+                      fs.sort(key=lambda f: abs(min(f["width"], f["height"]) - 1080))
+                      if not fs: continue
+                      n = f"{b['tag']}_pxv_{v['id']}"
+                      try:
+                          bajar(fs[0]["link"], f"{out}/{n}_raw.mp4")
+                          recortar(f"{out}/{n}_raw.mp4", f"{out}/{n}.mp4", b.get("seg", 12))
+                      except Exception as e:
+                          print("fallo", n, e); continue
+                      cred.append({"archivo": f"{n}.mp4", "fuente": "Pexels", "autor": v["user"]["name"], "url": v["url"], "licencia": "Pexels License", "busqueda": b["q"]})
+              for b in d.get("pexels_fotos", []):
+                  if not key: break
+                  q = urllib.parse.urlencode({"query": b["q"], "per_page": b.get("n", 4), "orientation": b.get("o", "portrait")})
+                  r = json.loads(get(f"https://api.pexels.com/v1/search?{q}", {"Authorization": key}))
+                  for ph in r.get("photos", []):
+                      n = f"{b['tag']}_pxf_{ph['id']}.jpg"
+                      try: bajar(ph["src"]["large2x"], f"{out}/{n}")
+                      except Exception as e: print("fallo", n, e); continue
+                      cred.append({"archivo": n, "fuente": "Pexels", "autor": ph["photographer"], "url": ph["url"], "licencia": "Pexels License", "busqueda": b["q"]})
+              for b in d.get("commons", []):
+                  q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                                              "gsrsearch": b["q"] + " filetype:bitmap", "gsrlimit": b.get("n", 5),
+                                              "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1800})
+                  r = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{q}"))
+                  for pg in (r.get("query", {}).get("pages", {}) or {}).values():
+                      ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
+                      lic = md.get("LicenseShortName", {}).get("value", "")
+                      if not any(x in lic for x in ("CC BY", "CC0", "Public domain", "PD")): continue
+                      n = f"{b['tag']}_wc_{pg['pageid']}.jpg"
+                      try: bajar(ii.get("thumburl") or ii["url"], f"{out}/{n}")
+                      except Exception as e: print("fallo", n, e); continue
+                      import re
+                      autor = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
+                      cred.append({"archivo": n, "fuente": "Wikimedia Commons", "autor": autor, "url": ii["descriptionurl"], "licencia": lic, "titulo": pg["title"], "busqueda": b["q"]})
+              for u in d.get("urls", []):
+                  try: bajar(u["url"], f"{out}/{u['nombre']}")
+                  except Exception as e: print("fallo", u["nombre"], e); continue
+                  cred.append({"archivo": u["nombre"], "url": u["url"], "licencia": u.get("licencia", ""), "autor": u.get("autor", "")})
+              json.dump(cred, open(f"{out}/creditos.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+              print(pid, len(cred), "archivos")
+          PY
+          du -sh medios/* || true
+      - name: Guardar
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add medios
+          git commit -m "Medios libres descargados" || exit 0
+          git pull --rebase -q && git push
