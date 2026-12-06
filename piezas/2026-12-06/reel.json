@@ -1,0 +1,15 @@
+{"id":"2026-12-06-mercado-torroja","audio":"audio/2026-12-06-mercado-torroja",
+ "pausas":[0.2,0.4,0.35,0.35,0.3,0.35,0.3,0.4,0.9],
+ "musica":"medios/musica/Inspired.mp3","musica_desde":"auto","musica_vol":0.7,
+ "escenas":[
+  {"tipo":"gancho","foto":"medios/2026-12-06-mercado-hd/aerea3.jpg","foco":0.5,"desde_frase":0,
+   "cajas":["ESTE TECHO MIDE","9 CM DE GROSOR"],"pastilla":"Y CUBRE CASI 48 METROS","pastilla_frase":1},
+  {"tipo":"lugar","foto":"medios/2026-12-06-mercado-hd/exterior02.jpg","foco":0.5,"desde_frase":2,
+   "titulo":"Mercado Torroja","sub":"Mercado de abastos · Algeciras"},
+  {"tipo":"dato","foto":"medios/2026-12-06-mercado-hd/vertical.jpg","foco":0.5,"desde_frase":3,"cifra":"1935","texto":"Obra del ingeniero Eduardo Torroja"},
+  {"tipo":"dato","foto":"medios/2026-12-06-mercado-hd/aerea1.jpg","foco":0.5,"desde_frase":4,"cifra":"8 PILARES","texto":"sostienen toda la cúpula"},
+  {"tipo":"texto","foto":"medios/2026-12-06-mercado-hd/exterior01.jpg","foco":0.55,"desde_frase":5,"titulo":"Un cinturón de acero la sujeta"},
+  {"tipo":"texto","foto":"medios/2026-12-06-mercado-hd/interior02.jpg","foco":0.5,"desde_frase":6,"titulo":"Récord mundial al construirse","sub":"Hoy, Bien de Interés Cultural"},
+  {"tipo":"cierre","fotos":["medios/2026-12-06-mercado-hd/aerea3.jpg","medios/2026-12-06-mercado-hd/exterior02.jpg","medios/2026-12-06-mercado-hd/interior02.jpg","medios/2026-12-06-mercado-hd/aerea1.jpg"],"desde_frase":8,
+   "titulo":"ALGECIRAS","sub":["Mercado","Ingeniero Torroja"],"pastilla":"¿HAS COMPRADO AQUÍ?","pastilla_frase":8}
+ ]}
