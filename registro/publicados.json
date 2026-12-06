@@ -20,5 +20,44 @@
             "estado": "prueba"
         },
         "incidencias": ""
+    },
+    {
+        "fecha": "2026-12-06",
+        "reel": {
+            "tema": "Mercado Ingeniero Torroja: cúpula de 9 cm de grosor y casi 48 m sin columnas",
+            "lugares": [
+                "Algeciras"
+            ],
+            "musica": "Inspired",
+            "enfoque": "curiosidad / arquitectura",
+            "fuentes": [
+                "mercasa.es (Mercado Ingeniero Torroja de Algeciras)",
+                "ietcc.csic.es (4-algeciras.pdf)",
+                "andalucia.org"
+            ],
+            "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+            "metricool_ids": [
+                456149831,
+                456149974,
+                456149851
+            ]
+        },
+        "post": {
+            "tema": "Castillo de Jimena de la Frontera",
+            "tipo": "ficha",
+            "fondo": "verde",
+            "fuentes": [
+                "turismojimenadelafrontera.es (folleto oficial del castillo)",
+                "Wikipedia: Castle of Jimena de la Frontera"
+            ],
+            "estado": "programado 20:00 (IG, FB, TikTok foto)",
+            "metricool_ids": [
+                456149981,
+                456149991,
+                456150000
+            ]
+        },
+        "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok (18 h = 677, mejor franja 18-22; 20 h = 579, la mejor a 2 h del reel). Instagram aún sin datos (todo 0).",
+        "incidencias": "Descartado post sobre la anchura del Estrecho: las fuentes no coinciden (14,4 km frente a 13 km). Espesor de la cúpula: 9 cm según CSIC/IETcc y Mercasa (Structurae da 10 cm mínimo); se usa 9 cm, el dato del propio Torroja. Ficha del castillo reducida a 3 filas por espacio (fuera el Baño de la Reina Mora). Sigue en Metricool un borrador de prueba del 5-dic a las 12:00 («PRUEBA DE AUTOMATIZACIÓN · NO PUBLICAR», draft, solo IG): no se ha tocado; como es borrador, no debería publicarse."
     }
 ]
