@@ -1,0 +1,15 @@
+{"id":"2026-12-07-punta-tarifa","audio":"audio/2026-12-07-punta-tarifa",
+ "pausas":[0.2,0.4,0.3,0.4,0.15,0.4,0.35,0.4,0.9],
+ "musica":"medios/musica/Rainbows.mp3","musica_desde":"auto","musica_vol":0.7,
+ "escenas":[
+  {"tipo":"gancho","foto":"medios/2026-12-07-tarifa-hd/vista_isla.jpg","foco":0.6,"desde_frase":0,
+   "cajas":["AQUÍ SE ACABA","EUROPA"],"pastilla":"EL PUNTO MÁS AL SUR DEL CONTINENTE","pastilla_frase":1},
+  {"tipo":"lugar","foto":"medios/2026-12-07-tarifa-hd/faro_mar.jpg","foco":0.5,"desde_frase":2,
+   "titulo":"Isla de las Palomas","sub":"Punta de Tarifa · Tarifa"},
+  {"tipo":"dato","foto":"medios/2026-12-07-tarifa-hd/isla_playa.jpg","foco":0.5,"desde_frase":3,"cifra":"1808","texto":"una escollera la unió a tierra"},
+  {"tipo":"texto","foto":"medios/2026-12-07-tarifa-hd/vista_isla2.jpg","foco":0.5,"desde_frase":4,"titulo":"A un lado, el Mediterráneo","sub":"Al otro, el Atlántico"},
+  {"tipo":"texto","foto":"medios/2026-12-07-tarifa-hd/faro.jpg","foco":0.3,"desde_frase":6,"titulo":"Un faro sobre una antigua torre vigía"},
+  {"tipo":"dato","foto":"medios/2026-12-07-tarifa-hd/marruecos.jpg","foco":0.5,"desde_frase":7,"cifra":"ÁFRICA","texto":"enfrente, en días claros"},
+  {"tipo":"cierre","fotos":["medios/2026-12-07-tarifa-hd/vista_isla.jpg","medios/2026-12-07-tarifa-hd/faro_mar.jpg","medios/2026-12-07-tarifa-hd/faro.jpg","medios/2026-12-07-tarifa-hd/marruecos.jpg"],"desde_frase":8,
+   "titulo":"TARIFA","sub":["Donde se acaba","Europa"],"pastilla":"MÁNDASELO A QUIEN NO HA VENIDO","pastilla_frase":8}
+ ]}
