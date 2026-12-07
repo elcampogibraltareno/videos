@@ -1,63 +1,106 @@
 [
-    {
-        "fecha": "2026-12-05",
-        "reel": {
-            "tema": "Cinco planes para el puente sin salir del Campo (prueba, no publicado)",
-            "lugares": [
-                "Bolonia",
-                "Baelo Claudia",
-                "Castellar Viejo",
-                "Los Alcornocales",
-                "Tarifa"
-            ],
-            "musica": "Nonstop",
-            "estado": "prueba"
-        },
-        "post": {
-            "tema": "Baelo Claudia (prueba, no publicado)",
-            "tipo": "ficha",
-            "fondo": "arena",
-            "estado": "prueba"
-        },
-        "incidencias": ""
-    },
-    {
-        "fecha": "2026-12-06",
-        "reel": {
-            "tema": "Mercado Ingeniero Torroja: cúpula de 9 cm de grosor y casi 48 m sin columnas",
-            "lugares": [
-                "Algeciras"
-            ],
-            "musica": "Inspired",
-            "enfoque": "curiosidad / arquitectura",
-            "fuentes": [
-                "mercasa.es (Mercado Ingeniero Torroja de Algeciras)",
-                "ietcc.csic.es (4-algeciras.pdf)",
-                "andalucia.org"
-            ],
-            "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
-            "metricool_ids": [
-                456149831,
-                456149974,
-                456149851
-            ]
-        },
-        "post": {
-            "tema": "Castillo de Jimena de la Frontera",
-            "tipo": "ficha",
-            "fondo": "verde",
-            "fuentes": [
-                "turismojimenadelafrontera.es (folleto oficial del castillo)",
-                "Wikipedia: Castle of Jimena de la Frontera"
-            ],
-            "estado": "programado 20:00 (IG, FB, TikTok foto)",
-            "metricool_ids": [
-                456149981,
-                456149991,
-                456150000
-            ]
-        },
-        "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok (18 h = 677, mejor franja 18-22; 20 h = 579, la mejor a 2 h del reel). Instagram aún sin datos (todo 0).",
-        "incidencias": "Descartado post sobre la anchura del Estrecho: las fuentes no coinciden (14,4 km frente a 13 km). Espesor de la cúpula: 9 cm según CSIC/IETcc y Mercasa (Structurae da 10 cm mínimo); se usa 9 cm, el dato del propio Torroja. Ficha del castillo reducida a 3 filas por espacio (fuera el Baño de la Reina Mora). Sigue en Metricool un borrador de prueba del 5-dic a las 12:00 («PRUEBA DE AUTOMATIZACIÓN · NO PUBLICAR», draft, solo IG): no se ha tocado; como es borrador, no debería publicarse."
-    }
+ {
+  "fecha": "2026-12-05",
+  "reel": {
+   "tema": "Cinco planes para el puente sin salir del Campo (prueba, no publicado)",
+   "lugares": [
+    "Bolonia",
+    "Baelo Claudia",
+    "Castellar Viejo",
+    "Los Alcornocales",
+    "Tarifa"
+   ],
+   "musica": "Nonstop",
+   "estado": "prueba"
+  },
+  "post": {
+   "tema": "Baelo Claudia (prueba, no publicado)",
+   "tipo": "ficha",
+   "fondo": "arena",
+   "estado": "prueba"
+  },
+  "incidencias": ""
+ },
+ {
+  "fecha": "2026-12-06",
+  "reel": {
+   "tema": "Mercado Ingeniero Torroja: cúpula de 9 cm de grosor y casi 48 m sin columnas",
+   "lugares": [
+    "Algeciras"
+   ],
+   "musica": "Inspired",
+   "enfoque": "curiosidad / arquitectura",
+   "fuentes": [
+    "mercasa.es (Mercado Ingeniero Torroja de Algeciras)",
+    "ietcc.csic.es (4-algeciras.pdf)",
+    "andalucia.org"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    456149831,
+    456149974,
+    456149851
+   ]
+  },
+  "post": {
+   "tema": "Castillo de Jimena de la Frontera",
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "turismojimenadelafrontera.es (folleto oficial del castillo)",
+    "Wikipedia: Castle of Jimena de la Frontera"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    456149981,
+    456149991,
+    456150000
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok (18 h = 677, mejor franja 18-22; 20 h = 579, la mejor a 2 h del reel). Instagram aún sin datos (todo 0).",
+  "incidencias": "Descartado post sobre la anchura del Estrecho: las fuentes no coinciden (14,4 km frente a 13 km). Espesor de la cúpula: 9 cm según CSIC/IETcc y Mercasa (Structurae da 10 cm mínimo); se usa 9 cm, el dato del propio Torroja. Ficha del castillo reducida a 3 filas por espacio (fuera el Baño de la Reina Mora). Sigue en Metricool un borrador de prueba del 5-dic a las 12:00 («PRUEBA DE AUTOMATIZACIÓN · NO PUBLICAR», draft, solo IG): no se ha tocado; como es borrador, no debería publicarse."
+ },
+ {
+  "fecha": "2026-12-07",
+  "reel": {
+   "tema": "Punta de Tarifa / Isla de las Palomas: donde se acaba la Europa continental",
+   "lugares": [
+    "Tarifa"
+   ],
+   "musica": "Rainbows",
+   "enfoque": "rincón / curiosidad geográfica",
+   "fuentes": [
+    "Wikipedia: Punta de Tarifa e Isla de Las Palomas",
+    "Almoraima (Instituto de Estudios Campogibraltareños): escollera de 1808 y torre almenara convertida en faro",
+    "elDiario.es (5-ago-2026): Mediterráneo y Atlántico, faro sobre torre vigía, África visible"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    457331633,
+    457331849,
+    457331764
+   ],
+   "duracion_s": 24.9,
+   "lufs": -14.2
+  },
+  "post": {
+   "tema": "Parque Natural Los Alcornocales",
+   "tipo": "ficha",
+   "fondo": "arena",
+   "fuentes": [
+    "spain.info (Turespaña): mayor alcornocal de la Península, canutos",
+    "Junta de Andalucía, II PDS Los Alcornocales: Ley 2/1989, 18 municipios, canutos con laurisilva relicta",
+    "Junta de Andalucía (parque14.pdf): corcho como aprovechamiento más extendido y antiguo",
+    "Wikipedia: Los Alcornocales Natural Park"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    457332037,
+    457332073,
+    457332094
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy lunes (18 h = 1096, la mejor entre 18 y 22; 20 h = 702, la mejor de tarde-noche a 2 h del reel; 16 h daba 906 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Superficie del parque descartada: las fuentes no coinciden (167.767, 170.025 y 173.648 ha). Descartado decir que el corcho se saca a mano (sin fuente). Foto panorámica de la isla descartada por baja resolución (1600x488) y carteles Mediterráneo/Atlántico descartados (el proceso excluye carteles). Primer intento de TikTok del reel rechazado por falta de tiktokData.title; repetido con título y programado bien. Post tipográfico sin créditos."
+ }
 ]
