@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-08-castellar-viejo",
+ "audio": "audio/2026-12-08-castellar-viejo",
+ "pausas": [
+  0.3,
+  0.4,
+  0.35,
+  0.4,
+  0.4,
+  0.4,
+  0.35,
+  0.5,
+  0.9
+ ],
+ "musica": "medios/musica/Evening.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-08-castellar-hd/castillo_norte.jpg",
+   "foco": 0.5,
+   "desde_frase": 0,
+   "cajas": [
+    "ESTE PUEBLO ESTÁ",
+    "DENTRO DE UN CASTILLO"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-08-castellar-hd/murallas_sur.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Castellar Viejo",
+   "sub": "Castellar de la Frontera"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-08-castellar-hd/torre_embalse.jpg",
+   "foco": 0.4,
+   "desde_frase": 2,
+   "cifra": "SIGLOS XIII-XIV",
+   "texto": "se levantó su fortaleza"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-08-castellar-hd2/embalse_pueblo.jpg",
+   "foco": 0.38,
+   "desde_frase": 3,
+   "titulo": "Vigilaba la frontera nazarí"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-08-castellar-hd/calle1.jpg",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "titulo": "Calles empedradas",
+   "sub": "tras la puerta de la Villa"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-08-castellar-hd/calle2.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "cifra": "AÑOS 70",
+   "texto": "sus vecinos se mudaron a Castellar Nuevo"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-08-castellar-hd/embalse_atardecer.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "El embalse del Guadarranque",
+   "sub": "a sus pies"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-08-castellar-hd/calle3.jpg",
+   "foco": 0.5,
+   "desde_frase": 7,
+   "cifra": "2006",
+   "texto": "Conjunto Histórico"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-08-castellar-hd/castillo_norte.jpg",
+    "medios/2026-12-08-castellar-hd/murallas_sur.jpg",
+    "medios/2026-12-08-castellar-hd/calle1.jpg",
+    "medios/2026-12-08-castellar-hd/embalse_atardecer.jpg"
+   ],
+   "desde_frase": 8,
+   "titulo": "CASTELLAR",
+   "sub": [
+    "Un pueblo dentro",
+    "de un castillo"
+   ],
+   "pastilla": "GUÁRDALO PARA TU ESCAPADA",
+   "pastilla_frase": 8
+  }
+ ]
+}
