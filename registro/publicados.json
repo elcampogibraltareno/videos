@@ -102,5 +102,51 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy lunes (18 h = 1096, la mejor entre 18 y 22; 20 h = 702, la mejor de tarde-noche a 2 h del reel; 16 h daba 906 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Superficie del parque descartada: las fuentes no coinciden (167.767, 170.025 y 173.648 ha). Descartado decir que el corcho se saca a mano (sin fuente). Foto panorámica de la isla descartada por baja resolución (1600x488) y carteles Mediterráneo/Atlántico descartados (el proceso excluye carteles). Primer intento de TikTok del reel rechazado por falta de tiktokData.title; repetido con título y programado bien. Post tipográfico sin créditos."
+ },
+ {
+  "fecha": "2026-12-08",
+  "reel": {
+   "tema": "Castellar Viejo: un pueblo dentro de un castillo",
+   "lugares": [
+    "Castellar de la Frontera"
+   ],
+   "musica": "Evening",
+   "voz": "Ximena (es-ES-XimenaNeural)",
+   "enfoque": "rincón / historia",
+   "fuentes": [
+    "BOJA 70/2006, Decreto 73/2006: Conjunto Histórico; fortificación de los siglos XIII y XIV",
+    "IAPH (Junta), ficha del paisaje de interés cultural de Castellar: vigilancia de la frontera nazarí",
+    "Diputación de Cádiz, Guía de Castellar: puerta de la Villa, calles empedradas, vistas al embalse, pueblo nuevo para reubicar a los vecinos",
+    "andalucia.org: casco antiguo dentro de las murallas, Castellar Nuevo creado en 1971, embalse del Guadarranque al pie",
+    "Wikipedia: Castellar de la Frontera (pueblo dentro de una fortaleza; vecinos trasladados en los años setenta)"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    458962410,
+    458962423,
+    458962432
+   ],
+   "duracion_s": 29.0,
+   "lufs": -14.0
+  },
+  "post": {
+   "tema": "San Martín del Tesorillo, el municipio más joven de la provincia de Cádiz",
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "BOE-A-2019-793 (Decreto 181/2018, de 2 de octubre): creación del municipio por segregación de Jimena de la Frontera",
+    "Diputación de Cádiz / cadizturismo.com: municipio más joven de la provincia; naranjas, mangos y aguacates; Guadiaro",
+    "Wikipedia: List of municipalities in Cádiz (45, Tesorillo independiente en 2018) y San Martín del Tesorillo (colonia agrícola en 1879)",
+    "andalucia.com: fundado en 1879, naranjales"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    458962568,
+    458962579,
+    458962593
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy martes (18 h = 1119, la mejor entre 18 y 22; 20 h = 767, la mejor de tarde-noche a 2 h del reel). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Hoy es la Inmaculada (festivo), pero no hay celebración local verificable que encaje; se eligen rincón (Castellar) y pueblo (Tesorillo), lugares aún no tratados. Descartado decir que el nombre de Tesorillo honra a Martín Larios (solo lo afirma la Diputación). Ficha del post reducida a 2 filas por espacio (1879 va en el copy). Foto de gancho «Castillo-Palacio… Siglo XIV a XIX» descartada por calidad (parece foto de una pantalla, con moaré); se usa la vista norte. Pastilla del gancho quitada porque no llegaba a verse. Las fotos de calles (Karmelo26, CC0) son de 1080 px, algo escaladas. Hubo que instalar brotli para las fuentes WOFF2."
  }
 ]
