@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-09-carteia",
+ "audio": "audio/2026-12-09-carteia",
+ "pausas": [
+  0.35,
+  0.4,
+  0.4,
+  0.4,
+  0.45,
+  0.4,
+  0.6,
+  0.9
+ ],
+ "musica": "medios/musica/Crinoline_Dreams.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-09-carteia-hd/foro8.jpg",
+   "foco": 0.6,
+   "desde_frase": 0,
+   "cajas": [
+    "LA PRIMERA COLONIA",
+    "LATINA FUERA",
+    "DE ITALIA"
+   ],
+   "pastilla": "ESTÁ EN EL CAMPO DE GIBRALTAR",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-09-carteia-hd/foro2.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Carteia",
+   "sub": "San Roque · bahía de Algeciras"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-09-carteia-hd/foro4.jpg",
+   "foco": 0.5,
+   "desde_frase": 2,
+   "titulo": "Antes, ciudad cartaginesa"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-09-carteia-hd/domus1.jpg",
+   "foco": 0.5,
+   "desde_frase": 3,
+   "titulo": "Hijos de soldados romanos",
+   "sub": "y mujeres hispanas"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-09-carteia-hd/foro1.jpg",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "cifra": "171 A. C.",
+   "texto": "colonia latina por decisión del Senado"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-09-carteia-hd/termas1.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "titulo": "Templo, termas y salazones"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-09-carteia-hd/termas3.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "Visita guiada y gratuita",
+   "sub": "con reserva previa"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-09-carteia-hd/foro8.jpg",
+    "medios/2026-12-09-carteia-hd/termas2.jpg",
+    "medios/2026-12-09-carteia-hd/domus2.jpg",
+    "medios/2026-12-09-carteia-hd/foro2.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "CARTEIA",
+   "sub": [
+    "Roma, en",
+    "San Roque"
+   ],
+   "pastilla": "GUÁRDALO Y COMPÁRTELO",
+   "pastilla_frase": 7
+  }
+ ]
+}
