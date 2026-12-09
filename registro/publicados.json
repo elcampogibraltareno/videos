@@ -148,5 +148,51 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy martes (18 h = 1119, la mejor entre 18 y 22; 20 h = 767, la mejor de tarde-noche a 2 h del reel). Instagram sigue sin datos (todo 0).",
   "incidencias": "Hoy es la Inmaculada (festivo), pero no hay celebración local verificable que encaje; se eligen rincón (Castellar) y pueblo (Tesorillo), lugares aún no tratados. Descartado decir que el nombre de Tesorillo honra a Martín Larios (solo lo afirma la Diputación). Ficha del post reducida a 2 filas por espacio (1879 va en el copy). Foto de gancho «Castillo-Palacio… Siglo XIV a XIX» descartada por calidad (parece foto de una pantalla, con moaré); se usa la vista norte. Pastilla del gancho quitada porque no llegaba a verse. Las fotos de calles (Karmelo26, CC0) son de 1080 px, algo escaladas. Hubo que instalar brotli para las fuentes WOFF2."
+ },
+ {
+  "fecha": "2026-12-09",
+  "reel": {
+   "tema": "Carteia: la primera colonia latina fuera de Italia",
+   "lugares": [
+    "San Roque",
+    "Carteia"
+   ],
+   "musica": "Crinoline Dreams",
+   "voz": "Álvaro (es-ES-AlvaroNeural)",
+   "enfoque": "historia / arqueología",
+   "fuentes": [
+    "Junta de Andalucía, Enclave Arqueológico de Carteia: fundación púnica, Colonia Libertinorum en 171 a. C., primera colonia latina fuera de Italia, templo, termas, factoría de salazones, visita guiada gratuita con reserva",
+    "Wikipedia: Carteia (Livio, hijos de soldados romanos y mujeres hispanas; 171 a. C.; templo y termas)"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    460442713,
+    460442734,
+    460442753
+   ],
+   "duracion_s": 29.9,
+   "lufs": -14.0
+  },
+  "post": {
+   "tema": "Bacinete: arte rupestre en la Sierra del Niño",
+   "lugares": [
+    "Los Barrios"
+   ],
+   "tipo": "ficha",
+   "fondo": "arena",
+   "fuentes": [
+    "Wikipedia: Cave of Bacinete (Los Barrios, Los Alcornocales, arte prehistórico, BIC 1985)",
+    "Diputación de Cádiz, ficha del sendero Santuario de Bacinete: Sierra del Niño, figuras esquemáticas",
+    "Espacio, Tiempo y Forma (UNED): conjunto rupestre de Bacinete, horizonte esquemático postpaleolítico"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    460442988,
+    460443006,
+    460443016
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy miércoles (18 h = 1386, la mejor entre 18 y 22; 20 h = 907, la mejor de tarde-noche a 2 h del reel; 10 h daba 1432 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Descartado post sobre el origen del nombre de La Línea de la Concepción: las fuentes no coinciden (segregación en 1870 frente a municipio en 1873; origen del «de la Concepción»). En Carteia no se da fecha de fundación: Wikipedia (Estrabón) habla de asentamiento fenicio del 940 a. C. y la Junta dice que la fundaron los púnicos en el siglo IV a. C.; se dice solo que fue ciudad cartaginesa. En Bacinete no se precisa la cronología (Edad de los Metales según la Diputación, postpaleolítico según UNED): se dice «hace miles de años». Las fotos de «Foro» se usan sin llamarlas templo; la de las termas acompaña a «templo, termas y salazones». reel.py subió musica_vol a 1.097 por su ajuste automático de mezcla (música −15 dB bajo la voz), por encima del 0,5–0,9 orientativo. Mapas y planos de Commons descartados."
  }
 ]
