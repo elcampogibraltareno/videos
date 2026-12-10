@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-10-duna-bolonia",
+ "audio": "audio/2026-12-10-duna-bolonia",
+ "pausas": [
+  0.35,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.45,
+  0.6,
+  0.9
+ ],
+ "musica": "medios/musica/On_My_Way.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-10-bolonia-hd/arena.jpg",
+   "foco": 0.5,
+   "desde_frase": 0,
+   "cajas": [
+    "ESTO NO ES",
+    "EL SÁHARA"
+   ],
+   "pastilla": "ESTÁ EN TARIFA",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-10-bolonia-hd/bolonia6010.jpg",
+   "foco": 0.55,
+   "desde_frase": 1,
+   "titulo": "Duna de Bolonia",
+   "sub": "Tarifa · playa de Bolonia"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-10-bolonia-hd/duna_playa.jpg",
+   "foco": 0.85,
+   "desde_frase": 2,
+   "cifra": "+30 M",
+   "texto": "de altura"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-10-bolonia-hd/duna_sur.jpg",
+   "foco": 0.7,
+   "desde_frase": 3,
+   "titulo": "Una duna viva",
+   "sub": "el levante la empuja tierra adentro"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-10-bolonia-hd/pinar.jpg",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "titulo": "Avanza hacia el pinar"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-10-bolonia-hd/duna_bosque.jpg",
+   "foco": 0.4,
+   "desde_frase": 5,
+   "titulo": "Monumento Natural",
+   "sub": "de Andalucía desde 2001"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-10-bolonia-hd/baelo.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "Baelo Claudia",
+   "sub": "ruinas romanas muy cerca"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-10-bolonia-hd/duna_playa.jpg",
+    "medios/2026-12-10-bolonia-hd/arena.jpg",
+    "medios/2026-12-10-bolonia-hd/pinar.jpg",
+    "medios/2026-12-10-bolonia-hd/baelo.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "DUNA DE BOLONIA",
+   "sub": [
+    "un desierto",
+    "junto al Estrecho"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 7
+  }
+ ]
+}
