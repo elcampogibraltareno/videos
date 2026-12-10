@@ -194,5 +194,51 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy miércoles (18 h = 1386, la mejor entre 18 y 22; 20 h = 907, la mejor de tarde-noche a 2 h del reel; 10 h daba 1432 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Descartado post sobre el origen del nombre de La Línea de la Concepción: las fuentes no coinciden (segregación en 1870 frente a municipio en 1873; origen del «de la Concepción»). En Carteia no se da fecha de fundación: Wikipedia (Estrabón) habla de asentamiento fenicio del 940 a. C. y la Junta dice que la fundaron los púnicos en el siglo IV a. C.; se dice solo que fue ciudad cartaginesa. En Bacinete no se precisa la cronología (Edad de los Metales según la Diputación, postpaleolítico según UNED): se dice «hace miles de años». Las fotos de «Foro» se usan sin llamarlas templo; la de las termas acompaña a «templo, termas y salazones». reel.py subió musica_vol a 1.097 por su ajuste automático de mezcla (música −15 dB bajo la voz), por encima del 0,5–0,9 orientativo. Mapas y planos de Commons descartados."
+ },
+ {
+  "fecha": "2026-12-10",
+  "reel": {
+   "tema": "Duna de Bolonia: más de 30 m de arena que el levante empuja hacia el pinar",
+   "lugares": [
+    "Tarifa",
+    "Bolonia"
+   ],
+   "musica": "On My Way",
+   "voz": "Ximena (es-ES-XimenaNeural)",
+   "enfoque": "rincón / naturaleza",
+   "fuentes": [
+    "Junta de Andalucía (Consejo de Gobierno, declaración de los primeros 23 monumentos naturales, Decreto 511/01): duna activa de más de 30 m, Tarifa, abierta al levante, junto a Baelo Claudia",
+    "andalucia.org (Turismo Andalucía): más de 30 m, avanza tierra adentro con el levante hacia el pinar, Parque Natural del Estrecho, 23-11-2001",
+    "Hispanopedia (Duna de Bolonia): más de 30 m, Monumento Natural en 2001"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    462006823,
+    462006832,
+    462006845
+   ],
+   "duracion_s": 25.3,
+   "lufs": -14.0
+  },
+  "post": {
+   "tema": "Fuerte de Santa Bárbara, resto de la Línea de Contravalación",
+   "lugares": [
+    "La Línea de la Concepción"
+   ],
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "Instituto de Estudios Campogibraltareños (Almoraima, «La Línea de Contravalación»): obras desde finales de 1730, voladura en 1810 por avance francés con autorización española, Santa Bárbara en el flanco de levante y elemento mejor conservado",
+    "Wikipedia: Lines of Contravallation of Gibraltar y Ruins of Fort St. Barbara (inicio en noviembre de 1730, fuerte en el extremo este, volado el 14-2-1810, cimientos visibles)"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    462006975,
+    462006990,
+    462007010
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy jueves (18 h = 1378, la mejor entre 18 y 22; 20 h = 838, la mejor de tarde-noche a 2 h del reel; 10 h daba 1471 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Anchura de la duna descartada: las fuentes no coinciden (unos 200 m según andalucia.org, unos 500 m según Hispanopedia). En el post no se menciona la soberanía de Gibraltar ni el origen del nombre de La Línea (fuentes no explícitas); ficha reducida a 2 filas por espacio (lo de «mejor conservado» va en el copy). Foto de Baelo Claudia rotulada «muy cerca» y no «al lado», como dicen las fuentes. reel.py bajó musica_vol a 0,355 por su ajuste automático de mezcla (música −15 dB bajo la voz), por debajo del 0,5–0,9 orientativo; LUFS −14,0. Créditos del Short de YouTube puestos también al final de la descripción (atribución CC BY-SA), igual que en TikTok. Sin fecha señalada verificable para hoy en el Campo; se eligen naturaleza (Tarifa) e historia (La Línea, aún no tratada)."
  }
 ]
