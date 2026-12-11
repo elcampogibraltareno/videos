@@ -240,5 +240,52 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy jueves (18 h = 1378, la mejor entre 18 y 22; 20 h = 838, la mejor de tarde-noche a 2 h del reel; 10 h daba 1471 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Anchura de la duna descartada: las fuentes no coinciden (unos 200 m según andalucia.org, unos 500 m según Hispanopedia). En el post no se menciona la soberanía de Gibraltar ni el origen del nombre de La Línea (fuentes no explícitas); ficha reducida a 2 filas por espacio (lo de «mejor conservado» va en el copy). Foto de Baelo Claudia rotulada «muy cerca» y no «al lado», como dicen las fuentes. reel.py bajó musica_vol a 0,355 por su ajuste automático de mezcla (música −15 dB bajo la voz), por debajo del 0,5–0,9 orientativo; LUFS −14,0. Créditos del Short de YouTube puestos también al final de la descripción (atribución CC BY-SA), igual que en TikTok. Sin fecha señalada verificable para hoy en el Campo; se eligen naturaleza (Tarifa) e historia (La Línea, aún no tratada)."
+ },
+ {
+  "fecha": "2026-12-11",
+  "reel": {
+   "tema": "Macacos de Berbería del Peñón: los únicos monos salvajes de Europa",
+   "lugares": [
+    "Gibraltar"
+   ],
+   "musica": "Cheery Monday",
+   "voz": "Álvaro (es-ES-AlvaroNeural)",
+   "enfoque": "naturaleza / fauna",
+   "fuentes": [
+    "Gobierno de Gibraltar (gibraltar.gov.gi, Ape Management): único primate salvaje en libertad de Europa, solo en el Peñón, darles de comer es ilegal",
+    "Wikipedia: Barbary macaques in Gibraltar (única población salvaje de monos de Europa, sin cola, Upper Rock del Gibraltar Nature Reserve, especie en peligro según la UICN, originaria del Atlas y el Rif)",
+    "Natural History Museum de Londres: únicos monos en libertad de Europa, sin cola, especie surgida en el norte de África, En Peligro en la Lista Roja de la UICN",
+    "gibraltar.com (turismo de Gibraltar): única población salvaje de Europa, sin cola, Upper Rock, prohibido darles de comer"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    463546890,
+    463546915,
+    463546933
+   ],
+   "duracion_s": 22.2,
+   "lufs": -14.2
+  },
+  "post": {
+   "tema": "Origen del nombre de Algeciras: al-Yazira al-Jadra, «la isla verde»",
+   "lugares": [
+    "Algeciras"
+   ],
+   "tipo": "dato",
+   "fondo": "arena",
+   "fuentes": [
+    "Britannica (Algeciras): Al-Jazīrah al-Khaḍrāʾ significa Isla Verde, por la Isla Verde frente a la costa",
+    "andalucia.org (Turismo Andalucía): el nombre viene del árabe y significa «la isla verde», por un islote frondoso de la bahía",
+    "Wikipedia: Fuerte de Isla Verde (la isla dio nombre a la ciudad)"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    463547120,
+    463547138,
+    463547154
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy viernes (18 h = 1222, la mejor entre 18 y 22; 20 h = 689, la mejor de tarde-noche a 2 h del reel; 10 h daba 1379 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada verificable para hoy; se eligen fauna (Gibraltar, aún no tratado) y habla/historia (Algeciras, nombre). Número de macacos descartado: las fuentes no coinciden (unos 300 según Wikipedia y gibraltar.com, unos 230 según el NHM); multa por alimentarlos descartada (500 £ según el Gobierno, hasta 4.000 £ según Wikipedia): solo se dice que está prohibido. No se menciona la leyenda de los monos ni nada de soberanía. Descartados como temas del post las Murallas Meriníes (datación discutida) y el Pinar del Rey (sin segunda fuente para su origen). Foto de Wolfgang Moroder excluida (su licencia pide no usarla en redes) y foto de una hembra sentada (mar.jpg) cambiada por otra por pudor. Créditos del Short de YouTube también al final de la descripción. Post tipográfico sin créditos."
  }
 ]
