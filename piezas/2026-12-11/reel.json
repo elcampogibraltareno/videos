@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-11-monos-gibraltar",
+ "audio": "audio/2026-12-11-monos-gibraltar",
+ "pausas": [
+  0.35,
+  0.4,
+  0.4,
+  0.35,
+  0.45,
+  0.4,
+  0.6,
+  0.9
+ ],
+ "musica": "medios/musica/Cheery_Monday.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-11-monos-hd/cara.jpg",
+   "foco": 0.5,
+   "desde_frase": 0,
+   "cajas": [
+    "LOS ÚNICOS MONOS",
+    "SALVAJES DE EUROPA"
+   ],
+   "pastilla": "VIVEN AQUÍ AL LADO",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-11-monos-hd/penon.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Peñón de Gibraltar",
+   "sub": "en lo alto de la Roca"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-11-monos-hd/sin_cola.jpg",
+   "foco": 0.34,
+   "desde_frase": 2,
+   "titulo": "Macacos de Berbería",
+   "sub": "y no tienen cola"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-11-monos-hd/roca.jpg",
+   "foco": 0.5,
+   "desde_frase": 3,
+   "titulo": "Del norte de África",
+   "sub": "allí es originaria su especie"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-11-monos-hd/familia.jpg",
+   "foco": 0.6,
+   "desde_frase": 4,
+   "titulo": "En peligro",
+   "sub": "de extinción"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-11-monos-hd/reserva.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "titulo": "Reserva natural",
+   "sub": "en la parte alta del Peñón"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-11-monos-hd/comida.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "No les des de comer",
+   "sub": "está prohibido"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-11-monos-hd/pareja.jpg",
+    "medios/2026-12-11-monos-hd/salto.jpg",
+    "medios/2026-12-11-monos-hd/familia.jpg",
+    "medios/2026-12-11-monos-hd/cara.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "MONOS DEL PEÑÓN",
+   "sub": [
+    "los únicos salvajes",
+    "de Europa"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 7
+  }
+ ]
+}
