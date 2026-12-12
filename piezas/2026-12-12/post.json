@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-12-levante-poniente",
+ "tipo": "ficha",
+ "pastilla": "COSAS DE AQUÍ · EL VIENTO",
+ "titulo": "Levante y poniente",
+ "sub": "Los dos vientos que mandan en el Estrecho",
+ "lugar": "Estrecho de Gibraltar",
+ "filas": [
+  ["LEVANTE", "Sopla del este y el Estrecho lo encajona y acelera"],
+  ["PONIENTE", "Sopla del oeste, desde el Atlántico"]
+ ],
+ "fondo": "verde"
+}

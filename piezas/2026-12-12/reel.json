@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-12-hozgarganta",
+ "audio": "audio/2026-12-12-hozgarganta",
+ "pausas": [0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.45, 0.9],
+ "musica": "medios/musica/Fretless.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {"tipo": "gancho", "foto": "medios/2026-12-12-hozgarganta-hd/calma.jpg", "foco": 0.5, "desde_frase": 0,
+   "cajas": ["UN RÍO", "SIN PRESAS"], "pastilla": "QUEDAN MUY POCOS EN ANDALUCÍA", "pastilla_frase": 0},
+  {"tipo": "lugar", "foto": "medios/2026-12-12-hozgarganta-hd/jimena.jpg", "foco": 0.5, "desde_frase": 1,
+   "titulo": "Río Hozgarganta", "sub": "Jimena de la Frontera"},
+  {"tipo": "texto", "foto": "medios/2026-12-12-hozgarganta-hd/roca.jpg", "foco": 0.5, "desde_frase": 2,
+   "titulo": "Nace en la sierra del Aljibe", "sub": "en Los Alcornocales"},
+  {"tipo": "texto", "foto": "medios/2026-12-12-hozgarganta-hd/panorama.jpg", "foco": 0.5, "desde_frase": 3,
+   "titulo": "Reserva natural fluvial", "sub": "en su tramo alto"},
+  {"tipo": "texto", "foto": "medios/2026-12-12-hozgarganta-hd/orilla.jpg", "foco": 0.5, "desde_frase": 4,
+   "titulo": "Alisos, fresnos y alcornoques", "sub": "en sus orillas"},
+  {"tipo": "texto", "foto": "medios/2026-12-12-hozgarganta-hd/sombra.jpg", "foco": 0.5, "desde_frase": 5,
+   "titulo": "Aquí vive la nutria", "sub": "en sus aguas"},
+  {"tipo": "texto", "foto": "medios/2026-12-12-hozgarganta-hd/reflejo.jpg", "foco": 0.5, "desde_frase": 6,
+   "titulo": "Un sendero junto a Jimena", "sub": "entre restos de molinos"},
+  {"tipo": "cierre", "fotos": ["medios/2026-12-12-hozgarganta-hd/calma.jpg", "medios/2026-12-12-hozgarganta-hd/jimena.jpg", "medios/2026-12-12-hozgarganta-hd/roca.jpg", "medios/2026-12-12-hozgarganta-hd/reflejo.jpg"], "desde_frase": 7,
+   "titulo": "RÍO HOZGARGANTA", "sub": ["un río sin presas", "en el Campo"], "pastilla": "GUÁRDALO", "pastilla_frase": 7}
+ ]
+}
