@@ -287,5 +287,52 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy viernes (18 h = 1222, la mejor entre 18 y 22; 20 h = 689, la mejor de tarde-noche a 2 h del reel; 10 h daba 1379 pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada verificable para hoy; se eligen fauna (Gibraltar, aún no tratado) y habla/historia (Algeciras, nombre). Número de macacos descartado: las fuentes no coinciden (unos 300 según Wikipedia y gibraltar.com, unos 230 según el NHM); multa por alimentarlos descartada (500 £ según el Gobierno, hasta 4.000 £ según Wikipedia): solo se dice que está prohibido. No se menciona la leyenda de los monos ni nada de soberanía. Descartados como temas del post las Murallas Meriníes (datación discutida) y el Pinar del Rey (sin segunda fuente para su origen). Foto de Wolfgang Moroder excluida (su licencia pide no usarla en redes) y foto de una hembra sentada (mar.jpg) cambiada por otra por pudor. Créditos del Short de YouTube también al final de la descripción. Post tipográfico sin créditos."
+ },
+ {
+  "fecha": "2026-12-12",
+  "reel": {
+   "tema": "Río Hozgarganta: uno de los pocos ríos de Andalucía sin presas",
+   "lugares": [
+    "Jimena de la Frontera",
+    "Los Alcornocales"
+   ],
+   "musica": "Fretless",
+   "voz": "Ximena (es-ES-XimenaNeural)",
+   "enfoque": "naturaleza / río",
+   "fuentes": [
+    "MITECO, Catálogo Nacional de Reservas Hidrológicas, Alto Hozgarganta: uno de los escasos cauces de Andalucía no regulados por presas, muy buen estado ecológico, quejigos, alisos, fresnos, acebuches y alcornoques",
+    "Junta de Andalucía, plan de la ZEC Ríos Guadiaro y Hozgarganta (ES6120031, copia en jandalitoral.org): nace en la sierra del Aljibe, recorre Los Alcornocales, con Guadiaro y Genal de los últimos grandes ríos andaluces sin grandes presas",
+    "Junta de Andalucía, ficha ZEC ES6120031: Jimena dentro del ámbito, destaca la presencia de nutria",
+    "Diputación de Cádiz (sendero del río Hozgarganta, junto a Jimena, 3,3 km, molinos) y andalucia.com (Molino de las Peñas, canales de la antigua fábrica)"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    464941024,
+    464941042,
+    464941057
+   ],
+   "duracion_s": 28.5,
+   "lufs": -14.1
+  },
+  "post": {
+   "tema": "Levante y poniente, los dos vientos del Estrecho",
+   "lugares": [
+    "Estrecho de Gibraltar"
+   ],
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "García de Pedraza y García Vega, «Vientos de Gibraltar» (divulgameteo.es): levante de componente E canalizado con efecto Venturi; poniente del W",
+    "AEMET, repositorio (XXXVI JAME, Ortega): flujo del este canalizado en el Estrecho que aumenta de velocidad; poniente del oeste por el proceso opuesto"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    464941187,
+    464941195,
+    464941201
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy sábado (18 h = 709, la mejor entre 18 y 22; 20 h = 523, la mejor de tarde-noche a 2 h del reel; 10 h daba 852 y 16 h 620, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin agenda de fin de semana ni fecha señalada verificable en webs oficiales del Campo (búsqueda de Navidad sin resultados locales); se eligen naturaleza (Jimena, río no tratado) y habla/clima (vientos). Se evita decir que el Hozgarganta no tiene ninguna presa: se dice «de los pocos ríos de Andalucía sin presas», como el MITECO. Sin cifras de días de levante o poniente (las fuentes las dan de forma distinta). Longitud del Guadiaro en Wikipedia (183 km) descartada por dudosa. Foto «Hozgarganta.jpg» descartada por autor sin identificar; sin foto de nutria (no habría sido del lugar). El primer intento de voz falló en Actions y la segunda ejecución generó el audio con el guion corregido (frase 4: «y está muy bien conservado» en lugar de un «por» causal no respaldado). reel.py subió musica_vol a 1.0 por su ajuste automático de mezcla (música −15 dB bajo la voz). Hubo que instalar brotli. Post tipográfico sin créditos."
  }
 ]
