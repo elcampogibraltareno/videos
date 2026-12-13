@@ -334,5 +334,53 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy sábado (18 h = 709, la mejor entre 18 y 22; 20 h = 523, la mejor de tarde-noche a 2 h del reel; 10 h daba 852 y 16 h 620, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin agenda de fin de semana ni fecha señalada verificable en webs oficiales del Campo (búsqueda de Navidad sin resultados locales); se eligen naturaleza (Jimena, río no tratado) y habla/clima (vientos). Se evita decir que el Hozgarganta no tiene ninguna presa: se dice «de los pocos ríos de Andalucía sin presas», como el MITECO. Sin cifras de días de levante o poniente (las fuentes las dan de forma distinta). Longitud del Guadiaro en Wikipedia (183 km) descartada por dudosa. Foto «Hozgarganta.jpg» descartada por autor sin identificar; sin foto de nutria (no habría sido del lugar). El primer intento de voz falló en Actions y la segunda ejecución generó el audio con el guion corregido (frase 4: «y está muy bien conservado» en lugar de un «por» causal no respaldado). reel.py subió musica_vol a 1.0 por su ajuste automático de mezcla (música −15 dB bajo la voz). Hubo que instalar brotli. Post tipográfico sin créditos."
+ },
+ {
+  "fecha": "2026-12-13",
+  "reel": {
+   "tema": "Marismas del río Palmones: un refugio para las aves en mitad de la bahía",
+   "lugares": [
+    "Los Barrios",
+    "Algeciras",
+    "Palmones"
+   ],
+   "musica": "Rainbows",
+   "voz": "Álvaro (es-ES-AlvaroNeural)",
+   "enfoque": "naturaleza / aves",
+   "fuentes": [
+    "Junta de Andalucía, ficha ZEC ES6120006: Algeciras y Los Barrios, Paraje Natural por Ley 2/1989, ZEPA, más de 200 especies de aves, águila pescadora, gaviota de Audouin, flamenco",
+    "Junta de Andalucía, plan ZEC Marismas del río Palmones (jandalitoral.org): desembocadura del Palmones en la bahía, rodeada de zonas urbanas e industriales y actividad portuaria, ruta migratoria entre Europa y África, marisma mareal, flamenco en censos de invernada",
+    "birdingplaces.eu: más de 200 especies, importante en invierno para el águila pescadora, flamenco, límite entre Los Barrios y Algeciras"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    465991511,
+    465991521,
+    465991532
+   ],
+   "duracion_s": 27.4,
+   "lufs": -14.0
+  },
+  "post": {
+   "tema": "Cueva de Gorham: neandertales en el Peñón",
+   "lugares": [
+    "Gibraltar"
+   ],
+   "tipo": "ficha",
+   "fondo": "arena",
+   "fuentes": [
+    "UNESCO (whc.unesco.org/es/list/1500): Patrimonio Mundial 2016, cara este del Peñón, neandertales durante más de 100.000 años, grabados rupestres abstractos",
+    "Gibraltar National Museum (gibmuseum.gi): inscripción en julio de 2016, cara este, ocupación de unos 100.000 años",
+    "Gobierno de Gibraltar (gibraltar.gov.gi/heritage): cuevas a nivel del mar en la cara este, grabado neandertal, UNESCO julio de 2016"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    465991660,
+    465991678,
+    465991691
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy domingo (18 h = 677, la mejor entre 18 y 22; 20 h = 579, la mejor de tarde-noche a 2 h del reel; 10 h daba 816 y 12 h 720, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo para hoy (domingo). Descartada como reel la Montera del Torero (Los Barrios): no se pudo confirmar en fuentes oficiales que sea monumento natural. Superficie de las marismas descartada (52,99 ha en la ficha ZEC frente a unas 113 ha en el plan, tras la ampliación). No hay fotos de aves tomadas en Palmones en Commons: las frases de aves van sobre paisaje de la marisma, sin presentar ninguna ave. Foto de la finca La Menacha cambiada por la de vegetación halófita (salían vacas en la escena del águila pescadora y el flamenco). En el post no se menciona a qué país pertenece el sitio UNESCO ni nada de soberanía; ficha reducida a 2 filas por espacio (lo de «junto al mar» va en la línea de lugar). Gibraltar repite tras el reel del 11-dic, con enfoque distinto (prehistoria). Pendiente para el 21-dic: posible efeméride del nacimiento de Paco de Lucía en Algeciras (verificar). Créditos del Short de YouTube también al final de la descripción. Post tipográfico sin créditos. musica_vol 0,7 sin ajuste automático (música −15,9 dB bajo la voz)."
  }
 ]
