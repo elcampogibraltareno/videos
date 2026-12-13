@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-13-palmones",
+ "audio": "audio/2026-12-13-palmones",
+ "pausas": [0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.45, 0.9],
+ "musica": "medios/musica/Rainbows.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {"tipo": "gancho", "foto": "medios/2026-12-13-palmones-hd/industria.jpg", "foco": 0.5, "desde_frase": 0,
+   "cajas": ["UN REFUGIO", "PARA LAS AVES"], "pastilla": "EN MITAD DE LA BAHÍA", "pastilla_frase": 0},
+  {"tipo": "lugar", "foto": "medios/2026-12-13-palmones-hd/laguna.jpg", "foco": 0.5, "desde_frase": 1,
+   "titulo": "Marismas del río Palmones", "sub": "Entre Algeciras y Los Barrios"},
+  {"tipo": "texto", "foto": "medios/2026-12-13-palmones-hd/prado.jpg", "foco": 0.5, "desde_frase": 2,
+   "titulo": "Paraje natural", "sub": "desde 1989"},
+  {"tipo": "texto", "foto": "medios/2026-12-13-palmones-hd/desembocadura.jpg", "foco": 0.5, "desde_frase": 3,
+   "titulo": "Donde el río llega al mar", "sub": "y manda la marea"},
+  {"tipo": "texto", "foto": "medios/2026-12-13-palmones-hd/bahia.jpg", "foco": 0.5, "desde_frase": 4,
+   "titulo": "Más de 200 especies de aves", "sub": "contadas en las marismas"},
+  {"tipo": "texto", "foto": "medios/2026-12-13-palmones-hd/rio.jpg", "foco": 0.5, "desde_frase": 5,
+   "titulo": "Una parada en su viaje", "sub": "entre Europa y África"},
+  {"tipo": "texto", "foto": "medios/2026-12-13-palmones-hd/halofitas.jpg", "foco": 0.5, "desde_frase": 6,
+   "titulo": "En invierno", "sub": "águila pescadora y flamenco"},
+  {"tipo": "cierre", "fotos": ["medios/2026-12-13-palmones-hd/industria.jpg", "medios/2026-12-13-palmones-hd/laguna.jpg", "medios/2026-12-13-palmones-hd/desembocadura.jpg", "medios/2026-12-13-palmones-hd/bahia.jpg"], "desde_frase": 7,
+   "titulo": "MARISMAS DEL PALMONES", "sub": ["un refugio para las aves", "en la bahía"], "pastilla": "GUÁRDALO", "pastilla_frase": 7}
+ ]
+}
