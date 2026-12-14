@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-14-baelo-claudia",
+ "audio": "audio/2026-12-14-baelo-claudia-v2",
+ "pausas": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.45,
+  0.9
+ ],
+ "musica": "medios/musica/Inspired.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-14-baelo-hd/columnas.jpg",
+   "foco": 0.55,
+   "desde_frase": 0,
+   "cajas": [
+    "UNA CIUDAD ROMANA",
+    "FRENTE AL ESTRECHO"
+   ],
+   "pastilla": "MÁS DE 2.000 AÑOS",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-14-baelo-hd/estrecho.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Baelo Claudia",
+   "sub": "Ensenada de Bolonia · Tarifa"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-14-baelo-hd/foro.jpg",
+   "foco": 0.68,
+   "desde_frase": 2,
+   "titulo": "Siglo II antes de Cristo",
+   "sub": "nació por el comercio con África"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-14-baelo-hd/mar.jpg",
+   "foco": 0.35,
+   "desde_frase": 3,
+   "titulo": "Un puerto",
+   "sub": "unido a la actual Tánger"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-14-baelo-hd/salazones.jpg",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "titulo": "Salazones y garum",
+   "sub": "la salsa de pescado de Roma"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-14-baelo-hd/columnas2.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "titulo": "El emperador Claudio",
+   "sub": "la hizo municipio"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-14-baelo-hd2/arco.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "Foro, templos y teatro",
+   "sub": "para recorrer a pie"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-14-baelo-hd/columnas.jpg",
+    "medios/2026-12-14-baelo-hd/estrecho.jpg",
+    "medios/2026-12-14-baelo-hd/salazones.jpg",
+    "medios/2026-12-14-baelo-hd2/arco.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "BAELO CLAUDIA",
+   "sub": [
+    "una ciudad romana",
+    "frente al Estrecho"
+   ],
+   "pastilla": "¿YA LA CONOCES?",
+   "pastilla_frase": 7
+  }
+ ]
+}
