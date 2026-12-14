@@ -382,5 +382,55 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy domingo (18 h = 677, la mejor entre 18 y 22; 20 h = 579, la mejor de tarde-noche a 2 h del reel; 10 h daba 816 y 12 h 720, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo para hoy (domingo). Descartada como reel la Montera del Torero (Los Barrios): no se pudo confirmar en fuentes oficiales que sea monumento natural. Superficie de las marismas descartada (52,99 ha en la ficha ZEC frente a unas 113 ha en el plan, tras la ampliación). No hay fotos de aves tomadas en Palmones en Commons: las frases de aves van sobre paisaje de la marisma, sin presentar ninguna ave. Foto de la finca La Menacha cambiada por la de vegetación halófita (salían vacas en la escena del águila pescadora y el flamenco). En el post no se menciona a qué país pertenece el sitio UNESCO ni nada de soberanía; ficha reducida a 2 filas por espacio (lo de «junto al mar» va en la línea de lugar). Gibraltar repite tras el reel del 11-dic, con enfoque distinto (prehistoria). Pendiente para el 21-dic: posible efeméride del nacimiento de Paco de Lucía en Algeciras (verificar). Créditos del Short de YouTube también al final de la descripción. Post tipográfico sin créditos. musica_vol 0,7 sin ajuste automático (música −15,9 dB bajo la voz)."
+ },
+ {
+  "fecha": "2026-12-14",
+  "reel": {
+   "tema": "Baelo Claudia: una ciudad romana frente al Estrecho",
+   "lugares": [
+    "Tarifa",
+    "Bolonia",
+    "Baelo Claudia"
+   ],
+   "musica": "Inspired",
+   "voz": "Ximena (es-ES-XimenaNeural)",
+   "enfoque": "historia / arqueología",
+   "fuentes": [
+    "Junta de Andalucía, directorio de instituciones (Conjunto Arqueológico de Baelo Claudia): finales del siglo II a. C., puerto con la actual Tánger, salazones y garum, municipio con el emperador Claudio, foro, templos, basílica, teatro, termas; Decreto 129/1989",
+    "Junta de Andalucía, Agenda Cultural (Conjunto Arqueológico de Baelo Claudia): siglo II a. C., comercio con el norte de África, salazones, foro, templos, teatro",
+    "spain.info (Turespaña): finales del siglo II a. C., factorías de salazón y garum, teatro, foro",
+    "Wikipedia: Baelo Claudia (fundada a finales del siglo II a. C. por el comercio con el norte de África; municipio por Claudio; pesca, salazón y garum)"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    467256880,
+    467256915,
+    467256935
+   ],
+   "duracion_s": 28.6,
+   "lufs": -14.1
+  },
+  "post": {
+   "tema": "La Almoraima: finca pública de más de 14.000 hectáreas en Castellar",
+   "lugares": [
+    "Castellar de la Frontera",
+    "Los Alcornocales"
+   ],
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "MITECO (nota de prensa 19-10-2021, plan de La Almoraima): algo más de 14.000 ha, titularidad pública del OAPN, Castellar, extremo sureste del PN Los Alcornocales, tratamiento del corcho como principal actividad productiva, hotel",
+    "Instituto de Estudios Campogibraltareños (El convento de La Almoraima): fundado el 19 de abril de 1603, hoy hotel",
+    "andalucia.com (La Almoraima estate): 14.000 ha, convento de 1603, corcho, dentro de Los Alcornocales"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    467257166,
+    467257191,
+    467257372
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy lunes (18 h = 1096, la mejor entre 18 y 22; 20 h = 702, la mejor de tarde-noche a 2 h del reel; 10 h daba 1089 y 12 h 1050, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo. Baelo Claudia solo había salido en la prueba del 5-dic (no publicada); repite Tarifa/Bolonia tras la duna del 10-dic y otra ciudad romana tras Carteia (9-dic), con enfoque distinto (ciudad y garum). Descartados: «a pie de playa» y vista de África (una sola fuente), entrada gratuita (no explícita en la Junta), terremoto y origen del nombre por Claudio (la Junta lo da como probable). Post: sin nada de la historia de propiedad de la finca (expropiación de Rumasa, ventas) por evitar política; «convento fundado en 1603» porque el edificio actual es de hacia 1640. Descartados como temas San Roque (fundación ligada a Gibraltar, soberanía) y Laja Alta (Jimena ya salió dos veces y Bacinete el 9-dic). La voz falló dos veces en Actions por carrera de push con medios.yml (no por el guion) y se relanzó a mano; luego se acortó el guion (v2) para quedar en unos 34 s de voz. Fotos: descartadas una con carteles del yacimiento y visitantes en primer plano, y una panorámica que en vertical era casi todo cielo. reel.py bajó musica_vol a 0,447 por su ajuste automático (música −15 dB bajo la voz). TikTok del post corregido tras programarlo («de alcornocal» quitado: la finca no es toda alcornocal). Créditos del Short también al final de la descripción. Post tipográfico sin créditos. Pendiente para el 21-dic: posible efeméride de Paco de Lucía (verificar)."
  }
 ]
