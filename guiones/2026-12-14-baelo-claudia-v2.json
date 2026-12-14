@@ -1,0 +1,20 @@
+{
+ "voces": [
+  {
+   "nombre": "ximena",
+   "voz": "es-ES-XimenaNeural",
+   "rate": "+4%",
+   "pitch": "-2Hz"
+  }
+ ],
+ "frases": [
+  "Hace más de dos mil años, aquí había una ciudad romana frente al Estrecho.",
+  "Es Baelo Claudia, en la ensenada de Bolonia, en Tarifa.",
+  "Nació a finales del siglo segundo antes de Cristo, por el comercio con África.",
+  "Su puerto la unía con la actual Tánger.",
+  "Vivía de la pesca, las salazones y el garum, una salsa de pescado.",
+  "El emperador Claudio le dio el rango de municipio.",
+  "Hoy se pasea entre su foro, sus templos y su teatro.",
+  "¿Ya la conoces? Cuéntanoslo en los comentarios."
+ ]
+}
