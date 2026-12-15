@@ -432,5 +432,52 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy lunes (18 h = 1096, la mejor entre 18 y 22; 20 h = 702, la mejor de tarde-noche a 2 h del reel; 10 h daba 1089 y 12 h 1050, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo. Baelo Claudia solo había salido en la prueba del 5-dic (no publicada); repite Tarifa/Bolonia tras la duna del 10-dic y otra ciudad romana tras Carteia (9-dic), con enfoque distinto (ciudad y garum). Descartados: «a pie de playa» y vista de África (una sola fuente), entrada gratuita (no explícita en la Junta), terremoto y origen del nombre por Claudio (la Junta lo da como probable). Post: sin nada de la historia de propiedad de la finca (expropiación de Rumasa, ventas) por evitar política; «convento fundado en 1603» porque el edificio actual es de hacia 1640. Descartados como temas San Roque (fundación ligada a Gibraltar, soberanía) y Laja Alta (Jimena ya salió dos veces y Bacinete el 9-dic). La voz falló dos veces en Actions por carrera de push con medios.yml (no por el guion) y se relanzó a mano; luego se acortó el guion (v2) para quedar en unos 34 s de voz. Fotos: descartadas una con carteles del yacimiento y visitantes en primer plano, y una panorámica que en vertical era casi todo cielo. reel.py bajó musica_vol a 0,447 por su ajuste automático (música −15 dB bajo la voz). TikTok del post corregido tras programarlo («de alcornocal» quitado: la finca no es toda alcornocal). Créditos del Short también al final de la descripción. Post tipográfico sin créditos. Pendiente para el 21-dic: posible efeméride de Paco de Lucía (verificar)."
+ },
+ {
+  "fecha": "2026-12-15",
+  "reel": {
+   "tema": "Faro de Punta Carnero: vigila la bahía de Algeciras desde 1874",
+   "lugares": [
+    "Algeciras",
+    "Punta Carnero"
+   ],
+   "musica": "Evening",
+   "voz": "Álvaro (es-ES-AlvaroNeural)",
+   "enfoque": "patrimonio / faros",
+   "fuentes": [
+    "Junta de Andalucía, andalucia.org (Faro Punta Carnero): proyecto de Jaime Font de 1864, inaugurado en 1874, torre cilíndrica de arenisca amarilla, fuste como una versión reducida del de Chipiona, extremo sur de la bahía de Algeciras, vistas a la costa de África, sigue guiando barcos en el Estrecho",
+    "IAPH, Revista PH (faros de Andalucía): proyecto de Jaime Font de 1864, sillería de arenisca ocre, plano focal a 42 m sobre el mar y 19 m sobre el terreno, modelo similar al de Chipiona",
+    "Wikipedia (Punta Carnero Lighthouse) y Lighthouse Directory (ibiblio): 1874, Jaime Font, torre de 19 m, plano focal 42 m, activo, entrada oeste de la bahía"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    469034835,
+    469035223,
+    469034873
+   ],
+   "duracion_s": 28.9,
+   "lufs": -14.2
+  },
+  "post": {
+   "tema": "José Cruz Herrera, el pintor de La Línea (1890-1972)",
+   "lugares": [
+    "La Línea de la Concepción"
+   ],
+   "tipo": "ficha",
+   "fondo": "arena",
+   "fuentes": [
+    "Museo Reina Sofía (ficha del artista): La Línea de la Concepción 1890 - Casablanca 1972; obras en la colección (Al mercado, La ofrenda de la cosecha, Fiesta en Rabat)",
+    "Junta de Andalucía, andalucia.org (Museo Cruz Herrera, Pinacoteca): pintor linense 1890-1972, escenas costumbristas, mujeres andaluzas y árabes, museo con salas dedicadas a él",
+    "Wikipedia (José Cruz Herrera): nacido en La Línea en 1890, muerto en Casablanca en 1972, escenas de la vida en Marruecos, Museo Cruz Herrera en La Línea (1975)"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    469035261,
+    469035282,
+    469035311
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy martes (18 h = 1119, la mejor entre 18 y 22; 20 h = 767, la mejor de tarde-noche a 2 h del reel; 10 h daba 1136 y 12 h 1082, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada ni agenda verificable en webs oficiales para hoy. Descartados: Pinar del Rey (San Roque), la historia de la Armada y Trafalgar solo tenía una fuente; Estuario del Guadiaro, demasiado parecido a las marismas de Palmones del 13-dic (aves) y con superficies contradictorias (27 frente a 35 ha); japonesas de La Línea sin segunda fuente; plaza de toros de 49 lados por ser tema taurino. Reel: no salen el alcance en millas (una sola fuente), el aceite de colza ni la antigua torre almenara (solo el IAPH); «se ve la costa de África» en días claros según la Junta. Gancho con la foto de la torre de cerca (en la aérea las cajas tapaban la linterna); quitada la pastilla del gancho porque tapaba la linterna. Fotos casa.jpg (1024 px) y bahia.jpg (1600 px) con poca resolución pero aceptables a la vista. La voz falló otra vez en Actions por carrera de push con medios.yml; el rerun repite el commit antiguo y no sirve, se relanzó con workflow_dispatch y salió bien (convendría añadir git pull --rebase antes del push en voz.yml). musica_vol 0,7 sin ajuste (música −13,3 dB bajo la voz). Post: sin dirección ni horarios del museo (la Junta y Wikipedia dan sitios distintos) ni el monumento de Las tres Gracias (una sola fuente). TikTok del reel necesitó tiktokData.title (primer intento rechazado, sin publicar nada). Créditos del Short también al final de la descripción. Post tipográfico sin créditos. Pendiente para el 21-dic: posible efeméride de Paco de Lucía (verificar)."
  }
 ]
