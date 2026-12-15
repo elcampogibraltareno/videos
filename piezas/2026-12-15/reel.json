@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-15-punta-carnero",
+ "audio": "audio/2026-12-15-punta-carnero",
+ "pausas": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.45,
+  0.9
+ ],
+ "musica": "medios/musica/Evening.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-15-carnero-hd/torre.jpg",
+   "foco": 0.24,
+   "desde_frase": 0,
+   "cajas": [
+    "VIGILA LA BAHÍA",
+    "DESDE 1874"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-15-carnero-hd/bahia.jpg",
+   "foco": 0.31,
+   "desde_frase": 1,
+   "titulo": "Faro de Punta Carnero",
+   "sub": "Extremo sur de la bahía · Algeciras"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-15-carnero-hd/aerea.jpg",
+   "foco": 0.5,
+   "desde_frase": 2,
+   "titulo": "Proyectado en 1864",
+   "sub": "por Jaime Font"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-15-carnero-hd/casa.jpg",
+   "foco": 0.53,
+   "desde_frase": 3,
+   "titulo": "Como el de Chipiona",
+   "sub": "pero en pequeño"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-15-carnero-hd/ladera.jpg",
+   "foco": 0.85,
+   "desde_frase": 4,
+   "cifra": "19 METROS",
+   "texto": "de torre de piedra arenisca"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-15-carnero-hd/acantilado.jpg",
+   "foco": 0.75,
+   "desde_frase": 5,
+   "cifra": "42 METROS",
+   "texto": "sobre el mar brilla su luz"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-15-carnero-hd/africa.jpg",
+   "foco": 0.56,
+   "desde_frase": 6,
+   "titulo": "En días claros",
+   "sub": "se ve la costa de África"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-15-carnero-hd/costa.jpg",
+   "foco": 0.84,
+   "desde_frase": 7,
+   "titulo": "Sigue encendido",
+   "sub": "guiando barcos en el Estrecho"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-15-carnero-hd/aerea.jpg",
+    "medios/2026-12-15-carnero-hd/africa.jpg",
+    "medios/2026-12-15-carnero-hd/bahia.jpg",
+    "medios/2026-12-15-carnero-hd/acantilado.jpg"
+   ],
+   "desde_frase": 8,
+   "titulo": "PUNTA CARNERO",
+   "sub": [
+    "un faro de 1874",
+    "en Algeciras"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 8
+  }
+ ]
+}
