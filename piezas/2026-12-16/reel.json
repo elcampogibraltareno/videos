@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-16-rio-de-la-miel",
+ "audio": "audio/2026-12-16-rio-de-la-miel-v2",
+ "pausas": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.45,
+  0.9
+ ],
+ "musica": "medios/musica/Carpe_Diem.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-16-miel-hd/salto.jpg",
+   "foco": 0.6,
+   "desde_frase": 0,
+   "cajas": [
+    "UN RÍO CON CASCADAS",
+    "EN ALGECIRAS"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-16-miel-hd/tramo.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Río de la Miel",
+   "sub": "Parque Natural Los Alcornocales · Algeciras"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-16-miel-hd/paseo.jpg",
+   "foco": 0.5,
+   "desde_frase": 2,
+   "cifra": "9 KM",
+   "texto": "de la sierra al puerto"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-16-miel-hd/valle.jpg",
+   "foco": 0.5,
+   "desde_frase": 3,
+   "titulo": "Alcornoques y alisos",
+   "sub": "a la orilla del río"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-16-miel-hd/sendero.jpg",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "cifra": "2,4 KM",
+   "texto": "de sendero desde El Cobre"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-16-miel-hd/fin_sendero.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "titulo": "Y al final",
+   "sub": "una pequeña cascada"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-16-miel-hd/cascada_final.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "«Río de la Miel»",
+   "sub": "una bulería de Paco de Lucía"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-16-miel-hd/cascada_final.jpg",
+    "medios/2026-12-16-miel-hd/tramo.jpg",
+    "medios/2026-12-16-miel-hd/salto.jpg",
+    "medios/2026-12-16-miel-hd/rocas.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "RÍO DE LA MIEL",
+   "sub": [
+    "cascadas y pozas",
+    "en Algeciras"
+   ],
+   "pastilla": "¿LO HAS HECHO?",
+   "pastilla_frase": 7
+  }
+ ]
+}

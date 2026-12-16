@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-16-llanito",
+ "tipo": "ficha",
+ "pastilla": "HABLA DE AQUÍ · GIBRALTAR",
+ "titulo": "El llanito",
+ "sub": "La forma de hablar que mezcla el andaluz con el inglés británico",
+ "lugar": "Gibraltar",
+ "filas": [
+  ["BEQUI", "El bacon de toda la vida"],
+  ["CUÉCARO", "La avena, por la marca Quaker Oats"]
+ ],
+ "fondo": "verde"
+}
