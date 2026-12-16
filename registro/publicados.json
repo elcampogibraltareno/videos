@@ -479,5 +479,54 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy martes (18 h = 1119, la mejor entre 18 y 22; 20 h = 767, la mejor de tarde-noche a 2 h del reel; 10 h daba 1136 y 12 h 1082, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada ni agenda verificable en webs oficiales para hoy. Descartados: Pinar del Rey (San Roque), la historia de la Armada y Trafalgar solo tenía una fuente; Estuario del Guadiaro, demasiado parecido a las marismas de Palmones del 13-dic (aves) y con superficies contradictorias (27 frente a 35 ha); japonesas de La Línea sin segunda fuente; plaza de toros de 49 lados por ser tema taurino. Reel: no salen el alcance en millas (una sola fuente), el aceite de colza ni la antigua torre almenara (solo el IAPH); «se ve la costa de África» en días claros según la Junta. Gancho con la foto de la torre de cerca (en la aérea las cajas tapaban la linterna); quitada la pastilla del gancho porque tapaba la linterna. Fotos casa.jpg (1024 px) y bahia.jpg (1600 px) con poca resolución pero aceptables a la vista. La voz falló otra vez en Actions por carrera de push con medios.yml; el rerun repite el commit antiguo y no sirve, se relanzó con workflow_dispatch y salió bien (convendría añadir git pull --rebase antes del push en voz.yml). musica_vol 0,7 sin ajuste (música −13,3 dB bajo la voz). Post: sin dirección ni horarios del museo (la Junta y Wikipedia dan sitios distintos) ni el monumento de Las tres Gracias (una sola fuente). TikTok del reel necesitó tiktokData.title (primer intento rechazado, sin publicar nada). Créditos del Short también al final de la descripción. Post tipográfico sin créditos. Pendiente para el 21-dic: posible efeméride de Paco de Lucía (verificar)."
+ },
+ {
+  "fecha": "2026-12-16",
+  "reel": {
+   "tema": "Río de la Miel: un río con cascadas y pozas en Algeciras",
+   "lugares": [
+    "Algeciras",
+    "El Cobre",
+    "Los Alcornocales"
+   ],
+   "musica": "Carpe Diem",
+   "voz": "Ximena (es-ES-XimenaNeural)",
+   "enfoque": "naturaleza / ruta",
+   "fuentes": [
+    "Diputación de Cádiz (cadizturismo.com, ficha del sendero SE-4022-2010 Río de la Miel): 2,4 km lineal, dificultad baja, inicio en la barriada de El Cobre, Parque Natural Los Alcornocales, alcornoques y alisedas, termina en una pequeña cascada, molinos harineros, puente de piedra de estilo medieval",
+    "Junta de Andalucía, andalucia.org (Río de la Miel): nace en la sierra dentro de Los Alcornocales, unos 9 km, alcornoques y alisos, pozas de agua dulce y cascadas, molinos en ruinas, la canción de Paco de Lucía en Luzia",
+    "Wikipedia: Río de la Miel (9 km, desemboca en el puerto de Algeciras, cascadas y molinos)",
+    "Wikipedia: Luzia (album) (1998, primera pista «Río de la miel», bulerías)"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    470741528,
+    470741571,
+    470741593
+   ],
+   "duracion_s": 29.1,
+   "lufs": -14.1
+  },
+  "post": {
+   "tema": "El llanito: la forma de hablar de Gibraltar que mezcla andaluz e inglés británico",
+   "lugares": [
+    "Gibraltar"
+   ],
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "Universidad de Cádiz, revista Cuadernos de Gibraltar (revistas.uca.es): llanito, mezcla de español andaluz e inglés británico",
+    "Universidad Pablo de Olavide, Patio Colorado: llanito, contacto español-inglés; bequi = bacon, cuécaro por la marca Quaker Oats",
+    "Hispanopedia (Llanito): mezcla de inglés británico y andaluz; beki = tocino (bacon), kuecaro por Quaker Oats"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    470741811,
+    470741866,
+    470741921
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy miércoles (18 h = 1386, la mejor entre 18 y 22; 20 h = 907, la mejor de tarde-noche a 2 h del reel; 10 h daba 1432 y 12 h 1359, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo para hoy. Reel: el primer guion mencionaba molinos y puentes de piedra, pero en Commons no hay fotos de los molinos ni de los puentes del río de la Miel (dos búsquedas), así que se rehízo el guion (v2) sin ellos para que cada frase vaya con una foto del lugar; el audio v1 queda sin usar. Fuera el ojaranzo como reliquia (una sola fuente). En pantalla 2,4 km (Diputación); la voz dice «unos dos kilómetros y medio». La escena de los 9 km usa la foto del Paseo Río de la Miel de Algeciras (el tramo urbano del río va soterrado). Paco de Lucía solo se menciona como autor de la bulería (sin foto suya); sigue pendiente la posible efeméride del 21-dic. Voz v1 falló otra vez en Actions por carrera de push con medios.yml; la v2 salió bien. musica_vol 0,7 sin ajuste (música −14,7 dB bajo la voz). Post: Gibraltar repite (11 y 13-dic) con enfoque distinto (habla); nada de soberanía ni de la frontera; descartados los motes entre pueblos y las palabras de otras lenguas (genovés, hebreo, etc.) por tener una sola fuente con detalle. No se pudo leer la Wikipedia inglesa de Yanito (acceso no concedido a tiempo). Post tipográfico sin créditos. Créditos del Short también al final de la descripción."
  }
 ]
