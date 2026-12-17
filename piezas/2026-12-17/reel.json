@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-17-plaza-alta",
+ "audio": "audio/2026-12-17-plaza-alta",
+ "pausas": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.45,
+  0.9
+ ],
+ "musica": "medios/musica/Backbay_Lounge.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-17-plazaalta-hd/escudo_fuente.jpg",
+   "foco": 0.5,
+   "desde_frase": 0,
+   "cajas": [
+    "EL CORAZÓN DE ALGECIRAS",
+    "ES DE AZULEJO"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-17-plazaalta-hd/fuente_bancos.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Plaza Alta",
+   "sub": "Centro de Algeciras"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-17-plazaalta-hd/fuente_cerca.jpg",
+   "foco": 0.65,
+   "desde_frase": 2,
+   "titulo": "Cerámica de Sevilla",
+   "sub": "en la fuente y los bancos"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-17-plazaalta-hd/aerea.jpg",
+   "foco": 0.5,
+   "desde_frase": 3,
+   "cifra": "CASI 100 AÑOS",
+   "texto": "con este aspecto"
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-17-plazaalta-hd/iglesia.jpg",
+   "foco": 0.6,
+   "desde_frase": 4,
+   "titulo": "Nuestra Señora de la Palma",
+   "sub": "Iglesia terminada en 1738"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-17-plazaalta-hd/torre_noche.jpg",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "cifra": "46 M",
+   "texto": "mide su torre, más o menos"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-17-plazaalta-hd/torre_farola.jpg",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "titulo": "La Virgen de la Palma",
+   "sub": "patrona de Algeciras"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-17-plazaalta-hd/noche.jpg",
+    "medios/2026-12-17-plazaalta-hd/fuente_bancos.jpg",
+    "medios/2026-12-17-plazaalta-hd/luces.jpg",
+    "medios/2026-12-17-plazaalta-hd/iglesia.jpg"
+   ],
+   "desde_frase": 7,
+   "titulo": "PLAZA ALTA",
+   "sub": [
+    "el corazón",
+    "de Algeciras"
+   ],
+   "pastilla": "¿CON QUIÉN QUEDABAS?",
+   "pastilla_frase": 7
+  }
+ ]
+}

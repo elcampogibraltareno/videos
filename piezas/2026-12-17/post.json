@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-17-castillo-tarifa",
+ "tipo": "ficha",
+ "pastilla": "HISTORIA · TARIFA",
+ "titulo": "Castillo de Tarifa",
+ "sub": "Una fortaleza del califato de Córdoba",
+ "lugar": "Tarifa",
+ "filas": [
+  [
+   "AÑO 960",
+   "Lo mandó levantar el califa Abderramán III"
+  ],
+  [
+   "TAMBIÉN SE LLAMA",
+   "De Guzmán el Bueno, que lo defendió"
+  ]
+ ],
+ "fondo": "arena"
+}
