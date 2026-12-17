@@ -528,5 +528,54 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy miércoles (18 h = 1386, la mejor entre 18 y 22; 20 h = 907, la mejor de tarde-noche a 2 h del reel; 10 h daba 1432 y 12 h 1359, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo para hoy. Reel: el primer guion mencionaba molinos y puentes de piedra, pero en Commons no hay fotos de los molinos ni de los puentes del río de la Miel (dos búsquedas), así que se rehízo el guion (v2) sin ellos para que cada frase vaya con una foto del lugar; el audio v1 queda sin usar. Fuera el ojaranzo como reliquia (una sola fuente). En pantalla 2,4 km (Diputación); la voz dice «unos dos kilómetros y medio». La escena de los 9 km usa la foto del Paseo Río de la Miel de Algeciras (el tramo urbano del río va soterrado). Paco de Lucía solo se menciona como autor de la bulería (sin foto suya); sigue pendiente la posible efeméride del 21-dic. Voz v1 falló otra vez en Actions por carrera de push con medios.yml; la v2 salió bien. musica_vol 0,7 sin ajuste (música −14,7 dB bajo la voz). Post: Gibraltar repite (11 y 13-dic) con enfoque distinto (habla); nada de soberanía ni de la frontera; descartados los motes entre pueblos y las palabras de otras lenguas (genovés, hebreo, etc.) por tener una sola fuente con detalle. No se pudo leer la Wikipedia inglesa de Yanito (acceso no concedido a tiempo). Post tipográfico sin créditos. Créditos del Short también al final de la descripción."
+ },
+ {
+  "fecha": "2026-12-17",
+  "reel": {
+   "tema": "Plaza Alta de Algeciras: fuente y bancos de azulejo sevillano e iglesia de la Palma",
+   "lugares": [
+    "Algeciras",
+    "Plaza Alta"
+   ],
+   "musica": "Backbay Lounge",
+   "voz": "Álvaro (es-ES-AlvaroNeural)",
+   "enfoque": "rincón / patrimonio urbano",
+   "fuentes": [
+    "Junta de Andalucía, andalucia.org (Plaza Alta): en 1929 se encargó la cerámica a Cerámica Santa Ana (Sevilla) y Cerámica Sevillana de Triana Casa González",
+    "Wikipedia: Plaza Alta (Algeciras): reforma de 1930 que le dio su aspecto actual, fuente central y cerámica de Santa Ana y Triana Casa González; iglesia de la Palma al oeste y capilla de Europa al sureste",
+    "Guía Repsol (Plaza Alta): bancos de azulejos; iglesia de la Palma y capilla de Europa en las esquinas",
+    "Junta de Andalucía, andalucia.org (Iglesia de Nuestra Señora de la Palma): construida en 1738, torre de unos 150 pies (1793-1804), Virgen de la Palma patrona de Algeciras",
+    "Wikipedia: Church of Nuestra Señora de la Palma: obras 1723-1738, torre de unos 46 m"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    472429330,
+    472429609,
+    472429354
+   ],
+   "duracion_s": 26.7,
+   "lufs": -14.2
+  },
+  "post": {
+   "tema": "Castillo de Tarifa (de Guzmán el Bueno): fortaleza califal del año 960",
+   "lugares": [
+    "Tarifa"
+   ],
+   "tipo": "ficha",
+   "fondo": "arena",
+   "fuentes": [
+    "Wikipedia: Castle of Tarifa (960, Abderramán III; defendido por Guzmán el Bueno)",
+    "Guía Repsol (Castillo de Guzmán el Bueno): 960 por orden de Abderramán III",
+    "andalucia.com (Castle of Guzmán el Bueno): 960, califa Abderramán III, lápida del año 349 de la hégira"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    472429631,
+    472429653,
+    472429672
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy jueves (18 h = 1378, la mejor entre 18 y 22; 20 h = 838, la mejor de tarde-noche a 2 h del reel; 10 h daba 1471 y 12 h 1299, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de zambombas y belenes sin resultados oficiales locales). Reel: año exacto de la reforma descartado (1929 según andalucia.org, 1930 según Wikipedia); se dice «casi cien años». Fuera la fuente pública de 1783, los bancos con motivos del Quijote y el obelisco (solo Wikipedia y su espejo Hispanopedia). La capilla de Europa no se menciona (no hubo fotos en Commons). Torre: «unos 46 m» (Wikipedia 46 m; andalucia.org unos 150 pies). Foto del banco de azulejos descartada como gancho y en el cierre porque al recortar en vertical salían anuncios de comercios (óptica y banco); la foto cercana de la fuente se recentró (foco 0,65) para sacar el rótulo de un banco. Mezcla: con musica_vol 0,7 la música quedaba a −22,9 dB bajo la voz y el script la subió solo a 1,738 (−15 dB); no se paró. Post: Tarifa repite (7, 10 y 14-dic) con enfoque distinto (castillo); fuera el sacrificio del hijo de Guzmán (no apto para toda la familia) y las fechas del asedio (1294 frente a 1296). Título acortado a «Castillo de Tarifa» porque el nombre completo no cabía con dos filas. Post tipográfico sin créditos. TikTok exigió tiktokData.title también en el reel (primer intento rechazado, segundo bien)."
  }
 ]
