@@ -70,6 +70,24 @@ Gancho de reel: tiene que funcionar en el primer fotograma y en el primer segund
 reconozca al de aquí, sin mentir (ejemplos: «Esto no es el Caribe», «Este pueblo vive dentro de un castillo»,
 «Si eres de aquí, has dicho esto mil veces»).
 
+### Reel semanal del domingo: el juego
+
+Todos los domingos (si no pasa algo más importante; entonces se mueve al lunes) el reel es un juego. Busca
+retención: que la gente se quede hasta el final para ver la respuesta y la escriba en comentarios. Alterna y
+apunta cuál toca en el registro (`"juego"`):
+1. **¿Dónde está esto?** (el principal, una de cada dos semanas): se abre con un detalle muy cerrado de un sitio
+   del Campo (una reja, una torre, una roca, un letrero antiguo) y se va abriendo poco a poco en 3–4 planos cada
+   vez más amplios (recortes de la misma foto o fotos del mismo sitio), con pistas habladas («está en un pueblo
+   blanco», «tiene más de 700 años»...) y una cuenta atrás de 3 segundos. La revelación, al final, con el plano
+   entero y el nombre en grande. Gancho de entrada: «Solo los del Campo aciertan esto». Cierre: «¿Lo has
+   acertado? Dínoslo en comentarios».
+2. **Verdad o mito**: tres afirmaciones sobre el Campo (una a una, 2 s de pausa con «¿verdad o mito?» en pantalla)
+   y la respuesta con la explicación tras cada una. Todas verificadas en fuente fiable.
+3. **¿Cuánto sabes del Campo?** (cada mes, como mucho): tres preguntas con tres opciones y la respuesta tras una
+   pausa corta. Nunca preguntas de política ni sucesos.
+Mismo cuidado de siempre: datos verificados, fotos sin errores de lugar (comprueba que el sitio es el que dices),
+sin subtítulos y con la estética de la marca.
+
 ## 2. Guion y voz (GitHub Actions: voz.yml)
 
 `guiones/<AAAA-MM-DD>-<slug>.json`:
@@ -159,10 +177,9 @@ en láminas, datos curiosos. Que cada lámina deje ganas de pasar a la siguiente
 6. **Semanales, siempre el mismo día** (si ese día pasa algo más importante, se mueven al siguiente):
    - **Miércoles: `palabra`** — Palabra del Campo: una palabra o expresión de aquí (habla del Campo, llanito),
      con categoría, significado y un ejemplo natural. Solo palabras documentadas; no inventar etimologías.
-   - **Domingo: el juego** — alterna una semana cada formato: **quiz** (`pregunta` + `respuesta`: 3 opciones
-     verosímiles, una correcta verificada, y la explicación) y **adivina el sitio** (`adivina` con un detalle
-     ampliado de una foto + `revela` con la foto entera y el lugar). Son dos stories seguidas: la gente pasa a la
-     siguiente para ver la respuesta, que es lo que da retención. Lleva la cuenta en el registro (`"juego"`).
+   - **Domingo: el reel del juego** (ver «Reel semanal del domingo» en el apartado 1); ese día el `adelanto` lo
+     anuncia («¿Sabrás dónde es? Hoy a las 20:00»). Los tipos de story `pregunta`/`respuesta` y `adivina`/`revela`
+     quedan disponibles para días sin otra cosa, pero no son fijos.
 7. **Temporada de playa (del 15 de junio al 15 de septiembre)**: además del tiempo, una de playa (estado del mar,
    viento y bandera/temperatura del agua de las playas del Campo con datos de AEMET). Antes del 1 de junio de 2027
    amplía `radar_tiempo.py` con la predicción de playas de AEMET y crea el tipo `playa` en `historias.py`.
