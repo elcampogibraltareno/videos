@@ -207,7 +207,7 @@ class Reel:
             else: self.bg.append(Foto(e["foto"], e.get("foco", 0.5), i % 2 == 0, 0.6 if i % 2 else -0.6))
         self.ov = {}
         self.subs = []
-        if spec.get("subtitulos", True):
+        if spec.get("subtitulos", False):
             gpath = spec.get("guion") or os.path.join(REPO, "guiones", os.path.basename(spec["audio"].rstrip("/")) + ".json")
             if os.path.exists(R(gpath)):
                 frases = json.load(open(R(gpath), encoding="utf-8"))["frases"]
