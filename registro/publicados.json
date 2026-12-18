@@ -577,5 +577,54 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy jueves (18 h = 1378, la mejor entre 18 y 22; 20 h = 838, la mejor de tarde-noche a 2 h del reel; 10 h daba 1471 y 12 h 1299, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de zambombas y belenes sin resultados oficiales locales). Reel: año exacto de la reforma descartado (1929 según andalucia.org, 1930 según Wikipedia); se dice «casi cien años». Fuera la fuente pública de 1783, los bancos con motivos del Quijote y el obelisco (solo Wikipedia y su espejo Hispanopedia). La capilla de Europa no se menciona (no hubo fotos en Commons). Torre: «unos 46 m» (Wikipedia 46 m; andalucia.org unos 150 pies). Foto del banco de azulejos descartada como gancho y en el cierre porque al recortar en vertical salían anuncios de comercios (óptica y banco); la foto cercana de la fuente se recentró (foco 0,65) para sacar el rótulo de un banco. Mezcla: con musica_vol 0,7 la música quedaba a −22,9 dB bajo la voz y el script la subió solo a 1,738 (−15 dB); no se paró. Post: Tarifa repite (7, 10 y 14-dic) con enfoque distinto (castillo); fuera el sacrificio del hijo de Guzmán (no apto para toda la familia) y las fechas del asedio (1294 frente a 1296). Título acortado a «Castillo de Tarifa» porque el nombre completo no cabía con dos filas. Post tipográfico sin créditos. TikTok exigió tiktokData.title también en el reel (primer intento rechazado, segundo bien)."
+ },
+ {
+  "fecha": "2026-12-18",
+  "reel": {
+   "tema": "Cueva de San Miguel: una sala llamada la Catedral dentro del Peñón",
+   "lugares": [
+    "Gibraltar",
+    "Cueva de San Miguel"
+   ],
+   "musica": "Fretless",
+   "voz": "Álvaro (es-ES-AlvaroNeural)",
+   "enfoque": "rincón / naturaleza y leyenda",
+   "fuentes": [
+    "visitgibraltar.gi (St Michael's Cave): auditorio para conciertos, ballet y teatro; preparada como hospital de emergencia en la II Guerra Mundial, nunca usada; leyenda del pasadizo subterráneo hasta África",
+    "ministryforheritage.gi (Upper St Michael's Cave System): Cathedral Cave con conciertos, ballet, teatro; hospital de guerra nunca usado; leyenda de los túneles bajo el Estrecho",
+    "Wikipedia: St. Michael's Cave (más de 300 m sobre el mar; Cathedral Cave como auditorio; hospital de emergencia; leyenda del túnel de 24 km)",
+    "showcaves.com (St Michael's Cave): 300 m snm"
+   ],
+   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids": [
+    474067537,
+    474067549,
+    474067560
+   ],
+   "duracion_s": 21.9,
+   "lufs": -14.2
+  },
+  "post": {
+   "tema": "El tren de Henderson: línea Algeciras–Bobadilla terminada en 1892",
+   "lugares": [
+    "Algeciras",
+    "Jimena de la Frontera",
+    "Ronda"
+   ],
+   "tipo": "ficha",
+   "fondo": "verde",
+   "fuentes": [
+    "andalucia.com (Henderson's railway history / Gibraltar connection): tramos Algeciras–Jimena, Jimena–Ronda, Ronda–Bobadilla; última sección en noviembre de 1892; Alexander Henderson, financiero británico, aportó la mayor parte del capital",
+    "Wikipedia: Algeciras–Bobadilla railway (1888–1892, financiada por Alexander Henderson, Algeciras Gibraltar Railway Company)"
+   ],
+   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids": [
+    474067712,
+    474067728,
+    474067739
+   ]
+  },
+  "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy viernes (18 h = 1222, la mejor entre 18 y 22; 20 h = 689, la mejor de tarde-noche a 2 h del reel; 10 h daba 1379 y 16 h 1079, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
+  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de programas de Navidad sin resultados locales). Reel en Gibraltar (repite municipio tras macacos 11-dic, Gorham 13-dic y llanito 16-dic) con enfoque distinto (cueva/auditorio). Aforo del auditorio descartado: las fuentes no coinciden (más de 100, unos 400, 600). Temperatura de 16-17 °C, origen del nombre (Monte Gargano) y Pomponio Mela quitados para que el reel no pasara de 35 s (primer guion daba 39 s de voz; v4 es el definitivo: v2 y v3 fallaron o salieron con texto previo por carreras de push en Actions y se relanzó voz.yml a mano). Foto del Peñón desde La Línea descartada para la escena de la cueva (salían sobre todo edificios); se usó interior de la cueva. Mezcla: el script subió musica_vol de 0,7 a 1,024 para dejar la música a −15 dB bajo la voz. Post: longitud de la línea descartada (178 km según andalucia.com frente a 188 km en Wikipedia) y fecha exacta de 1892 (24 frente a 27 de noviembre); solo se da el año. Post tipográfico sin créditos. Créditos del reel en primer comentario (IG/FB) y al final de la descripción (TikTok y YouTube)."
  }
 ]
