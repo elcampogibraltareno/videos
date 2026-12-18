@@ -30,7 +30,7 @@ jobs:
           torch.set_num_threads(os.cpu_count())
           m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
           for p in sorted(glob.glob("pruebas-voz/*.json")):
-              pid = os.path.splitext(os.path.basename(p))[0]; out = f"pruebas-voz/salida/{pid}"
+              pid = os.path.splitext(os.path.basename(p))[0]; out = f"pruebas-voz/resultados/{pid}"
               if os.path.isdir(out): continue
               os.makedirs(out); d = json.load(open(p, encoding="utf-8"))
               for v in d["voces"]:
@@ -41,7 +41,7 @@ jobs:
                       sf.write(f"{out}/{v['nombre']}_{i:02d}.wav", w, sr)
                   print(v["nombre"], "segundos de cálculo:", round(time.time() - t0), "audio:", round(sum(len(x) for x in partes) / sr, 1))
           PY
-          for d in pruebas-voz/salida/*/; do for n in $(ls $d | sed 's/_[0-9]*\.wav//' | sort -u); do
+          for d in pruebas-voz/resultados/*/; do for n in $(ls $d | sed 's/_[0-9]*\.wav//' | sort -u); do
             ffmpeg -loglevel error -y $(for f in $d${n}_*.wav; do echo -i $f; done) -filter_complex "$(i=0; for f in $d${n}_*.wav; do printf "[$i:a]apad=pad_dur=0.3[a$i];"; i=$((i+1)); done; i=0; for f in $d${n}_*.wav; do printf "[a$i]"; i=$((i+1)); done; echo "concat=n=$i:v=0:a=1,loudnorm=I=-16[o]")" -map "[o]" -b:a 160k $d${n}_completo.mp3; done; done
       - name: Guardar
         run: |
