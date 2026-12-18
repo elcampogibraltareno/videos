@@ -15,28 +15,17 @@ jobs:
         with:
           python-version: "3.12"
       - name: Generar audio por frases
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          pip install edge-tts
-          python - <<'PY'
-          import json, glob, os, subprocess
-          for g in sorted(glob.glob("guiones/*.json")):
-              gid = os.path.splitext(os.path.basename(g))[0]
-              out = f"audio/{gid}"
-              if os.path.isdir(out):
-                  continue
-              os.makedirs(out)
-              d = json.load(open(g, encoding="utf-8"))
-              for vi, v in enumerate(d["voces"]):
-                  for i, s in enumerate(d["frases"]):
-                      f = f"{out}/{v['nombre']}_{i:02d}.mp3"
-                      subprocess.run(["edge-tts", "--voice", v["voz"], f"--rate={v.get('rate','+0%')}",
-                                      f"--pitch={v.get('pitch','+0Hz')}", "--text", s, "--write-media", f], check=True)
-          PY
-          ls -R audio | head -50
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts numpy
+          python sistema/voz.py
+          ls -R audio | tail -30
       - name: Guardar
         run: |
           git config user.name "El Campogibraltareño"
           git config user.email "elcampogibraltareno@gmail.com"
           git add audio
           git commit -m "Audio generado" || echo "Sin cambios"
-          git push
+          git pull --rebase -q && git push

@@ -59,9 +59,15 @@ reconozca al de aquí, sin mentir (ejemplos: «Esto no es el Caribe», «Este pu
 
 `guiones/<AAAA-MM-DD>-<slug>.json`:
 ```json
-{"voces":[{"nombre":"alvaro","voz":"es-ES-AlvaroNeural","rate":"+4%","pitch":"-2Hz"}],
- "frases":["Frase corta uno.", "Frase dos.", "..."]}
+{"locutor": "narrador", "frases": ["Frase corta uno.", "Frase dos.", "..."]}
 ```
+- **Locutor** (voces de Gemini TTS elegidas por Javi, configuradas en `sistema/voces.json`):
+  `narrador` (Orus) por defecto; `narradora` (Erinome) para alternar, más o menos un reel de cada tres;
+  `profunda` para historia, efemérides serias y temas emotivos. Apunta en el registro qué locutor se usó.
+- `sistema/voz.py` (lo lanza voz.yml) hace una sola petición a Gemini por guion y corta el audio por las pausas
+  en `audio/<id>/voz_NN.mp3`. Si Gemini falla, usa Álvaro (edge-tts) automáticamente; mira `audio/<id>/motor.txt`
+  y apunta en el registro qué motor salió. El plan gratuito da unas 10 peticiones al día: no relances la voz
+  más de dos veces por guion.
 - 6–10 frases cortas, 20–35 s en total. Una idea por frase. Cifras y siglas en letras
   («treinta metros», «mil ochocientos ocho»). Nada de paréntesis ni abreviaturas.
 - Cierre que invite a guardar, comentar o seguir («Guárdalo, que luego se te olvida», «¿Cuál te falta?»).
