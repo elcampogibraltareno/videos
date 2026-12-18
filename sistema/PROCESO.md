@@ -44,7 +44,10 @@ El quiz, solo como comodín si no hay nada mejor.
 **Mandan el calendario y la temporada (indicación de Javi).** La cuenta tiene que sonar a la época del año,
 no a una guía de monumentos atemporal. Regla: **cuando haya una temporada o fiesta en curso, al menos una de
 las dos piezas del día va de ella**, y si se puede, las dos.
-- Navidad (del 1 de diciembre al 6 de enero): belenes (municipales, vivientes, de hermandades), zambombas y
+- **Excepción decidida por Javi: el 23 de diciembre de 2026 va de temas generales (no Navidad); la Navidad
+  empieza el 24.** El reel del 23 ya lo deja programado esta conversación (el puente entre Europa y África):
+  ese día haz solo el post, de tema general, y apúntalo en el registro.
+- Navidad (del 24 de diciembre al 6 de enero): belenes (municipales, vivientes, de hermandades), zambombas y
   villancicos, dulces de estas fechas en el Campo, Nochebuena, Nochevieja, Inocentes, cabalgatas y Reyes,
   alumbrados, cómo se vive la Navidad en Gibraltar, tradiciones de los pueblos.
 - Después: Carnaval, Día de Andalucía (28-F), Semana Santa, Cruces de Mayo, romerías, ferias de cada

@@ -1,0 +1,72 @@
+{
+ "pixabay_videos": [
+  {
+   "tag": "estrecho",
+   "q": "Strait of Gibraltar",
+   "n": 8,
+   "seg": 12
+  },
+  {
+   "tag": "barco",
+   "q": "cargo ship sea",
+   "n": 5,
+   "seg": 10
+  },
+  {
+   "tag": "profundo",
+   "q": "deep ocean underwater",
+   "n": 4,
+   "seg": 10
+  },
+  {
+   "tag": "olas",
+   "q": "waves rocks coast",
+   "n": 4,
+   "seg": 10
+  },
+  {
+   "tag": "tren",
+   "q": "train tunnel",
+   "n": 4,
+   "seg": 10
+  },
+  {
+   "tag": "tarifa",
+   "q": "Tarifa beach",
+   "n": 5,
+   "seg": 12
+  },
+  {
+   "tag": "atardecer",
+   "q": "sunset sea Spain",
+   "n": 4,
+   "seg": 10
+  }
+ ],
+ "pixabay_fotos": [
+  {
+   "tag": "estrecho",
+   "q": "Strait of Gibraltar Morocco",
+   "n": 6
+  }
+ ],
+ "openverse": [
+  {
+   "tag": "tarifa",
+   "q": "Punta de Tarifa",
+   "n": 6
+  },
+  {
+   "tag": "estrecho",
+   "q": "Estrecho de Gibraltar Tarifa",
+   "n": 6
+  }
+ ],
+ "europeana": [
+  {
+   "tag": "carta",
+   "q": "Estrecho de Gibraltar carta",
+   "n": 6
+  }
+ ]
+}

@@ -82,5 +82,89 @@
   "sensacion": "Bright, Grooving, Uplifting",
   "bpm": "115",
   "instrumentos": "Bass, Electric Piano, Drums, Guitar, Synth, Horns"
+ },
+ {
+  "archivo": "medios/musica2/Aquarium.mp3",
+  "titulo": "Aquarium",
+  "sensacion": "Mysterious, Mystical, Bright",
+  "bpm": "130",
+  "instrumentos": "Flute, Pianos, Glockenspiel, Violins, Violas, Cellos"
+ },
+ {
+  "archivo": "medios/musica2/Rising_Tide.mp3",
+  "titulo": "Rising Tide",
+  "sensacion": "Mysterious, Grooving, Driving",
+  "bpm": "106",
+  "instrumentos": "Synths, Percussion"
+ },
+ {
+  "archivo": "medios/musica2/Almost_New.mp3",
+  "titulo": "Almost New",
+  "sensacion": "Bright, Calming, Mysterious",
+  "bpm": "80",
+  "instrumentos": "Piano, Basses"
+ },
+ {
+  "archivo": "medios/musica2/River_of_Io.mp3",
+  "titulo": "River of Io",
+  "sensacion": "Driving, Mysterious, Suspenseful",
+  "bpm": "104",
+  "instrumentos": "Flute, Clarinet, Strings, Percussion"
+ },
+ {
+  "archivo": "medios/musica2/Americana.mp3",
+  "titulo": "Americana",
+  "sensacion": "Epic, Uplifting",
+  "bpm": "104",
+  "instrumentos": "Cellos, Bass Clarinet, Alto Flute, English Horn, Clarinet, French Horns, Trombones, Tubas, Percussion, Celesta, Violins, Basses"
+ },
+ {
+  "archivo": "medios/musica2/Brittle_Rille.mp3",
+  "titulo": "Brittle Rille",
+  "sensacion": "Bright, Calming, Mysterious",
+  "bpm": "88",
+  "instrumentos": "Bass, Music Box, Cello"
+ },
+ {
+  "archivo": "medios/musica2/Our_Story_Begins.mp3",
+  "titulo": "Our Story Begins",
+  "sensacion": "Epic, Suspenseful, Uplifting",
+  "bpm": "129",
+  "instrumentos": "Winds, Strings, Brass, Percussion, Choir"
+ },
+ {
+  "archivo": "medios/musica2/Heroic_Age.mp3",
+  "titulo": "Heroic Age",
+  "sensacion": "Action, Bright, Driving, Epic",
+  "bpm": "129",
+  "instrumentos": "Flutes, Clarinets, Oboes, Trombones, Tuba, Cellos, Basses, Percussion, Celesta"
+ },
+ {
+  "archivo": "medios/musica2/The_Other_Side_of_the_Door.mp3",
+  "titulo": "The Other Side of the Door",
+  "sensacion": "Driving, Mysterious, Mystical",
+  "bpm": "95",
+  "instrumentos": "Harp, Oboe, Flute, Strings"
+ },
+ {
+  "archivo": "medios/musica2/Living_Voyage.mp3",
+  "titulo": "Living Voyage",
+  "sensacion": "Bright, Calming, Mysterious",
+  "bpm": "122",
+  "instrumentos": "Flute, Percussion, Synths, Choir"
+ },
+ {
+  "archivo": "medios/musica2/At_Launch.mp3",
+  "titulo": "At Launch",
+  "sensacion": "Epic, Intense, Suspenseful, Uplifting",
+  "bpm": "102",
+  "instrumentos": "Brass, Marching Snare, Harmon Mute Trumpet, Strings, Orchestral Percussion, Flute"
+ },
+ {
+  "archivo": "medios/musica2/Skye_Cuillin.mp3",
+  "titulo": "Skye Cuillin",
+  "sensacion": "Calming, Epic, Mystical, Uplifting",
+  "bpm": "68",
+  "instrumentos": "Harp, Whistle, Fiddle, Synths, Strings, Choir"
  }
 ]
