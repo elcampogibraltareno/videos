@@ -35,7 +35,7 @@ jobs:
               os.makedirs(out); d = json.load(open(p, encoding="utf-8"))
               texto_base = " ".join(d["frases"])
               for v in d["voces"]:
-                  prompt = v["direccion"] + "\n\n" + texto_base
+                  prompt = v["direccion"] + "\n\n" + (v.get("prefijo", "") + " " + texto_base).strip()
                   pcm = None
                   for mo in ([v["modelo"]] if v.get("modelo") else MODELOS):
                       try:

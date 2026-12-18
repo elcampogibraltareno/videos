@@ -1,0 +1,38 @@
+{
+ "voces": [
+  {
+   "nombre": "narrador_2_orus",
+   "voz": "Orus",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar ni impostar, como un locutor profesional de documentales divulgativos para redes sociales. Voz masculina adulta, cálida, segura y cercana, ritmo ágil y entonación natural, cierres de frase descendentes y serenos.",
+   "prefijo": "Opción dos.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "nombre": "narrador_3_sadaltager",
+   "voz": "Sadaltager",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar ni impostar, como un locutor profesional de documentales divulgativos para redes sociales. Voz masculina adulta, cálida, segura y cercana, ritmo ágil y entonación natural, cierres de frase descendentes y serenos.",
+   "prefijo": "Opción tres.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "nombre": "narradora_2_sulafat",
+   "voz": "Sulafat",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar ni impostar, como un locutor profesional de documentales divulgativos para redes sociales. Voz femenina adulta, cálida, segura y cercana, ritmo ágil y entonación natural, cierres de frase descendentes y serenos.",
+   "prefijo": "Opción dos.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "nombre": "narradora_3_erinome",
+   "voz": "Erinome",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar ni impostar, como un locutor profesional de documentales divulgativos para redes sociales. Voz femenina adulta, cálida, segura y cercana, ritmo ágil y entonación natural, cierres de frase descendentes y serenos.",
+   "prefijo": "Opción tres.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  }
+ ],
+ "frases": [
+  "Dentro del Peñón hay una sala a la que llaman la Catedral.",
+  "Es la cueva de San Miguel, a unos trescientos metros sobre el mar.",
+  "Cuenta la leyenda que un túnel la unía con África por debajo del Estrecho.",
+  "¿Has bajado alguna vez? Guárdalo para tu próxima visita."
+ ]
+}
