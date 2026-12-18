@@ -44,8 +44,9 @@ try:
         for info in re.findall(r"<info>(.*?)</info>", x, re.S):
             if "<language>es-ES</language>" not in info: continue
             area = " ".join(re.findall(r"<areaDesc>(.*?)</areaDesc>", info))
-            if not re.search(r"Cádiz|Estrecho|gaditan", area, re.I): continue
-            ev = re.search(r"<event>(.*?)</event>", info); hd = re.search(r"<headline>(.*?)</headline>", info)
+            if not re.search(r"Estrecho|Litoral gaditano", area, re.I): continue
+            ev = re.search(r"<event>(.*?)</event>", info)
+            if ev and "verde" in ev.group(1).lower(): continue; hd = re.search(r"<headline>(.*?)</headline>", info)
             ini = re.search(r"<onset>(.*?)</onset>", info); fin = re.search(r"<expires>(.*?)</expires>", info)
             out["avisos"].append({"evento": ev and ev.group(1), "titular": hd and hd.group(1), "zona": area, "inicio": ini and ini.group(1), "fin": fin and fin.group(1)})
 except Exception as e:
@@ -58,7 +59,7 @@ if isinstance(t, list) and t:
     if "poniente" in h["viento"] and h["rachas_kmh"] >= 50: out["resumen"].append(f"Poniente fuerte en Tarifa hoy (rachas de {h['rachas_kmh']} km/h)")
 for nom, dias in out["municipios"].items():
     if isinstance(dias, list) and dias and dias[0]["lluvia_prob"] >= 70: out["resumen"].append(f"Lluvia probable hoy en {nom} ({dias[0]['lluvia_prob']} %)"); break
-if out["avisos"]: out["resumen"].append(f"{len(out['avisos'])} aviso(s) de AEMET en la provincia de Cádiz")
+if out["avisos"]: out["resumen"].append(f"Avisos de AEMET en el Estrecho o el litoral: " + "; ".join(sorted(set(a["evento"] or "" for a in out["avisos"]))))
 os.makedirs("radar/tiempo", exist_ok=True)
 json.dump(out, open(f"radar/tiempo/{out['fecha']}.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps(out["resumen"], ensure_ascii=False), len(out["avisos"]))

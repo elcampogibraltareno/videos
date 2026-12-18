@@ -93,7 +93,10 @@ jobs:
                   except Exception as e: print("openverse", e); continue
                   for ph in r.get("results", []):
                       n = f"{b['tag']}_ov_{ph['id'][:8]}.jpg"
-                      try: bajar(ph["url"], f"{out}/{n}")
+                      try:
+                          bajar(ph["url"], f"{out}/{n}_raw")
+                          subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{out}/{n}_raw", "-vf", "scale='min(2600,iw)':-2", "-q:v", "3", f"{out}/{n}"], check=True)
+                          os.remove(f"{out}/{n}_raw")
                       except Exception as e: print("fallo", n, e); continue
                       lic = (ph.get("license", "") + " " + str(ph.get("license_version") or "")).strip().upper()
                       cred.append({"archivo": n, "fuente": f"Openverse/{ph.get('source','')}", "autor": ph.get("creator", ""), "url": ph.get("foreign_landing_url", ""),
