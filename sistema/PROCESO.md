@@ -226,7 +226,9 @@ provincia de Cádiz o de alcance nacional, **no se programa nada alegre ese día
 juego, ni agenda). Si afecta al Campo, como mucho una story sobria de condolencia con la marca, sin fotos del
 suceso y sin datos que no sean oficiales; nunca contamos el suceso (no somos un medio de noticias). Si hay avisos
 oficiales útiles (cortes, teléfonos de emergencia), solo los copiados de la fuente oficial.
-La tarea «Freno El Campogibraltareño» revisa lo mismo dos veces al día y aplaza lo que esté programado.
+La tarea «Freno El Campogibraltareño» revisa lo mismo dos veces al día y pasa a borrador lo que esté programado.
+Si al empezar el día hay en Metricool borradores de un freno anterior y ya no hay motivo de luto, reprograma esos
+borradores en lugar de crear piezas nuevas para ese hueco (sin repetir tema con lo ya publicado).
 
 No programes nada (y deja el día sin publicar) si: algún dato no se ha podido verificar, la revisión visual
 muestra fallos que no sabes arreglar, falla la voz, la mezcla o el render, la URL no responde o la marca de
