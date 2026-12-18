@@ -86,6 +86,11 @@ La red del entorno no llega a Wikimedia: los medios se piden con un JSON en `ped
    Nada de fotos de otro sitio presentadas como de aquí. Nada de mapas, carteles o fotos con personas en primer plano.
    Los vídeos de Commons casi nunca sirven (la búsqueda trae cosas de otros países): úsalos solo si el título
    confirma el lugar.
+   **Pixabay** (fotos y vídeos HD, licencia sin obligación de crédito): `"pixabay_videos"` y `"pixabay_fotos"` con
+   `{"tag":..., "q":..., "n":..., "seg":...}`. Busca con el nombre del sitio y comprueba en `creditos.json` las
+   etiquetas y la URL de cada archivo: «tarifa» también trae tarifas de precios y «Bolonia» trae Cádiz capital.
+   Un vídeo solo se usa si muestra de verdad el sitio del que se habla, o si es ambiente que no engaña (mar,
+   cielo, luces). Prioriza vídeo real sobre foto cuando lo haya: da mucha más vida al reel.
 3. Alta resolución de las elegidas: `{"commons_titulos":[{"nombre":"x.jpg","titulo":"File:..."}]}` (bajan a 3600 px).
 4. Música: elige de `sistema/musica.json` (ya descargada en `medios/musica/`; si falta, `pedidos/musica.json`).
    No repitas el tema de los últimos 3 reels (mira el registro). Alegre para planes y rincones; tranquila para
