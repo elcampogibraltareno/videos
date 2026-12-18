@@ -1,0 +1,57 @@
+name: Prueba de voces Gemini TTS
+on:
+  push:
+    paths:
+      - "pruebas-gemini/*.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 - <<'PY'
+          import json, glob, os, base64, urllib.request, subprocess, time
+          key = os.environ.get("GEMINI_API_KEY", "")
+          if not key: raise SystemExit("Falta el secreto GEMINI_API_KEY")
+          MODELOS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts"]
+          def tts(texto, voz, modelo):
+              body = {"contents": [{"parts": [{"text": texto}]}],
+                      "generationConfig": {"responseModalities": ["AUDIO"],
+                                           "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
+              req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                                           data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+              r = json.loads(urllib.request.urlopen(req, timeout=180).read())
+              return base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+          for p in sorted(glob.glob("pruebas-gemini/*.json")):
+              pid = os.path.splitext(os.path.basename(p))[0]; out = f"pruebas-gemini/resultados/{pid}"
+              if os.path.isdir(out): continue
+              os.makedirs(out); d = json.load(open(p, encoding="utf-8"))
+              texto_base = " ".join(d["frases"])
+              for v in d["voces"]:
+                  prompt = v["direccion"] + "\n\n" + texto_base
+                  pcm = None
+                  for mo in MODELOS:
+                      try:
+                          pcm = tts(prompt, v["voz"], mo); print(v["nombre"], "OK con", mo); break
+                      except urllib.error.HTTPError as e:
+                          print(v["nombre"], mo, e.code, e.read()[:300])
+                  if pcm is None: continue
+                  open(f"{out}/{v['nombre']}.pcm", "wb").write(pcm)
+                  subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", f"{out}/{v['nombre']}.pcm",
+                                  "-af", "loudnorm=I=-16", "-b:a", "160k", f"{out}/{v['nombre']}.mp3"], check=True)
+                  os.remove(f"{out}/{v['nombre']}.pcm"); time.sleep(21)
+          PY
+      - name: Guardar
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add pruebas-gemini
+          git commit -m "Prueba de voces Gemini TTS" || exit 0
+          git pull --rebase -q && git push
