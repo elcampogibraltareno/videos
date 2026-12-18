@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-23-puente-africa",
+ "audio": "audio/2026-12-23-puente-africa",
+ "musica": "medios/musica2/Living_Voyage.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "video": "medios/2026-12-23-puente-africa/estrecho_pbv_119181.mp4",
+   "foco": 0.5,
+   "desde_frase": 0,
+   "cajas": [
+    "EUROPA Y ÁFRICA",
+    "A SOLO 14 KM"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-23-puente-africa/tarifa_pbv_134204.mp4",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "¿Y por qué no hay un puente?"
+  },
+  {
+   "tipo": "dato",
+   "video": "medios/2026-12-23-puente-africa/profundo_pbv_63427.mp4",
+   "foco": 0.5,
+   "desde_frase": 2,
+   "cifra": "1.000 M",
+   "texto": "de profundidad en algunas zonas del Estrecho"
+  },
+  {
+   "tipo": "dato",
+   "foto": "medios/2026-12-23-puente-africa/estrecho_pbf_10038606.jpg",
+   "foco": 0.55,
+   "desde_frase": 3,
+   "cifra": "100.000",
+   "texto": "barcos al año cruzan el Estrecho"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-23-puente-africa/estrecho_pbv_198528.mp4",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "titulo": "Aquí se encuentran dos placas",
+   "sub": "la euroasiática y la africana"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-23-puente-africa/tren_pbv_9005.mp4",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "titulo": "Un túnel para trenes",
+   "sub": "en lugar de un puente"
+  },
+  {
+   "tipo": "dato",
+   "video": "medios/2026-12-23-puente-africa/tarifa_pbv_134196.mp4",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "cifra": "40 KM",
+   "texto": "27 de ellos bajo el mar, entre Tarifa y Tánger"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-23-puente-africa/carta_eu_72437084.jpg",
+   "foco": 0.5,
+   "desde_frase": 7,
+   "titulo": "Más de 40 años de estudios",
+   "sub": "España y Marruecos, desde los años ochenta"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-23-puente-africa/estrecho_pbv_119181.mp4",
+   "video_desde": 5,
+   "foco": 0.5,
+   "desde_frase": 8,
+   "titulo": "Sin fecha de obras",
+   "sub": "hoy sigue en estudio"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-23-puente-africa/estrecho_pbf_10038606.jpg"
+   ],
+   "desde_frase": 9,
+   "titulo": "¿LO VEREMOS?",
+   "sub": [
+    "te leemos",
+    "en comentarios"
+   ],
+   "pastilla": "COMENTA",
+   "pastilla_frase": 9
+  }
+ ]
+}

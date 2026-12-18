@@ -85,8 +85,19 @@ def normal(t):
     return re.sub(r"[^a-z0-9ñ ]+", " ", t).split()
 
 
+def numeros_a_letras(t):
+    import re
+    try:
+        from num2words import num2words
+    except ImportError:
+        return t
+    t = re.sub(r"(\d)[ .](?=\d{3}\b)", r"\1", t)
+    return re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="es"), t)
+
+
 def parecido(guion, oido):
     import difflib
+    oido = numeros_a_letras(oido)
     return difflib.SequenceMatcher(None, normal(guion), normal(oido)).ratio()
 
 
