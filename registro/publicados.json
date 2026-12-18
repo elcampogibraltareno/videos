@@ -185,7 +185,7 @@
     "Diputación de Cádiz, ficha del sendero Santuario de Bacinete: Sierra del Niño, figuras esquemáticas",
     "Espacio, Tiempo y Forma (UNED): conjunto rupestre de Bacinete, horizonte esquemático postpaleolítico"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "programado 20:00 (IG, FB, TikTok foto) · TikTok FALLÓ (límite de la cuenta de Metricool); IG y FB sí salieron. Javi decide no recuperarlo.",
    "metricool_ids": [
     460442988,
     460443006,
@@ -211,14 +211,20 @@
     "andalucia.org (Turismo Andalucía): más de 30 m, avanza tierra adentro con el levante hacia el pinar, Parque Natural del Estrecho, 23-11-2001",
     "Hispanopedia (Duna de Bolonia): más de 30 m, Monumento Natural en 2001"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-10: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-19 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474837103,
+    474837129,
+    474837152
+   ],
+   "duracion_s": 25.3,
+   "lufs": -14.0,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     462006823,
     462006832,
     462006845
-   ],
-   "duracion_s": 25.3,
-   "lufs": -14.0
+   ]
   },
   "post": {
    "tema": "Fuerte de Santa Bárbara, resto de la Línea de Contravalación",
@@ -231,8 +237,14 @@
     "Instituto de Estudios Campogibraltareños (Almoraima, «La Línea de Contravalación»): obras desde finales de 1730, voladura en 1810 por avance francés con autorización española, Santa Bárbara en el flanco de levante y elemento mejor conservado",
     "Wikipedia: Lines of Contravallation of Gibraltar y Ruins of Fort St. Barbara (inicio en noviembre de 1730, fuerte en el extremo este, volado el 14-2-1810, cimientos visibles)"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-10: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-19 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474837186,
+    474837210,
+    474837226
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     462006975,
     462006990,
     462007010
@@ -257,14 +269,20 @@
     "Natural History Museum de Londres: únicos monos en libertad de Europa, sin cola, especie surgida en el norte de África, En Peligro en la Lista Roja de la UICN",
     "gibraltar.com (turismo de Gibraltar): única población salvaje de Europa, sin cola, Upper Rock, prohibido darles de comer"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-11: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-19 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474837267,
+    474837305,
+    474837333
+   ],
+   "duracion_s": 22.2,
+   "lufs": -14.2,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     463546890,
     463546915,
     463546933
-   ],
-   "duracion_s": 22.2,
-   "lufs": -14.2
+   ]
   },
   "post": {
    "tema": "Origen del nombre de Algeciras: al-Yazira al-Jadra, «la isla verde»",
@@ -278,8 +296,14 @@
     "andalucia.org (Turismo Andalucía): el nombre viene del árabe y significa «la isla verde», por un islote frondoso de la bahía",
     "Wikipedia: Fuerte de Isla Verde (la isla dio nombre a la ciudad)"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-11: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-19 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474837368,
+    474837398,
+    474837414
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     463547120,
     463547138,
     463547154
@@ -305,14 +329,20 @@
     "Junta de Andalucía, ficha ZEC ES6120031: Jimena dentro del ámbito, destaca la presencia de nutria",
     "Diputación de Cádiz (sendero del río Hozgarganta, junto a Jimena, 3,3 km, molinos) y andalucia.com (Molino de las Peñas, canales de la antigua fábrica)"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-12: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-20 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474838595,
+    474838620,
+    474838649
+   ],
+   "duracion_s": 28.5,
+   "lufs": -14.1,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     464941024,
     464941042,
     464941057
-   ],
-   "duracion_s": 28.5,
-   "lufs": -14.1
+   ]
   },
   "post": {
    "tema": "Levante y poniente, los dos vientos del Estrecho",
@@ -325,8 +355,14 @@
     "García de Pedraza y García Vega, «Vientos de Gibraltar» (divulgameteo.es): levante de componente E canalizado con efecto Venturi; poniente del W",
     "AEMET, repositorio (XXXVI JAME, Ortega): flujo del este canalizado en el Estrecho que aumenta de velocidad; poniente del oeste por el proceso opuesto"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-12: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-20 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474838667,
+    474838692,
+    474838719
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     464941187,
     464941195,
     464941201
@@ -352,14 +388,20 @@
     "Junta de Andalucía, plan ZEC Marismas del río Palmones (jandalitoral.org): desembocadura del Palmones en la bahía, rodeada de zonas urbanas e industriales y actividad portuaria, ruta migratoria entre Europa y África, marisma mareal, flamenco en censos de invernada",
     "birdingplaces.eu: más de 200 especies, importante en invierno para el águila pescadora, flamenco, límite entre Los Barrios y Algeciras"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-13: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-20 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474838749,
+    474838769,
+    474838798
+   ],
+   "duracion_s": 27.4,
+   "lufs": -14.0,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     465991511,
     465991521,
     465991532
-   ],
-   "duracion_s": 27.4,
-   "lufs": -14.0
+   ]
   },
   "post": {
    "tema": "Cueva de Gorham: neandertales en el Peñón",
@@ -373,8 +415,14 @@
     "Gibraltar National Museum (gibmuseum.gi): inscripción en julio de 2016, cara este, ocupación de unos 100.000 años",
     "Gobierno de Gibraltar (gibraltar.gov.gi/heritage): cuevas a nivel del mar en la cara este, grabado neandertal, UNESCO julio de 2016"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-13: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-20 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474838814,
+    474838838,
+    474838864
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     465991660,
     465991678,
     465991691
@@ -401,14 +449,20 @@
     "spain.info (Turespaña): finales del siglo II a. C., factorías de salazón y garum, teatro, foro",
     "Wikipedia: Baelo Claudia (fundada a finales del siglo II a. C. por el comercio con el norte de África; municipio por Claudio; pesca, salazón y garum)"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-14: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-21 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474840037,
+    474840069,
+    474840109
+   ],
+   "duracion_s": 28.6,
+   "lufs": -14.1,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     467256880,
     467256915,
     467256935
-   ],
-   "duracion_s": 28.6,
-   "lufs": -14.1
+   ]
   },
   "post": {
    "tema": "La Almoraima: finca pública de más de 14.000 hectáreas en Castellar",
@@ -423,8 +477,14 @@
     "Instituto de Estudios Campogibraltareños (El convento de La Almoraima): fundado el 19 de abril de 1603, hoy hotel",
     "andalucia.com (La Almoraima estate): 14.000 ha, convento de 1603, corcho, dentro de Los Alcornocales"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-14: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-21 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474840140,
+    474840158,
+    474840176
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     467257166,
     467257191,
     467257372
@@ -449,14 +509,20 @@
     "IAPH, Revista PH (faros de Andalucía): proyecto de Jaime Font de 1864, sillería de arenisca ocre, plano focal a 42 m sobre el mar y 19 m sobre el terreno, modelo similar al de Chipiona",
     "Wikipedia (Punta Carnero Lighthouse) y Lighthouse Directory (ibiblio): 1874, Jaime Font, torre de 19 m, plano focal 42 m, activo, entrada oeste de la bahía"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-15: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-21 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474840208,
+    474840228,
+    474840249
+   ],
+   "duracion_s": 28.9,
+   "lufs": -14.2,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     469034835,
     469035223,
     469034873
-   ],
-   "duracion_s": 28.9,
-   "lufs": -14.2
+   ]
   },
   "post": {
    "tema": "José Cruz Herrera, el pintor de La Línea (1890-1972)",
@@ -470,8 +536,14 @@
     "Junta de Andalucía, andalucia.org (Museo Cruz Herrera, Pinacoteca): pintor linense 1890-1972, escenas costumbristas, mujeres andaluzas y árabes, museo con salas dedicadas a él",
     "Wikipedia (José Cruz Herrera): nacido en La Línea en 1890, muerto en Casablanca en 1972, escenas de la vida en Marruecos, Museo Cruz Herrera en La Línea (1975)"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-15: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-21 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474840272,
+    474840308,
+    474840333
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     469035261,
     469035282,
     469035311
@@ -498,14 +570,20 @@
     "Wikipedia: Río de la Miel (9 km, desemboca en el puerto de Algeciras, cascadas y molinos)",
     "Wikipedia: Luzia (album) (1998, primera pista «Río de la miel», bulerías)"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-16: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-22 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474841428,
+    474841445,
+    474841496
+   ],
+   "duracion_s": 29.1,
+   "lufs": -14.1,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     470741528,
     470741571,
     470741593
-   ],
-   "duracion_s": 29.1,
-   "lufs": -14.1
+   ]
   },
   "post": {
    "tema": "El llanito: la forma de hablar de Gibraltar que mezcla andaluz e inglés británico",
@@ -519,8 +597,14 @@
     "Universidad Pablo de Olavide, Patio Colorado: llanito, contacto español-inglés; bequi = bacon, cuécaro por la marca Quaker Oats",
     "Hispanopedia (Llanito): mezcla de inglés británico y andaluz; beki = tocino (bacon), kuecaro por Quaker Oats"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-16: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-22 (reel 10:00, post 12:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474841532,
+    474841555,
+    474841566
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     470741811,
     470741866,
     470741921
@@ -547,14 +631,20 @@
     "Junta de Andalucía, andalucia.org (Iglesia de Nuestra Señora de la Palma): construida en 1738, torre de unos 150 pies (1793-1804), Virgen de la Palma patrona de Algeciras",
     "Wikipedia: Church of Nuestra Señora de la Palma: obras 1723-1738, torre de unos 46 m"
    ],
-   "estado": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "estado": "NO PUBLICADO el 2026-12-17: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-22 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474841657,
+    474841707,
+    474841737
+   ],
+   "duracion_s": 26.7,
+   "lufs": -14.2,
+   "estado_original": "programado 18:00 (IG+FB reel, TikTok, YouTube Short)",
+   "metricool_ids_fallidos": [
     472429330,
     472429609,
     472429354
-   ],
-   "duracion_s": 26.7,
-   "lufs": -14.2
+   ]
   },
   "post": {
    "tema": "Castillo de Tarifa (de Guzmán el Bueno): fortaleza califal del año 960",
@@ -568,8 +658,14 @@
     "Guía Repsol (Castillo de Guzmán el Bueno): 960 por orden de Abderramán III",
     "andalucia.com (Castle of Guzmán el Bueno): 960, califa Abderramán III, lápida del año 349 de la hégira"
    ],
-   "estado": "programado 20:00 (IG, FB, TikTok foto)",
+   "estado": "NO PUBLICADO el 2026-12-17: «You have reached your Metricool account limit» en todas las redes. Reprogramado para el 2026-12-22 (reel 18:00, post 20:00) con los mismos archivos y textos.",
    "metricool_ids": [
+    474841773,
+    474841798,
+    474841816
+   ],
+   "estado_original": "programado 20:00 (IG, FB, TikTok foto)",
+   "metricool_ids_fallidos": [
     472429631,
     472429653,
     472429672
@@ -625,6 +721,6 @@
    ]
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy viernes (18 h = 1222, la mejor entre 18 y 22; 20 h = 689, la mejor de tarde-noche a 2 h del reel; 10 h daba 1379 y 16 h 1079, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
-  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de programas de Navidad sin resultados locales). Reel en Gibraltar (repite municipio tras macacos 11-dic, Gorham 13-dic y llanito 16-dic) con enfoque distinto (cueva/auditorio). Aforo del auditorio descartado: las fuentes no coinciden (más de 100, unos 400, 600). Temperatura de 16-17 °C, origen del nombre (Monte Gargano) y Pomponio Mela quitados para que el reel no pasara de 35 s (primer guion daba 39 s de voz; v4 es el definitivo: v2 y v3 fallaron o salieron con texto previo por carreras de push en Actions y se relanzó voz.yml a mano). Foto del Peñón desde La Línea descartada para la escena de la cueva (salían sobre todo edificios); se usó interior de la cueva. Mezcla: el script subió musica_vol de 0,7 a 1,024 para dejar la música a −15 dB bajo la voz. Post: longitud de la línea descartada (178 km según andalucia.com frente a 188 km en Wikipedia) y fecha exacta de 1892 (24 frente a 27 de noviembre); solo se da el año. Post tipográfico sin créditos. Créditos del reel en primer comentario (IG/FB) y al final de la descripción (TikTok y YouTube)."
+  "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de programas de Navidad sin resultados locales). Reel en Gibraltar (repite municipio tras macacos 11-dic, Gorham 13-dic y llanito 16-dic) con enfoque distinto (cueva/auditorio). Aforo del auditorio descartado: las fuentes no coinciden (más de 100, unos 400, 600). Temperatura de 16-17 °C, origen del nombre (Monte Gargano) y Pomponio Mela quitados para que el reel no pasara de 35 s (primer guion daba 39 s de voz; v4 es el definitivo: v2 y v3 fallaron o salieron con texto previo por carreras de push en Actions y se relanzó voz.yml a mano). Foto del Peñón desde La Línea descartada para la escena de la cueva (salían sobre todo edificios); se usó interior de la cueva. Mezcla: el script subió musica_vol de 0,7 a 1,024 para dejar la música a −15 dB bajo la voz. Post: longitud de la línea descartada (178 km según andalucia.com frente a 188 km en Wikipedia) y fecha exacta de 1892 (24 frente a 27 de noviembre); solo se da el año. Post tipográfico sin créditos. Créditos del reel en primer comentario (IG/FB) y al final de la descripción (TikTok y YouTube). Metricool estuvo bloqueado por el límite del plan del 9-dic (noche) al 17-dic; Javi pagó el 18-dic y hoy ya publica (YouTube, Facebook y TikTok del reel confirmados como publicados)."
  }
 ]

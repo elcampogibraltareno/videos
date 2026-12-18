@@ -7,6 +7,13 @@ tiene que salir bien a la primera o no salir.
 
 Cada día: **1 reel y 1 post**, de temas distintos (pueden darse la mano en fechas señaladas).
 
+> **PAUSA 19–22 de diciembre de 2026 (decidido por Javi).** Esos cuatro días NO se crea ni se programa
+> contenido nuevo: ya están programadas en Metricool las piezas del 10 al 17 que no salieron por el límite de
+> la cuenta (2 reels y 2 posts al día, a las 10:00, 12:00, 18:00 y 20:00). Si la fecha de hoy (Europe/Madrid)
+> está entre el 2026-12-19 y el 2026-12-22, ambos incluidos: haz `git pull`, añade al registro una entrada
+> `{"fecha": "<hoy>", "estado": "pausa: se publican atrasados del 10-17"}`, commit y push, y termina.
+> El **23 de diciembre** se retoma el proceso normal sin que nadie tenga que decir nada.
+
 ## 0. Preparación
 
 - Repo en `/home/claude/videos` (si no está: `add_repo elcampogibraltareno/videos` con acceso push y clonar).
@@ -23,6 +30,19 @@ Orden de preferencia:
 3. Temporada: qué toca ver, comer o hacer en el Campo en esta época.
 4. Curiosidades, rincones, historia, gente, habla y tradiciones de siempre.
 El quiz, solo como comodín si no hay nada mejor.
+
+**Mandan el calendario y la temporada (indicación de Javi).** La cuenta tiene que sonar a la época del año,
+no a una guía de monumentos atemporal. Regla: **cuando haya una temporada o fiesta en curso, al menos una de
+las dos piezas del día va de ella**, y si se puede, las dos.
+- Navidad (del 1 de diciembre al 6 de enero): belenes (municipales, vivientes, de hermandades), zambombas y
+  villancicos, dulces de estas fechas en el Campo, Nochebuena, Nochevieja, Inocentes, cabalgatas y Reyes,
+  alumbrados, cómo se vive la Navidad en Gibraltar, tradiciones de los pueblos.
+- Después: Carnaval, Día de Andalucía (28-F), Semana Santa, Cruces de Mayo, romerías, ferias de cada
+  municipio, San Juan, verano y playas, Virgen del Carmen, otoño en Los Alcornocales, Todos los Santos.
+- Si no hay un evento con fecha y hora verificables en web oficial, se hace igualmente una pieza de
+  **tradición o costumbre** de la temporada (qué es, de dónde viene, cómo se vive aquí) sin dar fechas ni
+  horarios. «No encontré agenda oficial» ya no es motivo para irse a un tema atemporal.
+- Rincones, historia y curiosidades atemporales: solo para la otra pieza del día o cuando no haya temporada.
 
 Prohibido: política, sucesos, tribunales, polémicas, noticias. Nada que critique o ridiculice a nadie.
 Para toda la familia. Sin fotos de personas reconocibles como protagonistas, ni menores.
