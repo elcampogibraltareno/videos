@@ -62,8 +62,8 @@ reconozca al de aquí, sin mentir (ejemplos: «Esto no es el Caribe», «Este pu
 {"locutor": "narrador", "frases": ["Frase corta uno.", "Frase dos.", "..."]}
 ```
 - **Locutor** (voces de Gemini TTS elegidas por Javi, configuradas en `sistema/voces.json`):
-  `narrador` (Orus) por defecto; `narradora` (Erinome) para alternar, más o menos un reel de cada tres;
-  `profunda` para historia, efemérides serias y temas emotivos. Apunta en el registro qué locutor se usó.
+  `narrador` (Orus) por defecto y `narradora` (Erinome) para alternar, más o menos un reel de cada tres
+  (Javi se queda con estas dos). Apunta en el registro qué locutor se usó.
 - `sistema/voz.py` (lo lanza voz.yml) hace una sola petición a Gemini por guion y corta el audio por las pausas
   en `audio/<id>/voz_NN.mp3`. Si Gemini falla, usa Álvaro (edge-tts) automáticamente; mira `audio/<id>/motor.txt`
   y apunta en el registro qué motor salió. El plan gratuito da unas 10 peticiones al día: no relances la voz
@@ -93,6 +93,12 @@ La red del entorno no llega a Wikimedia: los medios se piden con un JSON en `ped
 
 Reel: `piezas/<fecha>/reel.json` (formato en la cabecera de `sistema/reel.py`). Escenas: `gancho`, `lugar`,
 `dato`, `texto`, `cierre`. Una escena por frase o por par de frases.
+- **Ritmo (estilo «no parar»):** en las escenas de más de 3 segundos usa `"fotos": [a, b]` (y `"focos"`) en vez de
+  `"foto"`, para que cambie el plano cada 2–3 s. Nunca una pantalla quieta: zoom, paneo y fundidos cortos ya
+  van incluidos, igual que un whoosh suave en cada cambio de escena.
+- **Subtítulos palabra a palabra:** salen solos en las escenas `lugar`, `dato` y `texto` si el guion está en
+  `guiones/<id del audio>.json` (o se indica con `"guion"`). `"subtitulos": false` los quita del reel entero y
+  `"sin_subtitulos": true` de una escena. Comprueba en la revisión que no tapan nada.
 1. `python3 sistema/reel.py piezas/<fecha>/reel.json --stills` → abre `salida/<id>/revision.png` con Read y,
    si hay dudas, los `still_*.png` a tamaño real.
    Comprueba: texto legible y dentro de pantalla, nada tapado por la cabecera, la foto corresponde a lo que se

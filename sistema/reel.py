@@ -80,19 +80,36 @@ def preparar_voz(spec, tmp):
 
 # ---------------- fondos ----------------
 class Foto:
-    def __init__(self, path, foco=0.5, zin=True):
+    def __init__(self, path, foco=0.5, zin=True, pan=0.0):
         im = Image.open(R(path)).convert("RGB"); w, h = im.size
         if w / h > 9 / 16:
             cw = h * 9 / 16; x0 = max(0, min(w - cw, foco * w - cw / 2)); im = im.crop((int(x0), 0, int(x0 + cw), h))
         else:
             ch = w * 16 / 9; y0 = (h - ch) / 2; im = im.crop((0, int(y0), w, int(y0 + ch)))
         if im.width < 700: print("AVISO: foto de poca resolución", path, im.size)
-        self.im = im.resize((int(Wd * 1.14), int(Hd * 1.14)), Image.LANCZOS); self.zin = zin
+        self.im = im.resize((int(Wd * 1.18), int(Hd * 1.18)), Image.LANCZOS); self.zin = zin; self.pan = pan
 
     def at(self, k):
-        k = max(0.0, min(1.0, k)); z = 1 + 0.12 * k if self.zin else 1.12 - 0.12 * k
-        im = self.im; w2, h2 = im.width / z, im.height / z; cx, cy = im.width / 2, im.height / 2
-        return im.resize((Wd, Hd), Image.BILINEAR, box=(cx - w2 / 2, cy - h2 / 2, cx + w2 / 2, cy + h2 / 2))
+        k = max(0.0, min(1.0, k)); k = k * k * (3 - 2 * k) * 0.35 + k * 0.65
+        z = 1 + 0.14 * k if self.zin else 1.14 - 0.14 * k
+        im = self.im; w2, h2 = im.width / z, im.height / z
+        cx = im.width / 2 + self.pan * (k - 0.5) * (im.width - w2); cy = im.height / 2
+        x0 = min(max(0.0, cx - w2 / 2), im.width - w2); y0 = min(max(0.0, cy - h2 / 2), im.height - h2)
+        return im.resize((Wd, Hd), Image.BILINEAR, box=(max(0.0, x0), max(0.0, y0), min(im.width, x0 + w2), min(im.height, y0 + h2)))
+
+
+class Serie:
+    """Varias fotos dentro de una misma escena, con fundidos cortos: más ritmo, sin pantallas muertas."""
+    def __init__(self, paths, focos, i0):
+        self.f = [Foto(p, fc, (i0 + j) % 2 == 0, (-1) ** (i0 + j) * 0.6) for j, (p, fc) in enumerate(zip(paths, focos))]
+
+    def at(self, k):
+        n = len(self.f); x = max(0.0, min(0.9999, k)) * n; j = int(x); kk = x - j
+        a = self.f[j].at(kk)
+        xf = 0.12
+        if kk > 1 - xf and j < n - 1:
+            return Image.blend(a, self.f[j + 1].at(0.0), ease((kk - (1 - xf)) / xf))
+        return a
 
 
 class Video:
@@ -136,6 +153,43 @@ DEFS = f'''<defs>
 </defs>'''
 
 
+def palabras(frases, P):
+    """Reparte el tiempo de cada frase entre sus palabras (por longitud) y las agrupa en bloques de hasta 3."""
+    out = []
+    for fr, (t0, d) in zip(frases, P):
+        ws = fr.split(); pesos = [len(w.strip(".,;:¿?¡!«»")) + 1.2 + (2.5 if w[-1] in ",;:" else 0) for w in ws]
+        tot = sum(pesos); t = t0; tiempos = []
+        for w, p_ in zip(ws, pesos):
+            dw = d * p_ / tot; tiempos.append((w, t, t + dw)); t += dw
+        bloque = []
+        for k, (w, a, b) in enumerate(tiempos):
+            bloque.append((w, a, b))
+            corta = w[-1] in ",.;:?!" or len(bloque) == 3 or sum(len(x[0]) + 1 for x in bloque) > 17
+            if corta or k == len(tiempos) - 1:
+                fin = bloque[-1][2] + (0.25 if k == len(tiempos) - 1 else 0.02)
+                out.append({"ini": bloque[0][1], "fin": fin, "pal": bloque}); bloque = []
+    return out
+
+
+def subtitulo(sub, t, y=1035, size=66):
+    ws = [w for w, _, _ in sub["pal"]]
+    gap = size * 0.28; anchos = [ancho("jost7", w, size) for w in ws]
+    total = sum(anchos) + gap * (len(ws) - 1)
+    while total > 960 and size > 40:
+        size -= 4; gap = size * 0.28; anchos = [ancho("jost7", w, size) for w in ws]; total = sum(anchos) + gap * (len(ws) - 1)
+    k = ease((t - sub["ini"]) / 0.12); sc = 0.9 + 0.1 * k
+    x = 540 - total / 2; trazo = ""; relleno = ""
+    for w, (_, a, b), aw in zip(ws, sub["pal"], anchos):
+        if t < a - 0.02: col = None
+        else: col = T if a - 0.02 <= t < b else W
+        if col:
+            pth, _ = line("jost7", w, size, y, col, x_center=x + aw / 2)
+            trazo += pth.replace(f'fill="{col}"', 'fill="none" stroke="#151515" stroke-width="14" stroke-linejoin="round"')
+            relleno += pth
+        x += aw + gap
+    return f'<g opacity="{k:.3f}" transform="translate(540,{y}) scale({sc:.3f}) translate(-540,{-y})">{trazo}{relleno}</g>'
+
+
 class Reel:
     def __init__(self, spec, tmp):
         self.spec = spec; self.P, vd = preparar_voz(spec, tmp); self.tmp = tmp
@@ -147,8 +201,19 @@ class Reel:
             d = self.cut[i + 1] - self.cut[i] + XF
             if e["tipo"] == "cierre": self.bg.append(mosaico(e.get("fotos") or [e["foto"]]))
             elif "video" in e: self.bg.append(Video(e["video"], e.get("foco", 0.5), e.get("video_desde", 0), d))
-            else: self.bg.append(Foto(e["foto"], e.get("foco", 0.5), i % 2 == 0))
+            elif "fotos" in e:
+                fs = e["fotos"]; fc = e.get("focos") or [e.get("foco", 0.5)] * len(fs)
+                self.bg.append(Serie(fs, fc, i))
+            else: self.bg.append(Foto(e["foto"], e.get("foco", 0.5), i % 2 == 0, 0.6 if i % 2 else -0.6))
         self.ov = {}
+        self.subs = []
+        if spec.get("subtitulos", True):
+            gpath = spec.get("guion") or os.path.join(REPO, "guiones", os.path.basename(spec["audio"].rstrip("/")) + ".json")
+            if os.path.exists(R(gpath)):
+                frases = json.load(open(R(gpath), encoding="utf-8"))["frases"]
+                if len(frases) == len(self.P): self.subs = palabras(frases, self.P)
+                else: print("AVISO: el guion no cuadra con el audio; sin subtítulos")
+            else: print("AVISO: no encuentro el guion; sin subtítulos")
 
     def frase(self, i): return self.P[i][0]
 
@@ -184,6 +249,10 @@ class Reel:
             if e.get("sub"): b += el(block("dmserif", e["sub"], 78, 920, W, lh=1.12)[0], s0 + 0.3, t)
             if e.get("pastilla"):
                 b += el(pill(e["pastilla"], 540, 1290, GD, T, size=64, padx=48, pady=24, track=60), self.frase(e.get("pastilla_frase", e["desde_frase"])) - 0.1, t, dy=30)
+        if self.subs and tp in ("lugar", "dato", "texto") and not e.get("sin_subtitulos"):
+            for sub in self.subs:
+                if sub["ini"] - 0.02 <= t < sub["fin"]:
+                    b += subtitulo(sub, t); break
         return b
 
     def scene(self, i, t):
@@ -206,7 +275,21 @@ class Reel:
         return a
 
 
-def mezclar(spec, tmp, voz, dur, out_audio):
+def pista_efectos(tmp, dur, cortes):
+    """Whoosh suave en cada cambio de escena (sintetizado, sin derechos)."""
+    sr = 44100; pista = np.zeros(int(sr * (dur + 1))); rng = np.random.default_rng(7)
+    L = int(0.55 * sr); env = np.sin(np.linspace(0, np.pi, L)) ** 3
+    for c in cortes:
+        nz = rng.standard_normal(L); W_ = np.fft.rfft(nz); fr = np.fft.rfftfreq(L, 1 / sr)
+        W_ *= np.exp(-((np.log(fr + 1) - np.log(1800)) ** 2) / 1.2); w = np.fft.irfft(W_, L) * env
+        w = w / (np.abs(w).max() + 1e-9) * 0.5; a = int(max(0, c - 0.32) * sr); pista[a:a + L] += w[:len(pista) - a]
+    import wave
+    with wave.open(f"{tmp}/sfx.wav", "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((np.clip(pista, -1, 1) * 32767).astype(np.int16).tobytes())
+    return f"{tmp}/sfx.wav"
+
+
+def mezclar(spec, tmp, voz, dur, out_audio, cortes=()):
     m = R(spec["musica"]); desde = spec.get("musica_desde", "auto"); vol = spec.get("musica_vol", 0.7)
     if desde == "auto":
         a = np.frombuffer(subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", m, "-t", "120", "-ac", "1", "-ar", "8000",
@@ -216,11 +299,13 @@ def mezclar(spec, tmp, voz, dur, out_audio):
         for i in range(8, len(rms) - 3):
             if all(rms[i:i + 3] >= alto * 0.7): desde = i; break
         print("Música desde", desde, "s")
-    sh("ffmpeg", "-loglevel", "error", "-y", "-ss", str(desde), "-t", f"{dur:.2f}", "-i", m, "-i", voz, "-filter_complex",
+    sfx = pista_efectos(tmp, dur, cortes)
+    sh("ffmpeg", "-loglevel", "error", "-y", "-ss", str(desde), "-t", f"{dur:.2f}", "-i", m, "-i", voz, "-i", sfx, "-filter_complex",
        f"[0:a]aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:d=0.15,afade=t=out:st={dur-1.6:.2f}:d=1.6,volume={vol}[m];"
        f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,asplit=2[v1][v2];"
        f"[m][v2]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=450[md];[md]asplit=2[md1][mo];"
-       f"[v1][md1]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[out]",
+       f"[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.22[fx];"
+       f"[v1][md1][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[out]",
        "-map", "[out]", "-ar", "44100", "-c:a", "aac", "-b:a", "192k", out_audio, "-map", "[mo]", f"{tmp}/musica_sola.wav")
 
     def load(f):
@@ -234,10 +319,10 @@ def mezclar(spec, tmp, voz, dur, out_audio):
     return info
 
 
-def mezcla_ajustada(spec, tmp, voz, dur, out_audio, objetivo=-15.0):
+def mezcla_ajustada(spec, tmp, voz, dur, out_audio, objetivo=-15.0, cortes=()):
     """Ajusta el volumen de la música hasta dejarla ~15 dB por debajo de la voz."""
     for _ in range(4):
-        info = mezclar(spec, tmp, voz, dur, out_audio)
+        info = mezclar(spec, tmp, voz, dur, out_audio, cortes)
         if -17.5 <= info["musica_bajo_voz_db"] <= -12.5: return info
         spec["musica_vol"] = min(2.0, info["musica_vol"] * 10 ** ((objetivo - info["musica_bajo_voz_db"]) / 20))
         spec["musica_desde"] = info["musica_desde"]
@@ -256,7 +341,7 @@ def main():
         cols = 5; rows = math.ceil(len(ims) / cols); sheet = Image.new("RGB", (cols * 432, rows * 768), "white")
         for j, (t, im) in enumerate(ims): sheet.paste(im.resize((432, 768)), ((j % cols) * 432, (j // cols) * 768))
         sheet.save(f"{out}/revision.png"); print("stills:", len(ims), f"{out}/revision.png"); return
-    info = mezcla_ajustada(spec, tmp, f"{tmp}/voz.wav", r.DUR, f"{tmp}/mezcla.m4a")
+    info = mezcla_ajustada(spec, tmp, f"{tmp}/voz.wav", r.DUR, f"{tmp}/mezcla.m4a", cortes=r.cut[1:-1])
     n = int(r.DUR * FPS)
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", f"{tmp}/mudo_tmp.mp4"], stdin=subprocess.PIPE)

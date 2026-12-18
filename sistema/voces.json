@@ -11,11 +11,6 @@
    "voz": "Erinome",
    "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar ni impostar, como un locutor profesional de documentales divulgativos para redes sociales. Voz femenina adulta, cálida, segura y cercana, ritmo ágil y entonación natural, cierres de frase descendentes y serenos.",
    "uso": "alternar con el narrador para dar variedad (más o menos un reel de cada tres)"
-  },
-  "profunda": {
-   "voz": "Algenib",
-   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar ni impostar, como un locutor profesional de documentales divulgativos para redes sociales. Voz masculina madura, grave y profunda, tono serio y pausado de documental, con pausas naturales, íntima y sin dramatizar en exceso.",
-   "uso": "historia, efemérides serias y temas emotivos; voz pendiente de confirmar por Javi"
   }
  },
  "respaldo": {
