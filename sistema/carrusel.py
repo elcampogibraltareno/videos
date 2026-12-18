@@ -18,7 +18,7 @@ import sys, os, io, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from marca import line, block, pill, partir, ancho, mark, G, S, T, K, W, GD
 import cairosvg
-from PIL import Image
+from PIL import Image, ImageStat
 
 PW, PH = 1080, 1440
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -47,10 +47,20 @@ def componer(base, svg_body):
     b = base.convert("RGBA"); b.alpha_composite(ov); return b.convert("RGB")
 
 
+def marca_auto(img, x, y, size):
+    """Elige la marca blanca o verde oscuro según la luminosidad de la zona de la foto donde va."""
+    zona = img.crop((int(x), int(y), int(x + size), int(y + size * 1.2))).convert("L")
+    luz = ImageStat.Stat(zona).mean[0]
+    col = W if luz < 150 else GD
+    sombra = K if col == W else W
+    return f'<g opacity="0.3">{mark(sombra, x + 2, y + 2, size)}</g>' + mark(col, x, y, size)
+
+
 def pie(fg, seccion, i, n):
-    p, _ = line("dmserif", "El Campogibraltareño", 32, PH - 92, fg, align="left", x_left=72)
+    m = mark(fg, 72, PH - 92 - 46, 52)
+    p, _ = line("dmserif", "El Campogibraltareño", 32, PH - 92, fg, align="left", x_left=72 + 64)
     q, _ = line("bebas", f"{i}/{n}", 34, PH - 92, fg, x_center=PW - 72 - 25, track=60)
-    return p + q
+    return m + p + q
 
 
 def flecha(fg, x, y):
@@ -70,7 +80,7 @@ def portada(p, n):
     t, y = block("dmserif", ls, 112, y, W, lh=1.04); b += t
     if sub: b += block("jost5", sub, 50, y + 40, S, lh=1.24)[0]
     b += line("bebas", "DESLIZA", 34, 1360, S, x_center=480, track=120)[0] + flecha(S, 568, 1348)
-    b += f'<g opacity="0.3">{mark(K, PW - 64 - 70 + 2, 62, 70)}</g><g opacity="0.92">{mark(W, PW - 64 - 70, 60, 70)}</g>'
+    b += marca_auto(base, PW - 64 - 72, 58, 72)
     return componer(base, b)
 
 
@@ -84,7 +94,7 @@ def lamina(l, i, n, seccion):
         if l.get("titulo"): b += line("dmserif", l["titulo"], fit("dmserif", l["titulo"], 70), 830, tit)[0]; y = 900
         ls = partir("jost5", l.get("texto", ""), 50, 860)
         if len(ls) > 6: raise SystemExit("Texto demasiado largo en la lámina de dato")
-        b += block("jost5", ls, 50, y, txt, lh=1.28)[0] + pie(tit, seccion, i, n) + mark(tit, PW - 64 - 80, 64, 80)
+        b += block("jost5", ls, 50, y, txt, lh=1.28)[0] + pie(tit, seccion, i, n)
         return componer(base, b)
     # lámina de foto: foto arriba y texto en arena abajo
     base = Image.new("RGB", (PW, PH), S); base.paste(foto(l["foto"], PW, 860, l.get("foco", 0.5)), (0, 0))
@@ -96,7 +106,7 @@ def lamina(l, i, n, seccion):
     ls = partir("jost5", l.get("texto", ""), 44, 900)
     if y + 40 + len(ls) * 56 > 1320: raise SystemExit(f"Lámina {i}: el texto no cabe, acórtalo")
     b += block("jost5", ls, 44, y + 40, K, lh=1.3, align="left", x_left=84)[0]
-    b += pie(G, seccion, i, n) + f'<g opacity="0.35">{mark(K, PW - 64 - 80 + 2, 66, 80)}</g>' + mark(W, PW - 64 - 80, 64, 80)
+    b += pie(G, seccion, i, n)
     return componer(base, b)
 
 

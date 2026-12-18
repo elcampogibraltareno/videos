@@ -5,7 +5,7 @@ Tarifa, Castellar, Jimena, San Martín del Tesorillo y Gibraltar). No es un medi
 nada que ver con Campo Gibraltar 24 Horas. Funciona sola: nadie revisa lo que sale, así que cada pieza
 tiene que salir bien a la primera o no salir.
 
-Cada día: **1 reel, 1 carrusel y 3 stories** (desde el 23-dic-2026 el post es siempre un carrusel). Reel y carrusel
+Cada día: **1 reel, 1 carrusel y las stories que toquen (mínimo 3)** (desde el 23-dic-2026 el post es siempre un carrusel). Reel y carrusel
 de temas distintos (pueden darse la mano en fechas señaladas).
 
 > **PAUSA 19–22 de diciembre de 2026 (decidido por Javi).** Esos cuatro días NO se crea ni se programa
@@ -142,12 +142,35 @@ Formatos de carrusel que funcionan: rankings («5 sitios…»), guías («cómo 
 en láminas, datos curiosos. Que cada lámina deje ganas de pasar a la siguiente.
 (`sistema/post.py` sigue disponible para un post de imagen única si algún día hace falta.)
 
-**Stories** (3 al día): `piezas/<fecha>/historias.json` (formato en `sistema/historias.py`):
-1. El tiempo de hoy en el Campo (sale solo de `radar/tiempo/<fecha>.json`; fondo con una foto del Campo).
-2. Una de valor: un «¿sabías que…?» con dato verificado, normalmente ligado al reel o al carrusel del día
-   («hoy te lo contamos en el perfil»).
-3. «¿Todavía no nos sigues?» con botón de seguir.
-`python3 sistema/historias.py piezas/<fecha>/historias.json` y revisa `revision_stories.jpg`.
+**Stories** (sin número fijo; mínimo tiempo + adelanto + síguenos): `piezas/<fecha>/historias.json` con
+`{"id": "<fecha>-historias", "fecha": "<fecha>", "stories": [ {...}, {...} ]}` en este orden (tipos y campos en
+`sistema/historias.py`):
+1. **`alerta`** — solo si hay aviso amarillo, naranja o rojo de AEMET para el Estrecho o el litoral gaditano
+   (`radar/tiempo/<hoy>.json`), o una alerta oficial que afecte al Campo. Siempre **la primera y en grande**.
+   Título claro, qué hacer con sentido común (sin inventar instrucciones oficiales) y la fuente.
+2. **`tiempo`** — todos los días.
+3. **`adelanto`** — todos los días: portada de la pieza con más tirón del día (normalmente el reel), con su hora
+   («Hoy a las 19:00, en el perfil»).
+4. **`agenda`** — solo si hay planes de verdad interesantes y verificados en webs oficiales (ayuntamientos,
+   Mancomunidad, Junta, organizadores): Navidad, Carnaval, Semana Santa, ferias, conciertos, rutas... Hora, qué y
+   dónde; máximo 4. Si no hay nada bueno o no se puede verificar, no hay agenda.
+5. **`efemeride`** — solo si hoy hay una efeméride del Campo **buena o curiosa** y verificada en fuente fiable
+   (año, qué pasó, una línea de contexto). Nada de política ni sucesos. Si es floja o dudosa, no sale.
+6. **Semanales, siempre el mismo día** (si ese día pasa algo más importante, se mueven al siguiente):
+   - **Miércoles: `palabra`** — Palabra del Campo: una palabra o expresión de aquí (habla del Campo, llanito),
+     con categoría, significado y un ejemplo natural. Solo palabras documentadas; no inventar etimologías.
+   - **Domingo: el juego** — alterna una semana cada formato: **quiz** (`pregunta` + `respuesta`: 3 opciones
+     verosímiles, una correcta verificada, y la explicación) y **adivina el sitio** (`adivina` con un detalle
+     ampliado de una foto + `revela` con la foto entera y el lugar). Son dos stories seguidas: la gente pasa a la
+     siguiente para ver la respuesta, que es lo que da retención. Lleva la cuenta en el registro (`"juego"`).
+7. **Temporada de playa (del 15 de junio al 15 de septiembre)**: además del tiempo, una de playa (estado del mar,
+   viento y bandera/temperatura del agua de las playas del Campo con datos de AEMET). Antes del 1 de junio de 2027
+   amplía `radar_tiempo.py` con la predicción de playas de AEMET y crea el tipo `playa` en `historias.py`.
+8. **`cta`** — «¿Todavía no nos sigues?», siempre la última.
+
+Las encuestas, preguntas y stickers de enlace no se pueden poner por API: no los simules. Cierra con preguntas en
+texto («¿La usas? Respóndenos») que invitan a contestar por privado.
+`python3 sistema/historias.py piezas/<fecha>/historias.json` y revisa `revision_stories.jpg` y cada story con Read.
 
 ## 5. Textos
 
@@ -182,7 +205,7 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
         basadas en los estudios de 2026 (Metricool: pico de Instagram de 19 a 21 h y de TikTok a las 18 h;
         Iconosquare: tarde-noche y noches de fin de semana):
         lunes a viernes, reel 19:00 y carrusel 21:30; sábado y domingo, reel 20:00 y carrusel 22:00.
-     c) **Stories: todos los días a las 09:00**, las tres seguidas (09:00, 09:01, 09:02). Así las del día anterior
+     c) **Stories: todos los días a las 09:00**, seguidas, una por minuto (09:00, 09:01, 09:02...) en el orden de arriba. Así las del día anterior
         acaban de caducar y la cuenta vuelve a aparecer «nueva» en la bandeja cada mañana, sin huecos.
      Apunta en el registro las horas usadas y de dónde salieron.
    - Carrusel: Instagram POST con todas las láminas `_3x4` en `media` (en orden); Facebook POST con las `_4x5`
@@ -196,6 +219,14 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
      sintética es solo narración. Si algún día se usa imagen generada por IA, en true.
 
 ## 7. Frenos
+
+**Día de luto o catástrofe.** Antes de elegir temas, busca en la web noticias de las últimas 24 horas: si ha
+pasado algo grave (muertos, catástrofe, accidente o atentado con víctimas) en el Campo de Gibraltar, en la
+provincia de Cádiz o de alcance nacional, **no se programa nada alegre ese día** (ni reel, ni carrusel, ni
+juego, ni agenda). Si afecta al Campo, como mucho una story sobria de condolencia con la marca, sin fotos del
+suceso y sin datos que no sean oficiales; nunca contamos el suceso (no somos un medio de noticias). Si hay avisos
+oficiales útiles (cortes, teléfonos de emergencia), solo los copiados de la fuente oficial.
+La tarea «Freno El Campogibraltareño» revisa lo mismo dos veces al día y aplaza lo que esté programado.
 
 No programes nada (y deja el día sin publicar) si: algún dato no se ha podido verificar, la revisión visual
 muestra fallos que no sabes arreglar, falla la voz, la mezcla o el render, la URL no responde o la marca de
