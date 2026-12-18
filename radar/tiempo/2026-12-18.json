@@ -1,0 +1,305 @@
+{
+ "fecha": "2026-12-18",
+ "municipios": {
+  "Algeciras": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 19,
+    "tmin": 12,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 55
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 19,
+    "tmin": 13,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "noroeste",
+    "viento_kmh": 35,
+    "rachas_kmh": 60
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 17,
+    "tmin": 11,
+    "cielo": "Intervalos nubosos con lluvia escasa",
+    "lluvia_prob": 55,
+    "viento": "noroeste",
+    "viento_kmh": 35,
+    "rachas_kmh": 60
+   }
+  ],
+  "La Línea": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 19,
+    "tmin": 12,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 60
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 20,
+    "tmin": 13,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 60
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 18,
+    "tmin": 11,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 20,
+    "viento": "noroeste",
+    "viento_kmh": 25,
+    "rachas_kmh": 50
+   }
+  ],
+  "San Roque": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 19,
+    "tmin": 10,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 60
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 20,
+    "tmin": 13,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 60
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 17,
+    "tmin": 10,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 20,
+    "viento": "noroeste",
+    "viento_kmh": 25,
+    "rachas_kmh": 50
+   }
+  ],
+  "Los Barrios": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 18,
+    "tmin": 10,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 50
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 19,
+    "tmin": 12,
+    "cielo": "Muy nuboso con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 30,
+    "rachas_kmh": 50
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 18,
+    "tmin": 10,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 20,
+    "viento": "noroeste",
+    "viento_kmh": 25,
+    "rachas_kmh": 50
+   }
+  ],
+  "Tarifa": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 18,
+    "tmin": 12,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 35,
+    "rachas_kmh": 55
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 19,
+    "tmin": 14,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 40,
+    "rachas_kmh": 65
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 17,
+    "tmin": 12,
+    "cielo": "Intervalos nubosos con lluvia escasa",
+    "lluvia_prob": 75,
+    "viento": "noroeste",
+    "viento_kmh": 25,
+    "rachas_kmh": 55
+   }
+  ],
+  "Castellar": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 18,
+    "tmin": 8,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 20,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 19,
+    "tmin": 11,
+    "cielo": "Muy nuboso con lluvia",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 25,
+    "rachas_kmh": 55
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 17,
+    "tmin": 8,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 40,
+    "viento": "noroeste",
+    "viento_kmh": 20,
+    "rachas_kmh": 0
+   }
+  ],
+  "Jimena": [
+   {
+    "fecha": "2026-12-18",
+    "tmax": 17,
+    "tmin": 7,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-19",
+    "tmax": 19,
+    "tmin": 10,
+    "cielo": "Cubierto con lluvia",
+    "lluvia_prob": 100,
+    "viento": "noroeste",
+    "viento_kmh": 25,
+    "rachas_kmh": 45
+   },
+   {
+    "fecha": "2026-12-20",
+    "tmax": 17,
+    "tmin": 6,
+    "cielo": "Intervalos nubosos con lluvia escasa",
+    "lluvia_prob": 50,
+    "viento": "noroeste",
+    "viento_kmh": 25,
+    "rachas_kmh": 45
+   }
+  ]
+ },
+ "avisos": [
+  {
+   "evento": "Aviso de temperaturas máximas de nivel verde",
+   "titular": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de temperaturas mínimas de nivel verde",
+   "titular": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de costeros de nivel verde",
+   "titular": "Aviso de costeros de nivel verde. CCAA",
+   "zona": "Costa - Poniente y Almería Capital Costa - Levante almeriense Costa - Litoral gaditano Costa - Estrecho Costa - Costa granadina Costa - Litoral de Huelva Costa - Sol y Guadalhorce Costa - Axarquía",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de nevadas de nivel verde",
+   "titular": "Aviso de nevadas de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de nieblas de nivel verde",
+   "titular": "Aviso de nieblas de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de lluvias de nivel verde",
+   "titular": "Aviso de lluvias de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de tormentas de nivel verde",
+   "titular": "Aviso de tormentas de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de vientos de nivel verde",
+   "titular": "Aviso de vientos de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de polvo en suspensión de nivel verde",
+   "titular": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
+   "inicio": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de costeros de nivel amarillo",
+   "titular": "Aviso de costeros de nivel amarillo. Costa - Estrecho",
+   "zona": "Costa - Estrecho",
+   "inicio": "2026-12-19T18:00:00+01:00",
+   "fin": "2026-12-19T23:59:59+01:00"
+  }
+ ],
+ "resumen": [
+  "Lluvia probable hoy en Algeciras (100 %)",
+  "10 aviso(s) de AEMET en la provincia de Cádiz"
+ ]
+}
