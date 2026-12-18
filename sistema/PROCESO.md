@@ -28,6 +28,11 @@ los municipios del Campo y avisos del Estrecho y el litoral. Si hay levante o po
 o frío fuera de lo normal, es un tema de hoy con mucho tirón («hoy toca levante»). Si no existe el archivo,
 lánzalo con `gh api -X POST repos/elcampogibraltareno/videos/actions/workflows/radar.yml/dispatches -f ref=main`.
 
+**Y el radar de tendencias:** `radar/youtube/<último lunes>.json` (radar-youtube.yml, cada lunes) lista los Shorts
+más vistos de la semana sobre el Campo, el Estrecho, Gibraltar, Cádiz y Andalucía. No es para copiar: sirve para
+ver qué temas y ganchos están funcionando y hacer nuestra versión, mejor y verificada. Si un tema del Campo
+arrasa en otro idioma o en otra cuenta, es candidato claro.
+
 Orden de preferencia:
 1. Fecha señalada de hoy o de los próximos días (festivos, Día de Andalucía, Navidad, Semana Santa, ferias
    y fiestas patronales de los municipios del Campo, romerías, Carnaval, Todos los Santos, efemérides locales).
@@ -98,6 +103,9 @@ La red del entorno no llega a Wikimedia: los medios se piden con un JSON en `ped
    cielo, luces). Prioriza vídeo real sobre foto cuando lo haya: da mucha más vida al reel.
    **Openverse** (sin clave; reúne fotos con licencia libre de Flickr, Wikimedia y otros): `"openverse"` con
    `{"tag":..., "q":..., "n":...}`. Suele traer más fotos de la zona que Commons; los créditos van en `creditos.json`.
+   **Europeana** (fotos y documentos históricos con licencia abierta): `"europeana"` con `{"tag":..., "q":..., "n":...}`.
+   Fotos antiguas reales del Campo (por ejemplo, Tarifa en los años 70 y 80, cartas náuticas de la bahía). Ideal para
+   «Así era…». Comprueba el año y el lugar en `creditos.json` y dilo en pantalla tal cual, sin inventar fechas.
    **Freesound** (efectos y ambientes CC0: olas, viento, campanas, gaviotas, zambomba…): `"freesound"` con
    `{"tag":..., "q": "en inglés", "n":...}`. Para el diseño sonoro del reel; CC0 no lleva crédito.
 3. Alta resolución de las elegidas: `{"commons_titulos":[{"nombre":"x.jpg","titulo":"File:..."}]}` (bajan a 3600 px).
