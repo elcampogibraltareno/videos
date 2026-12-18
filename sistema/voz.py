@@ -63,6 +63,33 @@ def cortar(pcm, frases):
     return trozos
 
 
+_modelo_asr = None
+
+
+def transcribir(pcm):
+    """Transcribe con faster-whisper (CPU) y devuelve texto y palabras con tiempos."""
+    global _modelo_asr
+    from faster_whisper import WhisperModel
+    if _modelo_asr is None: _modelo_asr = WhisperModel("small", device="cpu", compute_type="int8")
+    x = pcm.astype(np.float32) / 32768
+    import scipy.signal as ss
+    x16 = ss.resample_poly(x, 2, 3).astype(np.float32)  # 24 kHz -> 16 kHz
+    segs, _ = _modelo_asr.transcribe(x16, language="es", word_timestamps=True, beam_size=5)
+    pal = [{"p": w.word.strip(), "ini": round(w.start, 3), "fin": round(w.end, 3)} for sg in segs for w in sg.words]
+    return " ".join(w["p"] for w in pal), pal
+
+
+def normal(t):
+    import unicodedata, re
+    t = unicodedata.normalize("NFKD", t.lower()); t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9ñ ]+", " ", t).split()
+
+
+def parecido(guion, oido):
+    import difflib
+    return difflib.SequenceMatcher(None, normal(guion), normal(oido)).ratio()
+
+
 def guardar(pcm, f):
     p = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
                         "-b:a", "160k", f], input=pcm.tobytes())
@@ -84,10 +111,17 @@ for g in sorted(glob.glob("guiones/*.json")):
         open(f"{out}/motor.txt", "w").write("edge-tts (guion antiguo)\n"); continue
     loc = CFG["locutores"][d.get("locutor", "narrador")]; frases = d["frases"]
     try:
-        pcm = gemini("\n".join(frases), loc)
+        ok = False
+        for intento in range(2):
+            pcm = gemini("\n".join(frases), loc)
+            oido, pal = transcribir(pcm); sim = parecido(" ".join(frases), oido)
+            print(f"{gid} intento {intento + 1}: parecido con el guion {sim:.2f}")
+            if sim >= 0.85: ok = True; break
+        if not ok: raise RuntimeError(f"la locución no coincide con el guion (parecido {sim:.2f}): {oido[:200]}")
         trozos = cortar(pcm, frases)
         for i, t in enumerate(trozos): guardar(t, f"{out}/voz_{i:02d}.mp3")
-        motor = f"gemini {CFG['modelo']} {loc['voz']}"
+        json.dump({"parecido": round(sim, 3), "transcripcion": oido, "palabras": pal}, open(f"{out}/comprobacion.json", "w"), ensure_ascii=False, indent=1)
+        motor = f"gemini {CFG['modelo']} {loc['voz']} (comprobado: parecido {sim:.2f})"
     except Exception as e:
         for f in glob.glob(f"{out}/*.mp3"): os.remove(f)
         for i, s in enumerate(frases): edge(s, f"{out}/voz_{i:02d}.mp3", CFG["respaldo"])

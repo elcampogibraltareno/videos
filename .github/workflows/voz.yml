@@ -19,7 +19,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q edge-tts numpy
+          pip install -q edge-tts numpy scipy faster-whisper
           python sistema/voz.py
           ls -R audio | tail -30
       - name: Guardar
