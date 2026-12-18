@@ -73,18 +73,18 @@ reconozca al de aquí, sin mentir (ejemplos: «Esto no es el Caribe», «Este pu
 ### Reel semanal del domingo: el juego
 
 Todos los domingos (si no pasa algo más importante; entonces se mueve al lunes) el reel es un juego. Busca
-retención: que la gente se quede hasta el final para ver la respuesta y la escriba en comentarios. Alterna y
-apunta cuál toca en el registro (`"juego"`):
-1. **¿Dónde está esto?** (el principal, una de cada dos semanas): se abre con un detalle muy cerrado de un sitio
-   del Campo (una reja, una torre, una roca, un letrero antiguo) y se va abriendo poco a poco en 3–4 planos cada
-   vez más amplios (recortes de la misma foto o fotos del mismo sitio), con pistas habladas («está en un pueblo
-   blanco», «tiene más de 700 años»...) y una cuenta atrás de 3 segundos. La revelación, al final, con el plano
-   entero y el nombre en grande. Gancho de entrada: «Solo los del Campo aciertan esto». Cierre: «¿Lo has
-   acertado? Dínoslo en comentarios».
-2. **Verdad o mito**: tres afirmaciones sobre el Campo (una a una, 2 s de pausa con «¿verdad o mito?» en pantalla)
-   y la respuesta con la explicación tras cada una. Todas verificadas en fuente fiable.
-3. **¿Cuánto sabes del Campo?** (cada mes, como mucho): tres preguntas con tres opciones y la respuesta tras una
-   pausa corta. Nunca preguntas de política ni sucesos.
+retención: que la gente se quede hasta el final para ver la respuesta y la escriba en comentarios. Hay tres juegos
+y van en un ciclo de cuatro semanas (apunta cuál tocó en el registro, `"juego"`):
+**semana 1 ¿Dónde está esto? → semana 2 Verdad o mito → semana 3 ¿Dónde está esto? → semana 4 El quiz → vuelta a empezar.**
+1. **¿Dónde está esto?** (el principal): se abre con un detalle muy cerrado de un sitio del Campo (una reja, una
+   torre, una roca, un letrero antiguo) y se va abriendo poco a poco en 3–4 planos cada vez más amplios (recortes
+   de la misma foto o fotos del mismo sitio), con pistas habladas («está en un pueblo blanco», «tiene más de 700
+   años»...) y una cuenta atrás de 3 segundos. La revelación, al final, con el plano entero y el nombre en grande.
+   Gancho: «Solo los del Campo aciertan esto». Cierre: «¿Lo has acertado? Dínoslo en comentarios».
+2. **Verdad o mito**: tres afirmaciones sobre el Campo, una a una («¿verdad o mito?» en pantalla, 2 s de pausa) y
+   la respuesta con su explicación tras cada una. Todas verificadas en fuente fiable.
+3. **El quiz**: tres preguntas con tres opciones cada una y la respuesta tras una pausa corta. Nunca de política
+   ni sucesos.
 Mismo cuidado de siempre: datos verificados, fotos sin errores de lugar (comprueba que el sitio es el que dices),
 sin subtítulos y con la estética de la marca.
 
@@ -163,8 +163,10 @@ en láminas, datos curiosos. Que cada lámina deje ganas de pasar a la siguiente
 **Stories** (sin número fijo; mínimo tiempo + adelanto + síguenos): `piezas/<fecha>/historias.json` con
 `{"id": "<fecha>-historias", "fecha": "<fecha>", "stories": [ {...}, {...} ]}` en este orden (tipos y campos en
 `sistema/historias.py`):
-1. **`alerta`** — solo si hay aviso amarillo, naranja o rojo de AEMET para el Estrecho o el litoral gaditano
-   (`radar/tiempo/<hoy>.json`), o una alerta oficial que afecte al Campo. Siempre **la primera y en grande**.
+1. **`alerta`** — solo si hay aviso amarillo, naranja o rojo de AEMET **en vigor hoy** para el Estrecho o el litoral
+   gaditano (`radar/tiempo/<hoy>.json`: mira `inicio` y `fin`; un aviso que empieza mañana NO es de hoy), o una
+   alerta oficial que afecte al Campo. Siempre **la primera y en grande**, con el horario si no es todo el día.
+   Los avisos que empiezan de madrugada los anuncia la noche anterior la tarea «Freno El Campogibraltareño».
    Título claro, qué hacer con sentido común (sin inventar instrucciones oficiales) y la fuente.
 2. **`tiempo`** — todos los días.
 3. **`adelanto`** — todos los días: portada de la pieza con más tirón del día (normalmente el reel), con su hora
@@ -188,6 +190,10 @@ en láminas, datos curiosos. Que cada lámina deje ganas de pasar a la siguiente
    del Campo, primero las de Algeciras (Getares, El Rinconcillo...), con la predicción de playas de AEMET. Antes del
    1 de mayo de 2027 amplía `radar_tiempo.py` con esa predicción y crea el tipo `playa` en `historias.py`.
 8. **`cta`** — «¿Todavía no nos sigues?», siempre la última.
+
+**Fotos de las stories:** cada story lleva su propia foto, relacionada con lo que cuenta (la del tiempo, del
+paisaje del día o del mar si hay levante; la agenda, del sitio o la fiesta; la efeméride, del lugar). Nunca la
+misma foto en dos stories del mismo día ni la misma del día anterior.
 
 Las encuestas, preguntas y stickers de enlace no se pueden poner por API: no los simules. Cierra con preguntas en
 texto («¿La usas? Respóndenos») que invitan a contestar por privado.

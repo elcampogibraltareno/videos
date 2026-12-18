@@ -2,6 +2,7 @@ name: Radar diario (tiempo y avisos)
 on:
   schedule:
     - cron: "15 6 * * *"
+    - cron: "5 19 * * *"   # 20:05 en invierno: avisos que empiecen de madrugada
   workflow_dispatch:
 permissions:
   contents: write

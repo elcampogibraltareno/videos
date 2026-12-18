@@ -57,10 +57,9 @@ def marca_auto(img, x, y, size):
 
 
 def pie(fg, seccion, i, n):
-    # La C se apoya en la misma línea base que el nombre, como una letra más (glifo: x 31-69 %, y 21-77 % de su caja)
-    MS = 60; base_y = PH - 92
-    m = mark(fg, 72 - 0.312 * MS, base_y - 0.772 * MS, MS)
-    p, _ = line("dmserif", "El Campogibraltareño", 32, base_y, fg, align="left", x_left=72 + 0.376 * MS + 14)
+    # En las láminas interiores solo el nombre (la C va únicamente en la portada, decisión de Javi)
+    m = ""; base_y = PH - 92
+    p, _ = line("dmserif", "El Campogibraltareño", 32, base_y, fg, align="left", x_left=72)
     q, _ = line("bebas", f"{i}/{n}", 34, PH - 92, fg, x_center=PW - 72 - 25, track=60)
     return m + p + q
 

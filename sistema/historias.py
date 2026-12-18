@@ -73,14 +73,17 @@ def historia_tiempo(fecha, fondo_path=None):
     if t:
         viento = f"Viento en Tarifa: {t['viento']}, {t['viento_kmh']} km/h" + (f" (rachas de {t['rachas_kmh']})" if t["rachas_kmh"] else "")
         t_, y = block("jost5", partir("jost5", viento, 40, 880), 40, y + 30, S, lh=1.25); b += t_
-    if d.get("avisos"):
-        ev = sorted(set(a["evento"] for a in d["avisos"] if a.get("evento")))[0]
+    # Solo los avisos que tocan HOY (un aviso de mañana no es «el tiempo hoy»); con la hora si empieza más tarde
+    hoy_av = [a for a in d.get("avisos", []) if a.get("inicio") and a["inicio"][:10] <= fecha <= (a.get("fin") or a["inicio"])[:10]]
+    if hoy_av:
         import re
+        a = sorted(hoy_av, key=lambda a: a["inicio"])[0]; ev = a["evento"] or ""
         m = re.match(r"Aviso de (.+?) de nivel (\w+)", ev)
         if m:
             fen = {"costeros": "fenómenos costeros"}.get(m.group(1), m.group(1))
             ev = f"Aviso {m.group(2)} por {fen}"
-        b += pill(ev.upper()[:42], 540, y + 90, K, "#F2C94C", size=fit("bebas", ev.upper()[:42], 40, 820, 40))
+        if a["inicio"][:10] == fecha and a["inicio"][11:16] > "09:00": ev += f" desde las {a['inicio'][11:16]}"
+        b += pill(ev.upper()[:52], 540, y + 90, K, "#F2C94C", size=fit("bebas", ev.upper()[:52], 40, 860, 40))
         if y + 90 > 1500: raise SystemExit("La story del tiempo no cabe")
     b += line("jost4", "Fuente: AEMET", 30, 1580, "#cfe9e6")[0]
     return componer(base, b)
