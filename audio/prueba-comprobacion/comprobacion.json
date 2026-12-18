@@ -1,0 +1,216 @@
+{
+ "parecido": 1.0,
+ "transcripcion": "En Castellar, hay un pueblo entero viviendo dentro de un castillo. Sus casas blancas están dentro de las murallas desde hace siglos. Y desde arriba se ve el embalse y en días claros el peñón. ¿Lo conocías? Guárdalo para tu próxima escapada.",
+ "palabras": [
+  {
+   "p": "En",
+   "ini": 0.0,
+   "fin": 0.44
+  },
+  {
+   "p": "Castellar,",
+   "ini": 0.44,
+   "fin": 1.12
+  },
+  {
+   "p": "hay",
+   "ini": 1.4,
+   "fin": 1.54
+  },
+  {
+   "p": "un",
+   "ini": 1.54,
+   "fin": 1.7
+  },
+  {
+   "p": "pueblo",
+   "ini": 1.7,
+   "fin": 1.96
+  },
+  {
+   "p": "entero",
+   "ini": 1.96,
+   "fin": 2.54
+  },
+  {
+   "p": "viviendo",
+   "ini": 2.54,
+   "fin": 3.2
+  },
+  {
+   "p": "dentro",
+   "ini": 3.2,
+   "fin": 3.56
+  },
+  {
+   "p": "de",
+   "ini": 3.56,
+   "fin": 3.8
+  },
+  {
+   "p": "un",
+   "ini": 3.8,
+   "fin": 3.92
+  },
+  {
+   "p": "castillo.",
+   "ini": 3.92,
+   "fin": 4.46
+  },
+  {
+   "p": "Sus",
+   "ini": 5.82,
+   "fin": 6.58
+  },
+  {
+   "p": "casas",
+   "ini": 6.58,
+   "fin": 7.06
+  },
+  {
+   "p": "blancas",
+   "ini": 7.06,
+   "fin": 7.6
+  },
+  {
+   "p": "están",
+   "ini": 7.6,
+   "fin": 8.04
+  },
+  {
+   "p": "dentro",
+   "ini": 8.04,
+   "fin": 8.44
+  },
+  {
+   "p": "de",
+   "ini": 8.44,
+   "fin": 8.62
+  },
+  {
+   "p": "las",
+   "ini": 8.62,
+   "fin": 8.76
+  },
+  {
+   "p": "murallas",
+   "ini": 8.76,
+   "fin": 9.22
+  },
+  {
+   "p": "desde",
+   "ini": 9.22,
+   "fin": 9.52
+  },
+  {
+   "p": "hace",
+   "ini": 9.52,
+   "fin": 9.8
+  },
+  {
+   "p": "siglos.",
+   "ini": 9.8,
+   "fin": 10.24
+  },
+  {
+   "p": "Y",
+   "ini": 11.8,
+   "fin": 12.06
+  },
+  {
+   "p": "desde",
+   "ini": 12.06,
+   "fin": 12.26
+  },
+  {
+   "p": "arriba",
+   "ini": 12.26,
+   "fin": 12.62
+  },
+  {
+   "p": "se",
+   "ini": 12.62,
+   "fin": 13.08
+  },
+  {
+   "p": "ve",
+   "ini": 13.08,
+   "fin": 13.24
+  },
+  {
+   "p": "el",
+   "ini": 13.24,
+   "fin": 13.4
+  },
+  {
+   "p": "embalse",
+   "ini": 13.4,
+   "fin": 13.94
+  },
+  {
+   "p": "y",
+   "ini": 13.94,
+   "fin": 14.5
+  },
+  {
+   "p": "en",
+   "ini": 14.5,
+   "fin": 14.66
+  },
+  {
+   "p": "días",
+   "ini": 14.66,
+   "fin": 14.82
+  },
+  {
+   "p": "claros",
+   "ini": 14.82,
+   "fin": 15.42
+  },
+  {
+   "p": "el",
+   "ini": 15.42,
+   "fin": 15.68
+  },
+  {
+   "p": "peñón.",
+   "ini": 15.68,
+   "fin": 16.08
+  },
+  {
+   "p": "¿Lo",
+   "ini": 17.14,
+   "fin": 17.6
+  },
+  {
+   "p": "conocías?",
+   "ini": 17.6,
+   "fin": 18.1
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 18.84,
+   "fin": 19.28
+  },
+  {
+   "p": "para",
+   "ini": 19.28,
+   "fin": 19.64
+  },
+  {
+   "p": "tu",
+   "ini": 19.64,
+   "fin": 19.82
+  },
+  {
+   "p": "próxima",
+   "ini": 19.82,
+   "fin": 20.16
+  },
+  {
+   "p": "escapada.",
+   "ini": 20.16,
+   "fin": 20.62
+  }
+ ]
+}
