@@ -17,6 +17,7 @@ jobs:
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
         run: |
           python3 - <<'PY'
           import json, glob, os, subprocess, urllib.request, urllib.parse
@@ -86,6 +87,30 @@ jobs:
                       try: bajar(ph.get("largeImageURL") or ph["webformatURL"], f"{out}/{n}")
                       except Exception as e: print("fallo", n, e); continue
                       cred.append({"archivo": n, "fuente": "Pixabay", "autor": ph.get("user", ""), "url": ph["pageURL"], "licencia": "Pixabay Content License", "etiquetas": ph.get("tags", ""), "busqueda": b["q"]})
+              for b in d.get("openverse", []):
+                  q = urllib.parse.urlencode({"q": b["q"], "page_size": b.get("n", 8), "license_type": "commercial", "mature": "false"})
+                  try: r = json.loads(get(f"https://api.openverse.org/v1/images/?{q}"))
+                  except Exception as e: print("openverse", e); continue
+                  for ph in r.get("results", []):
+                      n = f"{b['tag']}_ov_{ph['id'][:8]}.jpg"
+                      try: bajar(ph["url"], f"{out}/{n}")
+                      except Exception as e: print("fallo", n, e); continue
+                      lic = (ph.get("license", "") + " " + str(ph.get("license_version") or "")).strip().upper()
+                      cred.append({"archivo": n, "fuente": f"Openverse/{ph.get('source','')}", "autor": ph.get("creator", ""), "url": ph.get("foreign_landing_url", ""),
+                                   "licencia": "CC " + lic if lic not in ("CC0", "PDM") else lic, "titulo": ph.get("title", ""), "etiquetas": ", ".join(t["name"] for t in (ph.get("tags") or [])[:10]), "busqueda": b["q"]})
+              fkey = os.environ.get("FREESOUND_API_KEY", "")
+              for b in d.get("freesound", []):
+                  if not fkey: print("Sin FREESOUND_API_KEY"); break
+                  q = urllib.parse.urlencode({"query": b["q"], "filter": b.get("filtro", 'license:"Creative Commons 0" duration:[2 TO 120]'),
+                                              "fields": "id,name,previews,license,username,duration,url,tags", "page_size": b.get("n", 5), "token": fkey})
+                  try: r = json.loads(get(f"https://freesound.org/apiv2/search/text/?{q}"))
+                  except Exception as e: print("freesound", e); continue
+                  for snd in r.get("results", []):
+                      n = f"{b['tag']}_fs_{snd['id']}.mp3"
+                      try: bajar(snd["previews"]["preview-hq-mp3"], f"{out}/{n}")
+                      except Exception as e: print("fallo", n, e); continue
+                      cred.append({"archivo": n, "fuente": "Freesound", "autor": snd.get("username", ""), "url": snd.get("url", ""), "licencia": snd.get("license", ""),
+                                   "titulo": snd.get("name", ""), "duracion": snd.get("duration"), "etiquetas": ", ".join(snd.get("tags", [])[:10]), "busqueda": b["q"]})
               for b in d.get("commons", []):
                   q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
                                               "gsrsearch": b["q"] + " filetype:bitmap", "gsrlimit": b.get("n", 5),
