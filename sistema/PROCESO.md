@@ -5,7 +5,8 @@ Tarifa, Castellar, Jimena, San Martín del Tesorillo y Gibraltar). No es un medi
 nada que ver con Campo Gibraltar 24 Horas. Funciona sola: nadie revisa lo que sale, así que cada pieza
 tiene que salir bien a la primera o no salir.
 
-Cada día: **1 reel y 1 post**, de temas distintos (pueden darse la mano en fechas señaladas).
+Cada día: **1 reel, 1 carrusel y 3 stories** (desde el 23-dic-2026 el post es siempre un carrusel). Reel y carrusel
+de temas distintos (pueden darse la mano en fechas señaladas).
 
 > **PAUSA 19–22 de diciembre de 2026 (decidido por Javi).** Esos cuatro días NO se crea ni se programa
 > contenido nuevo: ya están programadas en Metricool las piezas del 10 al 17 que no salieron por el límite de
@@ -133,9 +134,20 @@ Reel: `piezas/<fecha>/reel.json` (formato en la cabecera de `sistema/reel.py`). 
    El script se para si la mezcla queda fuera de rango; ajusta `musica_vol` (0.5–0.9).
 3. Revisa `salida/<id>/reel_info.json`: duración 15–60 s, LUFS cerca de −14.
 
-Post: `piezas/<fecha>/post.json` (formato en `sistema/post.py`): `ficha`, `dato`, `efemeride` o `foto`.
-`python3 sistema/post.py piezas/<fecha>/post.json` y revisa `post_3x4.jpg` y `post_4x5.jpg` con Read.
-Alterna fondos para que la cuadrícula de Instagram respire (mira qué fondo llevó el último post).
+**Carrusel** (sustituye al post desde el 23-dic): `piezas/<fecha>/carrusel.json` (formato en `sistema/carrusel.py`),
+5–8 láminas: portada con foto potente y titular (sin marca), láminas de foto con número, título y 2–3 líneas, alguna
+lámina de dato si hay cifra buena, y cierre de «guárdalo / síguenos». Fotos reales del sitio, como en el reel.
+`python3 sistema/carrusel.py piezas/<fecha>/carrusel.json` y revisa `revision_carrusel.jpg` y cada lámina con Read.
+Formatos de carrusel que funcionan: rankings («5 sitios…»), guías («cómo ver…»), «así era / así es», historia contada
+en láminas, datos curiosos. Que cada lámina deje ganas de pasar a la siguiente.
+(`sistema/post.py` sigue disponible para un post de imagen única si algún día hace falta.)
+
+**Stories** (3 al día): `piezas/<fecha>/historias.json` (formato en `sistema/historias.py`):
+1. El tiempo de hoy en el Campo (sale solo de `radar/tiempo/<fecha>.json`; fondo con una foto del Campo).
+2. Una de valor: un «¿sabías que…?» con dato verificado, normalmente ligado al reel o al carrusel del día
+   («hoy te lo contamos en el perfil»).
+3. «¿Todavía no nos sigues?» con botón de seguir.
+`python3 sistema/historias.py piezas/<fecha>/historias.json` y revisa `revision_stories.jpg`.
 
 ## 5. Textos
 
@@ -154,7 +166,8 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
 
 ## 6. Publicar (Metricool)
 
-1. Copia los finales a `publicar/<fecha>/` (`reel.mp4`, `portada.jpg`, `post_3x4.jpg`, `post_4x5.jpg`),
+1. Copia los finales a `publicar/<fecha>/` (`reel.mp4`, `portada.jpg`, las láminas `lamina_NN_3x4.jpg` y `_4x5.jpg`,
+   y `story_*.jpg`) con `git add -f`,
    commit y push. URL pública: `https://raw.githubusercontent.com/elcampogibraltareno/videos/main/publicar/<fecha>/<archivo>`.
    Comprueba con `curl -sI` que responde 200 antes de seguir.
 2. `getBrandSettings`: la marca tiene que ser **El Campogibraltareño, blogId 8603470**, timezone Europe/Madrid.
@@ -162,15 +175,20 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
 3. `createScheduledPost` (autoPublish true, draft false):
    - **Horas** (buscando el máximo alcance):
      a) Llama a `getBestTimeToPostByNetwork` (instagram y tiktok) para hoy. Si devuelve valores mayores que 0,
-        pon el reel en la mejor hora entre las 18:00 y las 22:00 y el post en la mejor hora que quede al menos
-        2 horas separada del reel (preferible también de tarde-noche).
+        pon el **reel en la mejor hora del día** (la de más valor, entre las 9:00 y las 22:00) y el **carrusel
+        siempre después del reel**, en la mejor hora que quede al menos 2 horas más tarde (orden de Javi: primero
+        reel y luego post, para que la cuadrícula quede bien).
      b) Si todo sale a 0 (cuenta nueva, Metricool tarda unos 7 días en tener datos), usa estas horas por defecto,
         basadas en los estudios de 2026 (Metricool: pico de Instagram de 19 a 21 h y de TikTok a las 18 h;
         Iconosquare: tarde-noche y noches de fin de semana):
-        lunes a viernes, reel 19:00 y post 21:30; sábado y domingo, reel 20:00 y post 22:00.
+        lunes a viernes, reel 19:00 y carrusel 21:30; sábado y domingo, reel 20:00 y carrusel 22:00.
+     c) **Stories: todos los días a las 09:00**, las tres seguidas (09:00, 09:01, 09:02). Así las del día anterior
+        acaban de caducar y la cuenta vuelve a aparecer «nueva» en la bandeja cada mañana, sin huecos.
      Apunta en el registro las horas usadas y de dónde salieron.
-   - Post: Instagram POST con `post_3x4.jpg`; Facebook POST con `post_4x5.jpg` (publicación aparte);
-     TikTok con `post_3x4.jpg` como foto (publicación aparte, `tiktokData.title` = gancho corto).
+   - Carrusel: Instagram POST con todas las láminas `_3x4` en `media` (en orden); Facebook POST con las `_4x5`
+     (publicación aparte); TikTok con las `_3x4` como carrusel de fotos (publicación aparte, `tiktokData.title`
+     obligatorio = gancho corto). Créditos de fotos en el primer comentario.
+   - Stories: Instagram STORY + Facebook STORY en la misma publicación, sin texto, una publicación por story.
    - Reel: Instagram REEL + Facebook REEL con `videoThumbnailUrl` = `portada.jpg`, `firstCommentText` = créditos;
      TikTok (descripción + créditos al final; `tiktokData.title` es obligatorio); YouTube `short`, `madeForKids` false, título y descripción.
    - Si alguna hora ya ha pasado, programa 15 minutos después de ahora.
