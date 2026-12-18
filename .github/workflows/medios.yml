@@ -16,6 +16,7 @@ jobs:
       - name: Descargar
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           python3 - <<'PY'
           import json, glob, os, subprocess, urllib.request, urllib.parse
@@ -63,6 +64,28 @@ jobs:
                       try: bajar(ph["src"]["large2x"], f"{out}/{n}")
                       except Exception as e: print("fallo", n, e); continue
                       cred.append({"archivo": n, "fuente": "Pexels", "autor": ph["photographer"], "url": ph["url"], "licencia": "Pexels License", "busqueda": b["q"]})
+              pkey = os.environ.get("PIXABAY_API_KEY", "")
+              for b in d.get("pixabay_videos", []):
+                  if not pkey: print("Sin PIXABAY_API_KEY"); break
+                  q = urllib.parse.urlencode({"key": pkey, "q": b["q"], "per_page": max(3, b.get("n", 5)), "safesearch": "true", "lang": "es"})
+                  r = json.loads(get(f"https://pixabay.com/api/videos/?{q}"))
+                  for v in r.get("hits", [])[:b.get("n", 5)]:
+                      vs = v["videos"]; f = vs.get("large") if vs.get("large", {}).get("url") else vs.get("medium")
+                      if not f or not f.get("url"): continue
+                      n = f"{b['tag']}_pbv_{v['id']}"
+                      try:
+                          bajar(f["url"], f"{out}/{n}_raw.mp4"); recortar(f"{out}/{n}_raw.mp4", f"{out}/{n}.mp4", b.get("seg", 12))
+                      except Exception as e: print("fallo", n, e); continue
+                      cred.append({"archivo": f"{n}.mp4", "fuente": "Pixabay", "autor": v.get("user", ""), "url": v["pageURL"], "licencia": "Pixabay Content License", "etiquetas": v.get("tags", ""), "busqueda": b["q"]})
+              for b in d.get("pixabay_fotos", []):
+                  if not pkey: break
+                  q = urllib.parse.urlencode({"key": pkey, "q": b["q"], "per_page": max(3, b.get("n", 5)), "safesearch": "true", "lang": "es", "image_type": "photo"})
+                  r = json.loads(get(f"https://pixabay.com/api/?{q}"))
+                  for ph in r.get("hits", [])[:b.get("n", 5)]:
+                      n = f"{b['tag']}_pbf_{ph['id']}.jpg"
+                      try: bajar(ph.get("largeImageURL") or ph["webformatURL"], f"{out}/{n}")
+                      except Exception as e: print("fallo", n, e); continue
+                      cred.append({"archivo": n, "fuente": "Pixabay", "autor": ph.get("user", ""), "url": ph["pageURL"], "licencia": "Pixabay Content License", "etiquetas": ph.get("tags", ""), "busqueda": b["q"]})
               for b in d.get("commons", []):
                   q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
                                               "gsrsearch": b["q"] + " filetype:bitmap", "gsrlimit": b.get("n", 5),
