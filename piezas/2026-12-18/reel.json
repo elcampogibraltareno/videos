@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-18-cueva-san-miguel",
+ "audio": "audio/2026-12-18-cueva-san-miguel-v4",
+ "pausas": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.45,
+  0.9
+ ],
+ "musica": "medios/musica/Fretless.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-18-cueva-hd/catedral_azul.jpg",
+   "foco": 0.5,
+   "desde_frase": 0,
+   "cajas": [
+    "DENTRO DEL PEÑÓN",
+    "HAY UNA CATEDRAL"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "foto": "medios/2026-12-18-cueva-hd/interior5.jpg",
+   "foco": 0.5,
+   "desde_frase": 1,
+   "titulo": "Cueva de San Miguel",
+   "sub": "Gibraltar · a unos 300 m sobre el mar"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-18-cueva-hd/interior3.jpg",
+   "foco": 0.5,
+   "desde_frase": 2,
+   "titulo": "Preparada como hospital",
+   "sub": "en la Segunda Guerra Mundial"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-18-cueva-hd/auditorio.jpg",
+   "foco": 0.5,
+   "desde_frase": 3,
+   "titulo": "Conciertos, ballet y teatro",
+   "sub": "en su gran sala"
+  },
+  {
+   "tipo": "texto",
+   "foto": "medios/2026-12-18-cueva-hd/interior6.jpg",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "titulo": "Cuenta la leyenda...",
+   "sub": "un túnel hasta África bajo el Estrecho"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-18-cueva-hd/catedral_verde.jpg",
+    "medios/2026-12-18-cueva-hd/catedral_roja.jpg",
+    "medios/2026-12-18-cueva-hd/interior2.jpg",
+    "medios/2026-12-18-cueva-hd/cueva7.jpg"
+   ],
+   "desde_frase": 5,
+   "titulo": "CUEVA DE SAN MIGUEL",
+   "sub": [
+    "dentro",
+    "del Peñón"
+   ],
+   "pastilla": "¿HAS BAJADO?",
+   "pastilla_frase": 5
+  }
+ ]
+}

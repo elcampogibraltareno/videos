@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-18-tren-henderson",
+ "tipo": "ficha",
+ "pastilla": "HISTORIA · ALGECIRAS",
+ "titulo": "El tren de Henderson",
+ "sub": "De Algeciras a Bobadilla, pasando por Ronda",
+ "lugar": "Algeciras · Jimena · Ronda",
+ "filas": [
+  ["AÑO 1892", "Se terminó la línea entera"],
+  ["LO PAGÓ", "Alexander Henderson, financiero británico"]
+ ],
+ "fondo": "verde"
+}
