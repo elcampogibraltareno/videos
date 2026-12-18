@@ -180,9 +180,13 @@ en láminas, datos curiosos. Que cada lámina deje ganas de pasar a la siguiente
    - **Domingo: el reel del juego** (ver «Reel semanal del domingo» en el apartado 1); ese día el `adelanto` lo
      anuncia («¿Sabrás dónde es? Hoy a las 20:00»). Los tipos de story `pregunta`/`respuesta` y `adivina`/`revela`
      quedan disponibles para días sin otra cosa, pero no son fijos.
-7. **Temporada de playa (del 15 de junio al 15 de septiembre)**: además del tiempo, una de playa (estado del mar,
-   viento y bandera/temperatura del agua de las playas del Campo con datos de AEMET). Antes del 1 de junio de 2027
-   amplía `radar_tiempo.py` con la predicción de playas de AEMET y crea el tipo `playa` en `historias.py`.
+7. **Temporada de playa — manda Algeciras**: empieza el día que el Ayuntamiento de Algeciras abra oficialmente la
+   temporada de baños (desde el 1 de mayo, busca cada día el anuncio en algeciras.es o en la Delegación de Playas;
+   si el 1 de junio aún no lo hay, empieza igual) y acaba cuando el Ayuntamiento la cierre (su ordenanza permite
+   alargarla hasta el 15 de septiembre). Fuera de temporada, un fin de semana o festivo con 25 °C o más de máxima en
+   Algeciras también lleva story de playa. Contenido: estado del mar, viento y temperatura del agua de las playas
+   del Campo, primero las de Algeciras (Getares, El Rinconcillo...), con la predicción de playas de AEMET. Antes del
+   1 de mayo de 2027 amplía `radar_tiempo.py` con esa predicción y crea el tipo `playa` en `historias.py`.
 8. **`cta`** — «¿Todavía no nos sigues?», siempre la última.
 
 Las encuestas, preguntas y stickers de enlace no se pueden poner por API: no los simules. Cierra con preguntas en
@@ -238,8 +242,10 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
 ## 7. Frenos
 
 **Día de luto o catástrofe.** Antes de elegir temas, busca en la web noticias de las últimas 24 horas: si ha
-pasado algo grave (muertos, catástrofe, accidente o atentado con víctimas) en el Campo de Gibraltar, en la
-provincia de Cádiz o de alcance nacional, **no se programa nada alegre ese día** (ni reel, ni carrusel, ni
+pasado una tragedia de primer orden que tenga al país o a la comarca en shock (tipo accidente de Adamuz, catástrofe
+natural con víctimas, atentado, tragedia con muchas víctimas en el Campo o en la provincia de Cádiz), **no se
+programa nada alegre ese día**. Un suceso corriente, aunque haya un fallecido, no frena nada; ante la duda, no se
+frena (ni reel, ni carrusel, ni
 juego, ni agenda). Si afecta al Campo, como mucho una story sobria de condolencia con la marca, sin fotos del
 suceso y sin datos que no sean oficiales; nunca contamos el suceso (no somos un medio de noticias). Si hay avisos
 oficiales útiles (cortes, teléfonos de emergencia), solo los copiados de la fuente oficial.

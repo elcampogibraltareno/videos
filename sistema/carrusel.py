@@ -57,8 +57,10 @@ def marca_auto(img, x, y, size):
 
 
 def pie(fg, seccion, i, n):
-    m = mark(fg, 72, PH - 92 - 46, 52)
-    p, _ = line("dmserif", "El Campogibraltareño", 32, PH - 92, fg, align="left", x_left=72 + 64)
+    # La C se apoya en la misma línea base que el nombre, como una letra más (glifo: x 31-69 %, y 21-77 % de su caja)
+    MS = 60; base_y = PH - 92
+    m = mark(fg, 72 - 0.312 * MS, base_y - 0.772 * MS, MS)
+    p, _ = line("dmserif", "El Campogibraltareño", 32, base_y, fg, align="left", x_left=72 + 0.376 * MS + 14)
     q, _ = line("bebas", f"{i}/{n}", 34, PH - 92, fg, x_center=PW - 72 - 25, track=60)
     return m + p + q
 
@@ -79,8 +81,11 @@ def portada(p, n):
         b += pill(p["pastilla"], 540, y + 20, GD, T, size=fit("bebas", p["pastilla"], 46, 800, 60)); y += 90
     t, y = block("dmserif", ls, 112, y, W, lh=1.04); b += t
     if sub: b += block("jost5", sub, 50, y + 40, S, lh=1.24)[0]
-    b += line("bebas", "DESLIZA", 34, 1360, S, x_center=480, track=120)[0] + flecha(S, 568, 1348)
-    b += marca_auto(base, PW - 64 - 72, 58, 72)
+    # Pie de la portada igual que el de las láminas: la C abajo a la izquierda y «DESLIZA →» a la derecha,
+    # siempre sobre el degradado oscuro.
+    MS = 60; by = PH - 92
+    b += mark(S, 72 - 0.312 * MS, by - 0.772 * MS, MS)
+    b += line("bebas", "DESLIZA", 34, by, S, x_center=PW - 72 - 150, track=120)[0] + flecha(S, PW - 72 - 62, by - 12)
     return componer(base, b)
 
 
