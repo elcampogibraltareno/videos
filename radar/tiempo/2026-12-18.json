@@ -228,69 +228,6 @@
  },
  "avisos": [
   {
-   "evento": "Aviso de temperaturas máximas de nivel verde",
-   "titular": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de temperaturas mínimas de nivel verde",
-   "titular": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de costeros de nivel verde",
-   "titular": "Aviso de costeros de nivel verde. CCAA",
-   "zona": "Costa - Poniente y Almería Capital Costa - Levante almeriense Costa - Litoral gaditano Costa - Estrecho Costa - Costa granadina Costa - Litoral de Huelva Costa - Sol y Guadalhorce Costa - Axarquía",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de nevadas de nivel verde",
-   "titular": "Aviso de nevadas de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de nieblas de nivel verde",
-   "titular": "Aviso de nieblas de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de lluvias de nivel verde",
-   "titular": "Aviso de lluvias de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de tormentas de nivel verde",
-   "titular": "Aviso de tormentas de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de vientos de nivel verde",
-   "titular": "Aviso de vientos de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de polvo en suspensión de nivel verde",
-   "titular": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "zona": "Valle del Almanzora y Los Vélez Nacimiento y Campo de Tabernas Poniente y Almería Capital Levante almeriense Grazalema Campiña gaditana Litoral gaditano Estrecho Sierra y Pedroches Campiña cordobesa Subbética cordobesa Cuenca del Genil Guadix y Baza Nevada y Alpujarras Costa granadina Aracena Andévalo y Condado Litoral de Huelva Morena y Condado Cazorla y Segura Valle del Guadalquivir de Jaén Capital y Montes de Jaén Antequera Ronda Sol y Guadalhorce Axarquía Sierra norte de Sevilla Campiña sevillana Sierra sur de Sevilla",
-   "inicio": "2026-12-20T00:00:00+01:00",
-   "fin": "2026-12-20T23:59:59+01:00"
-  },
-  {
    "evento": "Aviso de costeros de nivel amarillo",
    "titular": "Aviso de costeros de nivel amarillo. Costa - Estrecho",
    "zona": "Costa - Estrecho",
@@ -300,6 +237,6 @@
  ],
  "resumen": [
   "Lluvia probable hoy en Algeciras (100 %)",
-  "10 aviso(s) de AEMET en la provincia de Cádiz"
+  "Avisos de AEMET en el Estrecho o el litoral: Aviso de costeros de nivel amarillo"
  ]
 }
