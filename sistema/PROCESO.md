@@ -23,6 +23,11 @@ Cada día: **1 reel y 1 post**, de temas distintos (pueden darse la mano en fech
 
 ## 1. Elegir los dos temas
 
+**Mira primero el radar:** `radar/tiempo/<hoy>.json` (lo genera cada mañana radar.yml con AEMET): previsión de
+los municipios del Campo y avisos del Estrecho y el litoral. Si hay levante o poniente fuerte, temporal, calor
+o frío fuera de lo normal, es un tema de hoy con mucho tirón («hoy toca levante»). Si no existe el archivo,
+lánzalo con `gh api -X POST repos/elcampogibraltareno/videos/actions/workflows/radar.yml/dispatches -f ref=main`.
+
 Orden de preferencia:
 1. Fecha señalada de hoy o de los próximos días (festivos, Día de Andalucía, Navidad, Semana Santa, ferias
    y fiestas patronales de los municipios del Campo, romerías, Carnaval, Todos los Santos, efemérides locales).
@@ -91,6 +96,10 @@ La red del entorno no llega a Wikimedia: los medios se piden con un JSON en `ped
    etiquetas y la URL de cada archivo: «tarifa» también trae tarifas de precios y «Bolonia» trae Cádiz capital.
    Un vídeo solo se usa si muestra de verdad el sitio del que se habla, o si es ambiente que no engaña (mar,
    cielo, luces). Prioriza vídeo real sobre foto cuando lo haya: da mucha más vida al reel.
+   **Openverse** (sin clave; reúne fotos con licencia libre de Flickr, Wikimedia y otros): `"openverse"` con
+   `{"tag":..., "q":..., "n":...}`. Suele traer más fotos de la zona que Commons; los créditos van en `creditos.json`.
+   **Freesound** (efectos y ambientes CC0: olas, viento, campanas, gaviotas, zambomba…): `"freesound"` con
+   `{"tag":..., "q": "en inglés", "n":...}`. Para el diseño sonoro del reel; CC0 no lleva crédito.
 3. Alta resolución de las elegidas: `{"commons_titulos":[{"nombre":"x.jpg","titulo":"File:..."}]}` (bajan a 3600 px).
 4. Música: elige de `sistema/musica.json` (ya descargada en `medios/musica/`; si falta, `pedidos/musica.json`).
    No repitas el tema de los últimos 3 reels (mira el registro). Alegre para planes y rincones; tranquila para
