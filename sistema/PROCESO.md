@@ -8,11 +8,14 @@ tiene que salir bien a la primera o no salir.
 Cada día: **1 reel, 1 carrusel y las stories que toquen (mínimo 3)** (desde el 23-dic-2026 el post es siempre un carrusel). Reel y carrusel
 de temas distintos (pueden darse la mano en fechas señaladas).
 
-> **PAUSA 19–22 de diciembre de 2026 (decidido por Javi).** Esos cuatro días NO se crea ni se programa
-> contenido nuevo: ya están programadas en Metricool las piezas del 10 al 17 que no salieron por el límite de
-> la cuenta (2 reels y 2 posts al día, a las 10:00, 12:00, 18:00 y 20:00). Si la fecha de hoy (Europe/Madrid)
-> está entre el 2026-12-19 y el 2026-12-22, ambos incluidos: haz `git pull`, añade al registro una entrada
-> `{"fecha": "<hoy>", "estado": "pausa: se publican atrasados del 10-17"}`, commit y push, y termina.
+> **PAUSA 19–22 de diciembre de 2026 (decidido por Javi).** Esos cuatro días NO se crean reels ni carruseles:
+> ya están programadas en Metricool las piezas del 10 al 17 que no salieron por el límite de la cuenta (2 reels y
+> 2 posts al día, a las 10:00, 12:00, 18:00 y 20:00). **Las stories sí se hacen** (decidido por Javi el 18-dic):
+> si la fecha de hoy (Europe/Madrid) está entre el 2026-12-19 y el 2026-12-22, ambos incluidos, haz solo las
+> stories del día (apartado 4, Stories, y apartado 6 para publicarlas a las 09:00). El `adelanto` anuncia el
+> primer reel programado de hoy (búscalo con `getScheduledPosts`, usa su portada si está en `publicar/` o un
+> fotograma del vídeo, y su hora). No hay juego de domingo en la pausa. Añade al registro
+> `{"fecha": "<hoy>", "estado": "pausa: se publican atrasados del 10-17; stories hechas"}`, commit y push, y termina.
 > El **23 de diciembre** se retoma el proceso normal sin que nadie tenga que decir nada.
 
 ## 0. Preparación
