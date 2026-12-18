@@ -45,8 +45,9 @@ El quiz, solo como comodín si no hay nada mejor.
 no a una guía de monumentos atemporal. Regla: **cuando haya una temporada o fiesta en curso, al menos una de
 las dos piezas del día va de ella**, y si se puede, las dos.
 - **Excepción decidida por Javi: el 23 de diciembre de 2026 va de temas generales (no Navidad); la Navidad
-  empieza el 24.** El reel del 23 ya lo deja programado esta conversación (el puente entre Europa y África):
-  ese día haz solo el post, de tema general, y apúntalo en el registro.
+  empieza el 24.** El reel del 23 ya está programado en Metricool para las 10:00 en las cuatro redes (el puente entre Europa y
+  África; ids 475085252, 475085262, 475085275): ese día haz solo el post, de tema general y que no repita el
+  Estrecho, a una hora de tarde-noche, y apúntalo en el registro.
 - Navidad (del 24 de diciembre al 6 de enero): belenes (municipales, vivientes, de hermandades), zambombas y
   villancicos, dulces de estas fechas en el Campo, Nochebuena, Nochevieja, Inocentes, cabalgatas y Reyes,
   alumbrados, cómo se vive la Navidad en Gibraltar, tradiciones de los pueblos.
@@ -171,7 +172,7 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
    - Post: Instagram POST con `post_3x4.jpg`; Facebook POST con `post_4x5.jpg` (publicación aparte);
      TikTok con `post_3x4.jpg` como foto (publicación aparte, `tiktokData.title` = gancho corto).
    - Reel: Instagram REEL + Facebook REEL con `videoThumbnailUrl` = `portada.jpg`, `firstCommentText` = créditos;
-     TikTok (descripción + créditos al final); YouTube `short`, `madeForKids` false, título y descripción.
+     TikTok (descripción + créditos al final; `tiktokData.title` es obligatorio); YouTube `short`, `madeForKids` false, título y descripción.
    - Si alguna hora ya ha pasado, programa 15 minutos después de ahora.
    - Marca IA (`isAiGenerated`, `isAigc`, `isAiGeneratedContent`) en false: las imágenes son reales y la locución
      sintética es solo narración. Si algún día se usa imagen generada por IA, en true.

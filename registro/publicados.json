@@ -722,5 +722,28 @@
   },
   "horas": "Reel 18:00 y post 20:00 según getBestTimeToPostByNetwork de TikTok para hoy viernes (18 h = 1222, la mejor entre 18 y 22; 20 h = 689, la mejor de tarde-noche a 2 h del reel; 10 h daba 1379 y 16 h 1079, pero el proceso prefiere tarde-noche). Instagram sigue sin datos (todo 0).",
   "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de programas de Navidad sin resultados locales). Reel en Gibraltar (repite municipio tras macacos 11-dic, Gorham 13-dic y llanito 16-dic) con enfoque distinto (cueva/auditorio). Aforo del auditorio descartado: las fuentes no coinciden (más de 100, unos 400, 600). Temperatura de 16-17 °C, origen del nombre (Monte Gargano) y Pomponio Mela quitados para que el reel no pasara de 35 s (primer guion daba 39 s de voz; v4 es el definitivo: v2 y v3 fallaron o salieron con texto previo por carreras de push en Actions y se relanzó voz.yml a mano). Foto del Peñón desde La Línea descartada para la escena de la cueva (salían sobre todo edificios); se usó interior de la cueva. Mezcla: el script subió musica_vol de 0,7 a 1,024 para dejar la música a −15 dB bajo la voz. Post: longitud de la línea descartada (178 km según andalucia.com frente a 188 km en Wikipedia) y fecha exacta de 1892 (24 frente a 27 de noviembre); solo se da el año. Post tipográfico sin créditos. Créditos del reel en primer comentario (IG/FB) y al final de la descripción (TikTok y YouTube). Metricool estuvo bloqueado por el límite del plan del 9-dic (noche) al 17-dic; Javi pagó el 18-dic y hoy ya publica (YouTube, Facebook y TikTok del reel confirmados como publicados)."
+ },
+ {
+  "fecha": "2026-12-23",
+  "reel": {
+   "tema": "¿Por qué no hay un puente entre Europa y África? (14 km, profundidad, tráfico, placas; túnel ferroviario en estudio)",
+   "lugares": [
+    "Estrecho",
+    "Tarifa",
+    "Gibraltar"
+   ],
+   "locutor": "narrador (Orus, Gemini)",
+   "musica": "Living Voyage",
+   "estado": "programado 10:00 (IG, FB, TikTok, YouTube) desde la conversación con Javi el 18-dic",
+   "metricool_ids": [
+    475085252,
+    475085262,
+    475085275
+   ]
+  },
+  "post": {
+   "estado": "pendiente: lo hace la tarea del 23"
+  },
+  "incidencias": ""
  }
 ]
