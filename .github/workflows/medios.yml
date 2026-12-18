@@ -18,6 +18,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
         run: |
           python3 - <<'PY'
           import json, glob, os, subprocess, urllib.request, urllib.parse
@@ -114,6 +115,25 @@ jobs:
                       except Exception as e: print("fallo", n, e); continue
                       cred.append({"archivo": n, "fuente": "Freesound", "autor": snd.get("username", ""), "url": snd.get("url", ""), "licencia": snd.get("license", ""),
                                    "titulo": snd.get("name", ""), "duracion": snd.get("duration"), "etiquetas": ", ".join(snd.get("tags", [])[:10]), "busqueda": b["q"]})
+              ekey = os.environ.get("EUROPEANA_API_KEY", "")
+              for b in d.get("europeana", []):
+                  if not ekey: print("Sin EUROPEANA_API_KEY"); break
+                  q = urllib.parse.urlencode({"wskey": ekey, "query": b["q"], "reusability": "open", "media": "true", "qf": "TYPE:IMAGE",
+                                              "rows": b.get("n", 8), "profile": "rich"})
+                  try: r = json.loads(get(f"https://api.europeana.eu/record/v2/search.json?{q}"))
+                  except Exception as e: print("europeana", e); continue
+                  for it in r.get("items", []):
+                      urls = it.get("edmIsShownBy") or []
+                      if not urls: continue
+                      n = f"{b['tag']}_eu_{abs(hash(it['id'])) % 10**8}.jpg"
+                      try:
+                          bajar(urls[0], f"{out}/{n}_raw")
+                          subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{out}/{n}_raw", "-vf", "scale='min(2600,iw)':-2", "-q:v", "3", f"{out}/{n}"], check=True)
+                          os.remove(f"{out}/{n}_raw")
+                      except Exception as e: print("fallo", n, e); continue
+                      cred.append({"archivo": n, "fuente": "Europeana/" + ", ".join(it.get("dataProvider", [])[:1]), "autor": ", ".join(it.get("dcCreator", [])[:2]),
+                                   "url": it.get("guid", ""), "licencia": ", ".join(it.get("rights", [])), "titulo": ", ".join(it.get("title", [])[:1]),
+                                   "anio": ", ".join(it.get("year", [])[:1]), "busqueda": b["q"]})
               for b in d.get("commons", []):
                   q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
                                               "gsrsearch": b["q"] + " filetype:bitmap", "gsrlimit": b.get("n", 5),

@@ -1,0 +1,23 @@
+name: Radar semanal de YouTube
+on:
+  schedule:
+    - cron: "40 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tendencias
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 sistema/radar_youtube.py
+      - name: Guardar
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add radar
+          git commit -m "Radar: tendencias de YouTube" || exit 0
+          git pull --rebase -q && git push
