@@ -88,7 +88,7 @@ jobs:
                       except Exception as e: print("fallo", n, e); continue
                       cred.append({"archivo": n, "fuente": "Pixabay", "autor": ph.get("user", ""), "url": ph["pageURL"], "licencia": "Pixabay Content License", "etiquetas": ph.get("tags", ""), "busqueda": b["q"]})
               for b in d.get("openverse", []):
-                  q = urllib.parse.urlencode({"q": b["q"], "page_size": b.get("n", 8), "license_type": "commercial", "mature": "false"})
+                  q = urllib.parse.urlencode({"q": b["q"], "page_size": b.get("n", 8), "license_type": "commercial", "mature": "false", "category": "photograph", "extension": "jpg,png"})
                   try: r = json.loads(get(f"https://api.openverse.org/v1/images/?{q}"))
                   except Exception as e: print("openverse", e); continue
                   for ph in r.get("results", []):

@@ -46,7 +46,8 @@ try:
             area = " ".join(re.findall(r"<areaDesc>(.*?)</areaDesc>", info))
             if not re.search(r"Estrecho|Litoral gaditano", area, re.I): continue
             ev = re.search(r"<event>(.*?)</event>", info)
-            if ev and "verde" in ev.group(1).lower(): continue; hd = re.search(r"<headline>(.*?)</headline>", info)
+            if ev and "verde" in ev.group(1).lower(): continue
+            hd = re.search(r"<headline>(.*?)</headline>", info)
             ini = re.search(r"<onset>(.*?)</onset>", info); fin = re.search(r"<expires>(.*?)</expires>", info)
             out["avisos"].append({"evento": ev and ev.group(1), "titular": hd and hd.group(1), "zona": area, "inicio": ini and ini.group(1), "fin": fin and fin.group(1)})
 except Exception as e:

@@ -8,7 +8,9 @@ sheet = Image.new("RGB", (W_ * C, (H_ + 44) * ((len(fs) + C - 1) // C)), "white"
 for i, f in enumerate(fs):
     if f.endswith(".mp4"):
         os.system(f'ffmpeg -loglevel error -y -ss 1 -i "{f}" -frames:v 1 /tmp/_h.jpg'); im = Image.open("/tmp/_h.jpg")
-    else: im = Image.open(f)
+    else:
+        try: im = Image.open(f)
+        except Exception: continue
     w, h = im.size; im = im.convert("RGB"); im.thumbnail((W_ - 6, H_)); x, y = (i % C) * W_, (i // C) * (H_ + 44)
     sheet.paste(im, (x, y)); c = cred.get(os.path.basename(f), {})
     dr.text((x + 2, y + H_ + 2), f"{os.path.basename(f)[:44]} {w}x{h}", fill="black")
