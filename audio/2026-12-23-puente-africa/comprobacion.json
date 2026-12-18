@@ -1,0 +1,536 @@
+{
+ "parecido": 0.943,
+ "transcripcion": "Europa y África están a solo 14 kilómetros. Entonces, ¿por qué no hay un puente? Primero, el fondo. En algunas zonas el mar baja hasta casi mil metros. Segundo, el tráfico. Por aquí pasan unos 100 .000 barcos al año. Y tercero, la tierra. Justo aquí se encuentran dos placas tectónicas. Por eso el plan no es un puente, sino un túnel para trenes. Unos 40 kilómetros, 27 de ellos bajo el mar, entre Tarifa y Tanger. España y Marruecos lo estudian desde hace más de 40 años. Y hoy sigue en estudio, sin fecha de obras. ¿Crees que lo veremos terminado? Te leemos en comentarios.",
+ "palabras": [
+  {
+   "p": "Europa",
+   "ini": 0.0,
+   "fin": 0.56
+  },
+  {
+   "p": "y",
+   "ini": 0.56,
+   "fin": 0.9
+  },
+  {
+   "p": "África",
+   "ini": 0.9,
+   "fin": 1.2
+  },
+  {
+   "p": "están",
+   "ini": 1.2,
+   "fin": 1.64
+  },
+  {
+   "p": "a",
+   "ini": 1.64,
+   "fin": 1.86
+  },
+  {
+   "p": "solo",
+   "ini": 1.86,
+   "fin": 2.1
+  },
+  {
+   "p": "14",
+   "ini": 2.1,
+   "fin": 2.68
+  },
+  {
+   "p": "kilómetros.",
+   "ini": 2.68,
+   "fin": 3.22
+  },
+  {
+   "p": "Entonces,",
+   "ini": 4.5,
+   "fin": 5.06
+  },
+  {
+   "p": "¿por",
+   "ini": 5.44,
+   "fin": 5.5
+  },
+  {
+   "p": "qué",
+   "ini": 5.5,
+   "fin": 5.66
+  },
+  {
+   "p": "no",
+   "ini": 5.66,
+   "fin": 5.8
+  },
+  {
+   "p": "hay",
+   "ini": 5.8,
+   "fin": 5.92
+  },
+  {
+   "p": "un",
+   "ini": 5.92,
+   "fin": 6.04
+  },
+  {
+   "p": "puente?",
+   "ini": 6.04,
+   "fin": 6.26
+  },
+  {
+   "p": "Primero,",
+   "ini": 7.34,
+   "fin": 7.9
+  },
+  {
+   "p": "el",
+   "ini": 8.2,
+   "fin": 8.34
+  },
+  {
+   "p": "fondo.",
+   "ini": 8.34,
+   "fin": 8.64
+  },
+  {
+   "p": "En",
+   "ini": 9.56,
+   "fin": 9.78
+  },
+  {
+   "p": "algunas",
+   "ini": 9.78,
+   "fin": 10.08
+  },
+  {
+   "p": "zonas",
+   "ini": 10.08,
+   "fin": 10.42
+  },
+  {
+   "p": "el",
+   "ini": 10.42,
+   "fin": 10.7
+  },
+  {
+   "p": "mar",
+   "ini": 10.7,
+   "fin": 10.82
+  },
+  {
+   "p": "baja",
+   "ini": 10.82,
+   "fin": 11.18
+  },
+  {
+   "p": "hasta",
+   "ini": 11.18,
+   "fin": 11.46
+  },
+  {
+   "p": "casi",
+   "ini": 11.46,
+   "fin": 11.74
+  },
+  {
+   "p": "mil",
+   "ini": 11.74,
+   "fin": 11.92
+  },
+  {
+   "p": "metros.",
+   "ini": 11.92,
+   "fin": 12.22
+  },
+  {
+   "p": "Segundo,",
+   "ini": 13.42,
+   "fin": 13.98
+  },
+  {
+   "p": "el",
+   "ini": 14.54,
+   "fin": 14.66
+  },
+  {
+   "p": "tráfico.",
+   "ini": 14.66,
+   "fin": 15.12
+  },
+  {
+   "p": "Por",
+   "ini": 15.7,
+   "fin": 15.9
+  },
+  {
+   "p": "aquí",
+   "ini": 15.9,
+   "fin": 16.1
+  },
+  {
+   "p": "pasan",
+   "ini": 16.1,
+   "fin": 16.46
+  },
+  {
+   "p": "unos",
+   "ini": 16.46,
+   "fin": 16.68
+  },
+  {
+   "p": "100",
+   "ini": 16.68,
+   "fin": 16.94
+  },
+  {
+   "p": ".000",
+   "ini": 16.94,
+   "fin": 17.18
+  },
+  {
+   "p": "barcos",
+   "ini": 17.18,
+   "fin": 17.52
+  },
+  {
+   "p": "al",
+   "ini": 17.52,
+   "fin": 17.66
+  },
+  {
+   "p": "año.",
+   "ini": 17.66,
+   "fin": 17.9
+  },
+  {
+   "p": "Y",
+   "ini": 18.76,
+   "fin": 19.22
+  },
+  {
+   "p": "tercero,",
+   "ini": 19.22,
+   "fin": 19.66
+  },
+  {
+   "p": "la",
+   "ini": 19.74,
+   "fin": 19.8
+  },
+  {
+   "p": "tierra.",
+   "ini": 19.8,
+   "fin": 20.0
+  },
+  {
+   "p": "Justo",
+   "ini": 20.58,
+   "fin": 20.92
+  },
+  {
+   "p": "aquí",
+   "ini": 20.92,
+   "fin": 21.08
+  },
+  {
+   "p": "se",
+   "ini": 21.08,
+   "fin": 21.26
+  },
+  {
+   "p": "encuentran",
+   "ini": 21.26,
+   "fin": 21.7
+  },
+  {
+   "p": "dos",
+   "ini": 21.7,
+   "fin": 21.94
+  },
+  {
+   "p": "placas",
+   "ini": 21.94,
+   "fin": 22.34
+  },
+  {
+   "p": "tectónicas.",
+   "ini": 22.34,
+   "fin": 22.9
+  },
+  {
+   "p": "Por",
+   "ini": 23.92,
+   "fin": 24.46
+  },
+  {
+   "p": "eso",
+   "ini": 24.46,
+   "fin": 24.66
+  },
+  {
+   "p": "el",
+   "ini": 24.66,
+   "fin": 24.8
+  },
+  {
+   "p": "plan",
+   "ini": 24.8,
+   "fin": 25.0
+  },
+  {
+   "p": "no",
+   "ini": 25.0,
+   "fin": 25.24
+  },
+  {
+   "p": "es",
+   "ini": 25.24,
+   "fin": 25.36
+  },
+  {
+   "p": "un",
+   "ini": 25.36,
+   "fin": 25.5
+  },
+  {
+   "p": "puente,",
+   "ini": 25.5,
+   "fin": 25.78
+  },
+  {
+   "p": "sino",
+   "ini": 26.04,
+   "fin": 26.32
+  },
+  {
+   "p": "un",
+   "ini": 26.32,
+   "fin": 26.56
+  },
+  {
+   "p": "túnel",
+   "ini": 26.56,
+   "fin": 26.82
+  },
+  {
+   "p": "para",
+   "ini": 26.82,
+   "fin": 27.08
+  },
+  {
+   "p": "trenes.",
+   "ini": 27.08,
+   "fin": 27.56
+  },
+  {
+   "p": "Unos",
+   "ini": 28.42,
+   "fin": 29.02
+  },
+  {
+   "p": "40",
+   "ini": 29.02,
+   "fin": 29.3
+  },
+  {
+   "p": "kilómetros,",
+   "ini": 29.3,
+   "fin": 29.88
+  },
+  {
+   "p": "27",
+   "ini": 30.26,
+   "fin": 30.8
+  },
+  {
+   "p": "de",
+   "ini": 30.8,
+   "fin": 31.06
+  },
+  {
+   "p": "ellos",
+   "ini": 31.06,
+   "fin": 31.3
+  },
+  {
+   "p": "bajo",
+   "ini": 31.3,
+   "fin": 31.54
+  },
+  {
+   "p": "el",
+   "ini": 31.54,
+   "fin": 31.74
+  },
+  {
+   "p": "mar,",
+   "ini": 31.74,
+   "fin": 31.88
+  },
+  {
+   "p": "entre",
+   "ini": 32.3,
+   "fin": 32.58
+  },
+  {
+   "p": "Tarifa",
+   "ini": 32.58,
+   "fin": 33.06
+  },
+  {
+   "p": "y",
+   "ini": 33.06,
+   "fin": 33.22
+  },
+  {
+   "p": "Tanger.",
+   "ini": 33.22,
+   "fin": 33.58
+  },
+  {
+   "p": "España",
+   "ini": 34.76,
+   "fin": 35.26
+  },
+  {
+   "p": "y",
+   "ini": 35.26,
+   "fin": 35.44
+  },
+  {
+   "p": "Marruecos",
+   "ini": 35.44,
+   "fin": 35.86
+  },
+  {
+   "p": "lo",
+   "ini": 35.86,
+   "fin": 36.1
+  },
+  {
+   "p": "estudian",
+   "ini": 36.1,
+   "fin": 36.46
+  },
+  {
+   "p": "desde",
+   "ini": 36.46,
+   "fin": 36.62
+  },
+  {
+   "p": "hace",
+   "ini": 36.62,
+   "fin": 36.9
+  },
+  {
+   "p": "más",
+   "ini": 36.9,
+   "fin": 37.12
+  },
+  {
+   "p": "de",
+   "ini": 37.12,
+   "fin": 37.28
+  },
+  {
+   "p": "40",
+   "ini": 37.28,
+   "fin": 37.52
+  },
+  {
+   "p": "años.",
+   "ini": 37.52,
+   "fin": 37.94
+  },
+  {
+   "p": "Y",
+   "ini": 39.08,
+   "fin": 39.38
+  },
+  {
+   "p": "hoy",
+   "ini": 39.38,
+   "fin": 39.52
+  },
+  {
+   "p": "sigue",
+   "ini": 39.52,
+   "fin": 39.82
+  },
+  {
+   "p": "en",
+   "ini": 39.82,
+   "fin": 40.02
+  },
+  {
+   "p": "estudio,",
+   "ini": 40.02,
+   "fin": 40.34
+  },
+  {
+   "p": "sin",
+   "ini": 40.68,
+   "fin": 40.84
+  },
+  {
+   "p": "fecha",
+   "ini": 40.84,
+   "fin": 41.16
+  },
+  {
+   "p": "de",
+   "ini": 41.16,
+   "fin": 41.28
+  },
+  {
+   "p": "obras.",
+   "ini": 41.28,
+   "fin": 41.5
+  },
+  {
+   "p": "¿Crees",
+   "ini": 42.68,
+   "fin": 43.12
+  },
+  {
+   "p": "que",
+   "ini": 43.12,
+   "fin": 43.34
+  },
+  {
+   "p": "lo",
+   "ini": 43.34,
+   "fin": 43.48
+  },
+  {
+   "p": "veremos",
+   "ini": 43.48,
+   "fin": 43.78
+  },
+  {
+   "p": "terminado?",
+   "ini": 43.78,
+   "fin": 44.3
+  },
+  {
+   "p": "Te",
+   "ini": 45.32,
+   "fin": 45.56
+  },
+  {
+   "p": "leemos",
+   "ini": 45.56,
+   "fin": 45.88
+  },
+  {
+   "p": "en",
+   "ini": 45.88,
+   "fin": 46.06
+  },
+  {
+   "p": "comentarios.",
+   "ini": 46.06,
+   "fin": 46.44
+  }
+ ]
+}
