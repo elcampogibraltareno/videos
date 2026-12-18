@@ -2,7 +2,7 @@
 import json, os, urllib.request, urllib.parse, datetime
 KEY = os.environ.get("YOUTUBE_API_KEY", "")
 if not KEY: raise SystemExit("Falta YOUTUBE_API_KEY")
-BUSQUEDAS = ["Campo de Gibraltar", "Algeciras", "La Línea de la Concepción", "Tarifa", "Gibraltar curiosidades",
+BUSQUEDAS = ["Campo de Gibraltar", "Algeciras", "La Línea de la Concepción", "Tarifa Cádiz", "Gibraltar", "Estrecho de Gibraltar",
              "Cádiz curiosidades", "Andalucía curiosidades", "pueblos de Cádiz", "sabías que España", "historia de Andalucía"]
 def get(path, **p):
     p["key"] = KEY
@@ -20,10 +20,12 @@ lst = list(ids)
 for i in range(0, len(lst), 50):
     r = get("videos", part="snippet,statistics,contentDetails", id=",".join(lst[i:i + 50]))
     for v in r.get("items", []):
-        st = v.get("statistics", {})
+        st = v.get("statistics", {}); sn = v["snippet"]
+        lang = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+        if lang and not lang.startswith(("es", "en")): continue
         vids.append({"titulo": v["snippet"]["title"], "canal": v["snippet"]["channelTitle"], "publicado": v["snippet"]["publishedAt"][:10],
                      "vistas": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)), "comentarios": int(st.get("commentCount", 0)),
-                     "duracion": v["contentDetails"]["duration"], "busqueda": ids[v["id"]], "url": f"https://youtube.com/shorts/{v['id']}"})
+                     "duracion": v["contentDetails"]["duration"], "busqueda": ids[v["id"]], "idioma": lang, "url": f"https://youtube.com/shorts/{v['id']}"})
 vids.sort(key=lambda x: -x["vistas"])
 os.makedirs("radar/youtube", exist_ok=True)
 f = f"radar/youtube/{hoy.strftime('%Y-%m-%d')}.json"

@@ -27,7 +27,8 @@ jobs:
               h = dict(UA); h.update(headers or {})
               return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60).read()
           def bajar(url, dest, headers=None):
-              open(dest, "wb").write(get(url, headers))
+              datos = get(url, headers)
+              open(dest, "wb").write(datos)
           def recortar(src, dst, seg):
               subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-t", str(seg), "-an",
                               "-vf", "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'",
