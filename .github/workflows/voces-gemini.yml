@@ -37,7 +37,7 @@ jobs:
               for v in d["voces"]:
                   prompt = v["direccion"] + "\n\n" + texto_base
                   pcm = None
-                  for mo in MODELOS:
+                  for mo in ([v["modelo"]] if v.get("modelo") else MODELOS):
                       try:
                           pcm = tts(prompt, v["voz"], mo); print(v["nombre"], "OK con", mo); break
                       except urllib.error.HTTPError as e:
