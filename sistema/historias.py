@@ -47,15 +47,15 @@ def componer(base, body):
 
 
 def cabecera():
-    return line("dmserif", "El Campogibraltareño", 38, 330, W)[0]
+    return mark(W, 540 - 45, 260, 90) + line("dmserif", "El Campogibraltareño", 36, 405, W)[0]
 
 
 def historia_tiempo(fecha, fondo_path=None):
     d = json.load(open(R(f"radar/tiempo/{fecha}.json"), encoding="utf-8"))
     f = datetime.date.fromisoformat(fecha)
     base = fondo(fondo_path, oscuro=0.62, desenfoque=6)
-    b = cabecera() + pill("EL TIEMPO HOY", 540, 420, GD, T, size=46)
-    b += line("dmserif", f"{DIAS[f.weekday()].capitalize()}, {f.day} de {MESES[f.month - 1]}", 64, 560, W)[0]
+    b = cabecera() + pill("EL TIEMPO HOY", 540, 480, GD, T, size=46)
+    b += line("dmserif", f"{DIAS[f.weekday()].capitalize()}, {f.day} de {MESES[f.month - 1]}", 64, 600, W)[0]
     b += line("bebas", "MÁX", 30, 680, "#cfe9e6", x_center=720, track=60)[0] + line("bebas", "MÍN", 30, 680, "#cfe9e6", x_center=812, track=60)[0]
     b += line("bebas", "LLUVIA", 30, 680, "#cfe9e6", x_center=920, track=60)[0]
     y = 705
@@ -101,7 +101,7 @@ def historia_valor(v):
 
 def historia_cta(c):
     base = fondo(c.get("foto"), c.get("foco", 0.5), oscuro=0.7, desenfoque=10)
-    b = cabecera() + mark(S, 540 - 170, 520, 340)
+    b = line("dmserif", "El Campogibraltareño", 36, 405, W)[0] + mark(S, 540 - 170, 480, 340)
     b += block("dmserif", ["¿Todavía no", "nos sigues?"], 104, 960, W, lh=1.05)[0]
     tx = partir("jost5", c.get("texto", "Cada día, un rincón, una historia o un dato del Campo de Gibraltar"), 48, 860)
     b += block("jost5", tx, 48, 1250, S, lh=1.28)[0]
