@@ -1,0 +1,22 @@
+{
+ "voces": [
+  {
+   "nombre": "narrador",
+   "instruct": "Adult male narrator from Spain speaking Castilian Spanish (Spain accent, not Latin American). Warm, confident, charismatic and engaging voice, medium-low pitch, clear diction, lively storytelling pace with natural intonation, like a popular documentary and social media narrator."
+  },
+  {
+   "nombre": "narradora",
+   "instruct": "Adult female narrator from Spain speaking Castilian Spanish (Spain accent, not Latin American). Warm, bright, confident and engaging voice, clear diction, lively storytelling pace with natural intonation, like a popular documentary and social media narrator."
+  },
+  {
+   "nombre": "profunda",
+   "instruct": "Mature male narrator from Spain speaking Castilian Spanish (Spain accent, not Latin American). Very deep, resonant, grave and velvety voice, slow, calm and solemn documentary delivery, intimate and dramatic, with long natural pauses."
+  }
+ ],
+ "frases": [
+  "Dentro del Peñón hay una sala a la que llaman la Catedral.",
+  "Es la cueva de San Miguel, a unos trescientos metros sobre el mar.",
+  "Cuenta la leyenda que un túnel la unía con África por debajo del Estrecho.",
+  "¿Has bajado alguna vez? Guárdalo para tu próxima visita."
+ ]
+}

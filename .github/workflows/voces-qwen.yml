@@ -1,0 +1,47 @@
+name: Prueba de voces Qwen3-TTS
+on:
+  push:
+    paths:
+      - "pruebas-voz/*.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet qwen-tts soundfile
+      - name: Generar
+        run: |
+          python3 - <<'PY'
+          import json, glob, os, time, torch, soundfile as sf, numpy as np
+          from qwen_tts import Qwen3TTSModel
+          torch.set_num_threads(os.cpu_count())
+          m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
+          for p in sorted(glob.glob("pruebas-voz/*.json")):
+              pid = os.path.splitext(os.path.basename(p))[0]; out = f"pruebas-voz/salida/{pid}"
+              if os.path.isdir(out): continue
+              os.makedirs(out); d = json.load(open(p, encoding="utf-8"))
+              for v in d["voces"]:
+                  t0 = time.time(); partes = []
+                  for i, fr in enumerate(d["frases"]):
+                      wavs, sr = m.generate_voice_design(text=fr, language="Spanish", instruct=v["instruct"])
+                      w = np.asarray(wavs[0], dtype=np.float32); partes.append(w)
+                      sf.write(f"{out}/{v['nombre']}_{i:02d}.wav", w, sr)
+                  print(v["nombre"], "segundos de cálculo:", round(time.time() - t0), "audio:", round(sum(len(x) for x in partes) / sr, 1))
+          PY
+          for d in pruebas-voz/salida/*/; do for n in $(ls $d | sed 's/_[0-9]*\.wav//' | sort -u); do
+            ffmpeg -loglevel error -y $(for f in $d${n}_*.wav; do echo -i $f; done) -filter_complex "$(i=0; for f in $d${n}_*.wav; do printf "[$i:a]apad=pad_dur=0.3[a$i];"; i=$((i+1)); done; i=0; for f in $d${n}_*.wav; do printf "[a$i]"; i=$((i+1)); done; echo "concat=n=$i:v=0:a=1,loudnorm=I=-16[o]")" -map "[o]" -b:a 160k $d${n}_completo.mp3; done; done
+      - name: Guardar
+        run: |
+          git config user.name "El Campogibraltareño"
+          git config user.email "elcampogibraltareno@gmail.com"
+          git add pruebas-voz
+          git commit -m "Prueba de voces Qwen3-TTS" || exit 0
+          git pull --rebase -q && git push
