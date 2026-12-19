@@ -51,7 +51,11 @@ las dos piezas del día va de ella**, y si se puede, las dos.
 - **Excepción decidida por Javi: el 23 de diciembre de 2026 va de temas generales (no Navidad); la Navidad
   empieza el 24.** El reel del 23 ya está programado en Metricool para las 10:00 en las cuatro redes (el puente entre Europa y
   África; ids 475085252, 475085262, 475085275): ese día haz solo el post, de tema general y que no repita el
-  Estrecho, a una hora de tarde-noche, y apúntalo en el registro.
+  Estrecho, a una hora de tarde-noche, y apúntalo en el registro. Ese día también están programados en Instagram y
+  Facebook los que fallaron el 19-dic por la desconexión de Meta: reel de la duna de Bolonia a las 13:00 (id 475788162)
+  y post del Fuerte de Santa Bárbara de La Línea a las 15:00 (ids 475788173, 475788186). Con eso el 23 ya tiene
+  2 reels: tu post del día es el segundo post (límite de 2 y 2), va después de las 15:00 y no repite Bolonia,
+  Tarifa ni La Línea.
 - Navidad (del 24 de diciembre al 6 de enero): belenes (municipales, vivientes, de hermandades), zambombas y
   villancicos, dulces de estas fechas en el Campo, Nochebuena, Nochevieja, Inocentes, cabalgatas y Reyes,
   alumbrados, cómo se vive la Navidad en Gibraltar, tradiciones de los pueblos.

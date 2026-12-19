@@ -744,7 +744,8 @@
   "sin_agenda": "no se encontró agenda oficial verificable para hoy",
   "sin_efemeride": "no se buscó una efeméride fuerte; no sale",
   "freno": "búsqueda de noticias de las últimas 24 h: sin motivo de luto",
-  "incidencias": "AEMET a primera hora da el día anterior como primer elemento de la previsión: historias.py y radar_tiempo.py tomaban ese día (habría salido el tiempo del 18). Corregido para buscar el día de hoy por fecha. También se cortaba la hora en la pastilla del aviso (límite de 52 caracteres, ampliado a 64). Faltaba brotli para las fuentes WOFF2: instalado."
+  "incidencias": "AEMET a primera hora da el día anterior como primer elemento de la previsión: historias.py y radar_tiempo.py tomaban ese día (habría salido el tiempo del 18). Corregido para buscar el día de hoy por fecha. También se cortaba la hora en la pastilla del aviso (límite de 52 caracteres, ampliado a 64). Faltaba brotli para las fuentes WOFF2: instalado.",
+  "incidencia_meta": "Hacia las 09:53 se creó en Metricool la marca «Revelado» y se le conectaron FB e IG; El Campogibraltareño perdió Instagram y Facebook. Fallaron en IG+FB el reel de las 10:00 (duna de Bolonia, id 474837103) y el post de las 12:00 (Fuerte de Santa Bárbara, ids 474837186 y 474837210); en TikTok y YouTube salieron bien. Javi reconectó a las 13:00 aprox. Reprogramados con los mismos archivos y textos, solo IG+FB, para el 2026-12-23: reel 13:00 (id 475788162) y post 15:00 (ids 475788173, 475788186). Las stories de las 09:00 salieron bien."
  },
  {
   "fecha": "2026-12-23",
