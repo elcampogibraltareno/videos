@@ -724,6 +724,29 @@
   "incidencias": "Sin fecha señalada ni agenda navideña verificable en webs oficiales del Campo (búsqueda de programas de Navidad sin resultados locales). Reel en Gibraltar (repite municipio tras macacos 11-dic, Gorham 13-dic y llanito 16-dic) con enfoque distinto (cueva/auditorio). Aforo del auditorio descartado: las fuentes no coinciden (más de 100, unos 400, 600). Temperatura de 16-17 °C, origen del nombre (Monte Gargano) y Pomponio Mela quitados para que el reel no pasara de 35 s (primer guion daba 39 s de voz; v4 es el definitivo: v2 y v3 fallaron o salieron con texto previo por carreras de push en Actions y se relanzó voz.yml a mano). Foto del Peñón desde La Línea descartada para la escena de la cueva (salían sobre todo edificios); se usó interior de la cueva. Mezcla: el script subió musica_vol de 0,7 a 1,024 para dejar la música a −15 dB bajo la voz. Post: longitud de la línea descartada (178 km según andalucia.com frente a 188 km en Wikipedia) y fecha exacta de 1892 (24 frente a 27 de noviembre); solo se da el año. Post tipográfico sin créditos. Créditos del reel en primer comentario (IG/FB) y al final de la descripción (TikTok y YouTube). Metricool estuvo bloqueado por el límite del plan del 9-dic (noche) al 17-dic; Javi pagó el 18-dic y hoy ya publica (YouTube, Facebook y TikTok del reel confirmados como publicados)."
  },
  {
+  "fecha": "2026-12-19",
+  "estado": "pausa: se publican atrasados del 10-17; stories hechas",
+  "stories": {
+   "estado": "programadas 09:00-09:03 (IG+FB story), horas por defecto del proceso",
+   "piezas": [
+    "alerta: aviso amarillo AEMET por fenómenos costeros en el Estrecho hoy 18:00-24:00 (radar/tiempo/2026-12-19.json)",
+    "tiempo (AEMET; fondo Punta Carnero, bahia.jpg)",
+    "adelanto: reel de la duna de Bolonia a las 10:00 (portada publicar/2026-12-10/portada.jpg; fondo duna_playa.jpg)",
+    "cta (fondo castillo de Castellar)"
+   ],
+   "metricool_ids": [
+    475551590,
+    475551601,
+    475551608,
+    475551616
+   ]
+  },
+  "sin_agenda": "no se encontró agenda oficial verificable para hoy",
+  "sin_efemeride": "no se buscó una efeméride fuerte; no sale",
+  "freno": "búsqueda de noticias de las últimas 24 h: sin motivo de luto",
+  "incidencias": "AEMET a primera hora da el día anterior como primer elemento de la previsión: historias.py y radar_tiempo.py tomaban ese día (habría salido el tiempo del 18). Corregido para buscar el día de hoy por fecha. También se cortaba la hora en la pastilla del aviso (límite de 52 caracteres, ampliado a 64). Faltaba brotli para las fuentes WOFF2: instalado."
+ },
+ {
   "fecha": "2026-12-23",
   "reel": {
    "tema": "¿Por qué no hay un puente entre Europa y África? (14 km, profundidad, tráfico, placas; túnel ferroviario en estudio)",
