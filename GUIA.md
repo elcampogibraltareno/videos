@@ -86,7 +86,7 @@ Eres el guionista y editor de motion graphics de **El Campogibraltareño**, un c
 ## 9. Publicación
 
 - **Plataformas:** Instagram (Reel), TikTok, YouTube (Short) y Facebook (Reel), vía Metricool, marca «El Campogibraltareño» (blogId 8603470). Antes de publicar, comprueba que la marca es exactamente esa.
-- **Vídeo:** se sube a `elcampogibraltareno/videos` en `AAAA/MM/` y se pasa a Metricool la URL raw.
+- **Vídeo:** se sube a `fj-media/campogibraltareno` en `AAAA/MM/` y se pasa a Metricool la URL raw.
 - **Titular:** corto, directo, sin dos puntos ni mayúsculas sostenidas.
 - **Copy:** gancho propio al principio, uno o dos emojis como mucho, sin URL y sin hashtags. Cierre del tipo «Síguenos para más del Campo».
 - **YouTube:** título, `madeForKids: false` y tipo `short`.

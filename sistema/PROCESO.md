@@ -20,7 +20,7 @@ de temas distintos (pueden darse la mano en fechas señaladas).
 
 ## 0. Preparación
 
-- Repo en `/home/claude/videos` (si no está: `add_repo elcampogibraltareno/videos` con acceso push y clonar).
+- Repo en `/home/claude/campogibraltareno` (si no está: `add_repo fj-media/campogibraltareno` con acceso push y clonar).
   `git pull`. Dependencias: `pip install --break-system-packages cairosvg fonttools uharfbuzz pillow numpy`, y ffmpeg.
 - Lee `registro/publicados.json` para no repetir temas, lugares ni enfoques de las últimas semanas.
 - Fecha y hora en Europe/Madrid.
@@ -30,7 +30,7 @@ de temas distintos (pueden darse la mano en fechas señaladas).
 **Mira primero el radar:** `radar/tiempo/<hoy>.json` (lo genera cada mañana radar.yml con AEMET): previsión de
 los municipios del Campo y avisos del Estrecho y el litoral. Si hay levante o poniente fuerte, temporal, calor
 o frío fuera de lo normal, es un tema de hoy con mucho tirón («hoy toca levante»). Si no existe el archivo,
-lánzalo con `gh api -X POST repos/elcampogibraltareno/videos/actions/workflows/radar.yml/dispatches -f ref=main`.
+lánzalo con `gh api -X POST repos/fj-media/campogibraltareno/actions/workflows/radar.yml/dispatches -f ref=main`.
 
 **Y el radar de tendencias:** `radar/youtube/<último lunes>.json` (radar-youtube.yml, cada lunes) lista los Shorts
 más vistos de la semana sobre el Campo, el Estrecho, Gibraltar, Cádiz y Andalucía. No es para copiar: sirve para
@@ -225,7 +225,7 @@ sin @. Cierre que invite a algo: guardar, comentar, compartir con quien correspo
 
 1. Copia los finales a `publicar/<fecha>/` (`reel.mp4`, `portada.jpg`, las láminas `lamina_NN_3x4.jpg` y `_4x5.jpg`,
    y `story_*.jpg`) con `git add -f`,
-   commit y push. URL pública: `https://raw.githubusercontent.com/elcampogibraltareno/videos/main/publicar/<fecha>/<archivo>`.
+   commit y push. URL pública: `https://raw.githubusercontent.com/fj-media/campogibraltareno/main/publicar/<fecha>/<archivo>`.
    Comprueba con `curl -sI` que responde 200 antes de seguir.
 2. `getBrandSettings`: la marca tiene que ser **El Campogibraltareño, blogId 8603470**, timezone Europe/Madrid.
    Si no coincide, no publiques nada.
