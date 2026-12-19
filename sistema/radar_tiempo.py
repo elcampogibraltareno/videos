@@ -54,12 +54,13 @@ except Exception as e:
     out["avisos_error"] = str(e)[:200]
 # Resumen de señales útiles para temas
 t = out["municipios"].get("Tarifa")
-if isinstance(t, list) and t:
-    h = t[0]
+h = next((x for x in t if x.get("fecha") == out["fecha"]), None) if isinstance(t, list) else None
+if h:
     if "levante" in h["viento"] and (h["viento_kmh"] >= 30 or h["rachas_kmh"] >= 50): out["resumen"].append(f"Levante fuerte en Tarifa hoy ({h['viento_kmh']} km/h, rachas de {h['rachas_kmh']})")
     if "poniente" in h["viento"] and h["rachas_kmh"] >= 50: out["resumen"].append(f"Poniente fuerte en Tarifa hoy (rachas de {h['rachas_kmh']} km/h)")
 for nom, dias in out["municipios"].items():
-    if isinstance(dias, list) and dias and dias[0]["lluvia_prob"] >= 70: out["resumen"].append(f"Lluvia probable hoy en {nom} ({dias[0]['lluvia_prob']} %)"); break
+    hh = next((x for x in dias if x.get("fecha") == out["fecha"]), None) if isinstance(dias, list) else None
+    if hh and hh["lluvia_prob"] >= 70: out["resumen"].append(f"Lluvia probable hoy en {nom} ({hh['lluvia_prob']} %)"); break
 if out["avisos"]: out["resumen"].append(f"Avisos de AEMET en el Estrecho o el litoral: " + "; ".join(sorted(set(a["evento"] or "" for a in out["avisos"]))))
 os.makedirs("radar/tiempo", exist_ok=True)
 json.dump(out, open(f"radar/tiempo/{out['fecha']}.json", "w"), ensure_ascii=False, indent=1)

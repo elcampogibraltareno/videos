@@ -1,0 +1,8 @@
+{"id": "2026-12-19-historias", "fecha": "2026-12-19", "stories": [
+ {"tipo": "alerta", "nivel": "amarillo", "titulo": "Mar revuelto esta tarde en el Estrecho",
+  "texto": "Aviso por fenómenos costeros hoy de 18:00 a 24:00. Con sentido común: lejos de espigones, rompeolas y la orilla.",
+  "fuente": "AEMET"},
+ {"tipo": "tiempo", "fondo": "medios/2026-12-15-carnero-hd/bahia.jpg"},
+ {"tipo": "adelanto", "portada": "publicar/2026-12-10/portada.jpg", "hora": "10:00", "foto": "medios/2026-12-10-bolonia-hd/duna_playa.jpg"},
+ {"tipo": "cta", "foto": "medios/2026-12-08-castellar-hd/castillo_pueblo.jpg", "texto": "Cada día, un rincón, una historia o un dato del Campo de Gibraltar"}
+]}

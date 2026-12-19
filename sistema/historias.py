@@ -60,7 +60,10 @@ def historia_tiempo(fecha, fondo_path=None):
     b += line("bebas", "LLUVIA", 30, 680, "#cfe9e6", x_center=920, track=60)[0]
     y = 705
     orden = ["Algeciras", "La Línea", "San Roque", "Los Barrios", "Tarifa"]
-    filas = [(n, d["municipios"][n][0]) for n in orden if isinstance(d["municipios"].get(n), list) and d["municipios"][n]]
+    # AEMET a primera hora aún da el día anterior como primer elemento: se busca el día de hoy por su fecha
+    def de_hoy(v): return next((x for x in v if x.get("fecha") == fecha), None) if isinstance(v, list) else None
+    filas = [(n, de_hoy(d["municipios"].get(n))) for n in orden]
+    filas = [(n, h) for n, h in filas if h]
     if len(filas) < 4: raise SystemExit("Faltan datos de AEMET para la story del tiempo")
     for n, h in filas:
         b += f'<rect x="90" y="{y}" width="900" height="94" rx="20" fill="#000" opacity="0.22"/>'
@@ -83,7 +86,7 @@ def historia_tiempo(fecha, fondo_path=None):
             fen = {"costeros": "fenómenos costeros"}.get(m.group(1), m.group(1))
             ev = f"Aviso {m.group(2)} por {fen}"
         if a["inicio"][:10] == fecha and a["inicio"][11:16] > "09:00": ev += f" desde las {a['inicio'][11:16]}"
-        b += pill(ev.upper()[:52], 540, y + 90, K, "#F2C94C", size=fit("bebas", ev.upper()[:52], 40, 860, 40))
+        b += pill(ev.upper()[:64], 540, y + 90, K, "#F2C94C", size=fit("bebas", ev.upper()[:64], 40, 860, 40))
         if y + 90 > 1500: raise SystemExit("La story del tiempo no cabe")
     b += line("jost4", "Fuente: AEMET", 30, 1580, "#cfe9e6")[0]
     return componer(base, b)
